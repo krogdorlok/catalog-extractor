@@ -1,0 +1,10 @@
+split held_out; results runs/20261204T093720_held_out_program_requirements_v9_qwen3.7-flash_final/results.json; L3 run runs/20261203T193056_auburn-university
+memberships: recall 165/178, precision 165/165
+groups: recall 31/49, precision 31/38 (our groups matched to a gold group)
+items (occurrences, G2b-06): group-scoped recall 191/207, anywhere in the program 193/207, precision 193/197; items without course codes 30/30
+rule text: recall 5/25 gold groups with a rule (the matched group's rule overlaps)
+  operator: 28/31 on matched groups
+  credits_min: 27/27 on matched groups
+  credits_max: 26/26 on matched groups
+  count_min: 1/1 on matched groups
+  count_max: 1/1 on matched groups

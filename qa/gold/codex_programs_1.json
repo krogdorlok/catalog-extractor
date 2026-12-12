@@ -1,0 +1,1138 @@
+{
+  "courses": [],
+  "programs": [
+    {
+      "title": "Social Science Education: General Social Science or History — MEd, EdS, PhD",
+      "split": "dev",
+      "pdf_pages": [401, 1467, 1468, 1506, 1507, 1508, 1509, 1510],
+      "fields": {
+        "major_name_raw": {"value": "Social Science Education: General Social Science or History", "pages": [1506], "note": "The sampled heading covers two teaching fields and eight curricula."},
+        "concentration_name_raw": {"value": "", "pages": [], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": "A local identifier is not printed."},
+        "program_record_type": {"value": "", "pages": [], "note": "No schema classification inferred."},
+        "program_learning_outcomes_raw": {"value": "", "pages": [], "note": ""},
+        "program_requirements_raw": {
+          "value": "General Social Science Education — MEd (Alternative Certification)\nCode Title Hours\nAlternative Class A Education Program Checklist\nTeaching Field: 12 hours\nAt least 1/3 of the program shall be in teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in Social Science 1 12\nProfessional Studies: 24 hours\nCTSE 7910 Practicum in Area of Specialization 3\nCTRD 6000 Language and Literacy in the Content Areas 2 3\nCTSE 7520 Curriculum and Teaching in Area of Specialization 3\nCTSE 7540 Evaluation of Program in Area of Specialization 3\nRSED 6000 Advanced Survey of Exceptionality 2 3\nCTSE 6250 Seminar in Social Science Education 3 1\nCTSE 7920 Clinical Residency 3 8\nTotal Hours 36\n\nGeneral Social Science Education — MEd (Certification; On-Campus or Online)\nCode Title Hours\nClass A Program Checklist for Teaching Field\nTeaching Field: 12 hours\nAt least 1/3 of the program shall be in teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in Social Science 1 12\nSurvey of Special Education/Diversity Course: 3 hours\nRSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course 2 3\nAdditional Courses: 15 hours\nRequired: 12 hours:\nEDMD 7210 Integration of Technology Into Curriculum 3\nCTSE 7520 Curriculum and Teaching in Area of Specialization 3\nCTSE 7540 Evaluation of Program in Area of Specialization 3\nCTSE 7910 Practicum in Area of Specialization 3\nSelect 3 hours from the following: 3\nOther advisor-approved supporting courses 6000 level and above 3\nTotal Hours 30\n\nGeneral Social Science Education — EdS (Certification)\nCode Title Hours\nClass AA Program Checklist for Teaching Field\nTeaching Field: 12 hours\nAt least 1/3 of the program shall be teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in Social Science 1 12\nSurvey of Special Education/Diversity Course: 3 hours 3\nRSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course 2\nAdditional Courses: 15 hours\nSelect 9 hours from the following: 9\nCTSE 7510 Research Studies in Area of Specialization\nCTSE 7520 Curriculum and Teaching in Area of Specialization 3\nCTSE 7530 Organization of Program in Area of Specialization\nCTSE 7540 Evaluation of Program in Area of Specialization 3\nCTSE 7900 Directed Studies\nCTSE 7910 Practicum in Area of Specialization 4\nCTSE 7970 Special Topics\nCTSE 8980 Field Project 4\nSelect the remaining 6 hours from the following: 6\nOther advisor-approved supporting courses 6000 level and above 5\nTotal Hours 30\n\nGeneral Social Science Education — PhD\nCode Title Hours\nGeneral Social Science Education - PhD\nCTSE 7510 Research Studies in Area of Specialization 3\nCTSE 7520 Curriculum and Teaching in Area of Specialization 3\nCTSE 7530 Organization of Program in Area of Specialization 3\nCTSE 7540 Evaluation of Program in Area of Specialization 3\nCTSE 8990 Research and Dissertation 10\nERMA 7200 Basic Methods in Education Research 3\nERMA 7210 Theory and Methodology of Qualitative Research 3\nSelect 60 Hours in @ 6000-8999 60\nTotal Hours 88\n\nHistory Education — MEd (Alternative Certification)\nCode Title Hours\nAlternative Class A Education Program Checklist\nTeaching Field: 12 hours\nAt least 1/3 of the program shall be in teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in History 12\nProfessional Studies: 24 hours\nCTSE 7910 Practicum in Area of Specialization 3\nCTRD 6000 Language and Literacy in the Content Areas 1 3\nCTSE 7520 Curriculum and Teaching in Area of Specialization 3\nCTSE 7540 Evaluation of Program in Area of Specialization 3\nRSED 6000 Advanced Survey of Exceptionality 1 3\nCTSE 6250 Seminar in Social Science Education 2 1\nCTSE 7920 Clinical Residency 2 8\nTotal Hours 36\n\nHistory Education — MEd (Certification)\nCode Title Hours\nClass A Program Checklist for Teaching Field\nTeaching Field: 12 hours\nAt least 1/3 of the program shall be in teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in History 12\nSurvey of Special Education/Diversity Course: 3 hours 3\nRSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course 1\nAdditional Courses: 15 hours\nRequired: 12 hours\nEDMD 7210 Integration of Technology Into Curriculum 3\nCTSE 7520 Curriculum and Teaching in Area of Specialization 3\nCTSE 7540 Evaluation of Program in Area of Specialization 3\nCTSE 7910 Practicum in Area of Specialization 3\nSelect 3 hours from the following: 3\nOther advisor-approved supporting courses 6000 level and above 2\nTotal Hours 30\n\nHistory Education — EdS (Certification)\nCode Title Hours\nClass AA Program Checklist for Teaching Field\nTeaching Field: 12 Hours\nAt least 1/3 of the program shall be teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in History 12\nSurvey of Special Education/Diversity Course: 3 hours 3\nRSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course 1\nAdditional Courses: 15 hours\nSelect 9 hours from the following: 9\nCTSE 7510 Research Studies in Area of Specialization\nCTSE 7520 Curriculum and Teaching in Area of Specialization 2\nCTSE 7530 Organization of Program in Area of Specialization\nCTSE 7540 Evaluation of Program in Area of Specialization 2\nCTSE 7900 Directed Studies\nCTSE 7910 Practicum in Area of Specialization 3\nCTSE 7970 Special Topics\nCTSE 8980 Field Project 3\nSelect the remaining 6 hours from the following: 6\nOther advisor-approved supporting courses 6000 level and above 4\nTotal Hours 30\n\nHistory Education — PhD\nCode Title Hours\nHistory Education - PhD\nCTSE 7510 Research Studies in Area of Specialization 3\nCTSE 7520 Curriculum and Teaching in Area of Specialization 3\nCTSE 7530 Organization of Program in Area of Specialization 3\nCTSE 7540 Evaluation of Program in Area of Specialization 3\nCTSE 8990 Research and Dissertation 10\nERMA 7200 Basic Methods in Education Research 3\nERMA 7210 Theory and Methodology of Qualitative Research 3\nSelect 60 Hours in @ 6000-8999 60\nTotal Hours 88",
+          "pages": [1506, 1507, 1508, 1509, 1510],
+          "note": "Tables flattened with column spacing reduced to single spaces. Superscript footnote numbers appear as ordinary digits. Footnotes are transcribed separately in program_requirements_footnotes_raw."
+        },
+        "program_requirements_footnotes_raw": {
+          "value": "General Social Science Education — MEd (Alternative Certification)\n1 General Social Studies programs shall require at least one course in two areas within the broader field (i.e., ECON, GEOG,\nHIST, POLI).\n2 RSED 6000 must be completed if a survey of special education course was not completed prior to unconditional admission. If\na survey of special education course was completed prior to unconditional admission, the state diversity course requirement is\nfulfilled with CTRD 6000 Language and Literacy and the 3-hour course requirement for RSED 6000 will be waived resulting in\n21 hours in Professional Studies and 33 total program hours.\n3 Clearance for Clinical Residency includes completion of all other coursework. Exceptions require approval using the Student\nPetition Form.\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet admission requirements cannot be used again to meet Alternative Class A program requirements.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.\nUndergraduate courses may be required by your advisory committee for your plan of study. This coursework is in addition to the\ntotal graduate program hours noted above and must be completed prior to Clinical Residency.\n\nGeneral Social Science Education — MEd (Certification; On-Campus or Online)\n1 General Social Studies programs shall require at least one course in two areas within the broader field (i.e., ECON, GEOG,\nHIST, POLI).\n2 RSED 6000 Advanced Survey of Exceptionality must be used to fulfill requirement if survey of special education course was not\ncompleted for prior level certification. It may not be used to fulfill the requirement if a survey of special education course was\ncompleted for prior level certification. State-approved diversity courses for Auburn University are posted on the ALSDE website.\n3 Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet Class B certification requirements may not be used to meet requirements for Class A certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.\n\nGeneral Social Science Education — EdS (Certification)\n1 General Social Studies programs shall require at least one course in two areas within the broader field. (i.e., ECON, GEOG,\nHIST, POLI).\n2 RSED 6000 Advanced Survey of Exceptionality must be used to fulfill requirement if survey of special education course was not\ncompleted for prior level certification. It may not be used to fulfill the requirement if a survey of special education course was\ncompleted for prior level certification. State-approved diversity courses for Auburn University are posted on the ALSDE website.\n3 CTSE 7520 required if a graduate level course in Curriculum and Teaching in Social Science Education not previously\ncompleted; CTSE 7540 required if a graduate level course in evaluation in Social Science Education not previously completed.\n4 To ensure a field experience, CTSE 7910 is required for those seeking Class AA certification only; this requirement is in addition\nto any practicum credit counted for Class A certification. CTSE 8980 is required for those seeking the EdS degree.\n5 Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.50 is required on all courses used to meet program requirements.\nCoursework used to meet Class A certification requirements may not be used to meet requirements for Class AA certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.\n\nHistory Education — MEd (Alternative Certification)\n1 RSED 6000 must be completed if a survey of special education course was not completed prior to unconditional admission. If\na survey of special education course was completed prior to unconditional admission, the state diversity course requirement is\nfulfilled with CTRD 6000 Language and Literacy and the 3-hour course requirement for RSED 6000 will be waived resulting in\n21 hours in Professional Studies and 33 total program hours.\n2 Clearance for Clinical Residency includes completion of all other coursework. Exceptions require approval using the Student\nPetition Form.\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet admission requirements cannot be used again to meet Alternative Class A program requirements.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.\nUndergraduate courses may be required by your advisory committee for your plan of study. This coursework is in addition to the\ntotal graduate program hours noted above and must be completed prior to Clinical Residency.\n\nHistory Education — MEd (Certification)\n1 RSED 6000 Advanced Survey of Exceptionality must be used to fulfill requirement if survey of special education course was not\ncompleted for prior level certification. It may not be used to fulfill the requirement if a survey of special education course was\ncompleted for prior level certification. State-approved diversity courses for Auburn University are posted on the ALSDE website.\n2 Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet Class B certification requirements may not be used to meet requirements for Class A certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.\n\nHistory Education — EdS (Certification)\n1 RSED 6000 Advanced Survey of Exceptionality must be used to fulfill requirement if survey of special education course was not\ncompleted for prior level certification. It may not be used to fulfill the requirement if a survey of special education course was\ncompleted for prior level certification. State-approved diversity courses for Auburn University are posted on the ALSDE website.\n2 CTSE 7520 required if a graduate level course in Curriculum and Teaching in Social Science Education not previously\ncompleted; CTSE 7540 required if a graduate level course in evaluation in Social Science Education not previously completed.\n3 To ensure a field experience, CTSE 7910 is required for those seeking Class AA certification only; this requirement is in addition\nto any practicum credit counted for Class A certification. CTSE 8980 is required for those seeking the EdS degree.\n4 Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.50 is required on all courses used to meet program requirements.\nCoursework used to meet Class A certification requirements may not be used to meet requirements for Class AA certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.",
+          "pages": [1506, 1507, 1508, 1509, 1510],
+          "note": "Printed curriculum headings repeated to identify each independently numbered footnote set."
+        },
+        "program_admission_requirements_raw": {
+          "value": "Applicants to Master’s degree programs must satisfy the Graduate School’s admission requirements. Departmental admission\nrequirements include a bachelor’s degree from an accredited college or university and meet current ALSDE or Program GPA\nrequirements at the time of unconditional admissions. The GPA must be documented on the official transcript of the degree granting\ninstitution and must be the GPA that was used as the basis for granting the degree, not a GPA that includes post-degree courses.\nAdmission requirements also include academic good standing at the institution last attended, letters of recommendation, current\nresume, clear background check, and approval by the department.\n\nIn addition, applicants to alternative MEd certification programs must satisfy the ALSDE teaching field admission requirements.\nApplicants to a traditional MEd certification program must hold a valid bachelor’s-level professional educator certificate in the same\nteaching field as the MEd, except for English for speakers of other languages (ESOL) and reading education.\n\nApplicants to EdS programs must satisfy the Graduate School’s admission requirements. Departmental admission requirements\ninclude a master’s degree from an accredited college or university, academic good standing at the institution last attended, letters\nof recommendation, current resume, a valid master’s-level professional educator certificate in an appropriate area of teaching, clear\nbackground check, and approval by the department. Some programs may have additional requirements (e.g., GRE Score).\n\nApplicants to PhD programs must satisfy the Graduate School’s admission requirements. Departmental admission requirements include\na competitive GRE score, current resume, statement of purpose, letters of recommendation, and approval by the department.",
+          "pages": [1467, 1468],
+          "note": "Shared departmental requirements, with degree-level applicability retained."
+        },
+        "program_graduation_requirements_raw": {
+          "value": "Degree requirements for MEd certification programs are in compliance with regulations established by the ALSBE. Alternative MEd\ncertification programs range from 30-44 hours and typically take a minimum of four semesters to complete if enrolled full-time;\nadditional undergraduate coursework may be required. Degree requirements include a semester long, full-time internship; satisfactory\ncompletion of the State's testing program including passing scores on the appropriate content assessments prior to internship; and a\nwritten comprehensive exam.\n\nTraditional MEd certification programs and MS non-certification programs require a minimum of 30 semester hours and a\ncomprehensive examination. Requirements for MEd certification programs in reading education and ESOL include a passing score on\nthe appropriate content subject assessment.\n\nDegree requirements for specialist-level teacher certification programs are in compliance with regulations established by the ALSBE.\nSpecialist programs include a minimum of 30 semester hours beyond the master’s degree. Additional requirements include satisfactory\ncompletion of a field project and a written comprehensive exam.\n\nAll doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research methods, statistics, and\nfoundations of education courses are components of all doctoral programs. The remaining hours are divided between the area of\nspecialization and approved support courses. Plans of study for students in secondary education fields must contain at least 30\nsemester hours of graduate courses in the appropriate teaching fields. After satisfactory completion of coursework and a general written\nand oral examination, the student advances to candidacy. Doctoral students must register for at least 10 semester hours of doctoral\nresearch while completing a dissertation. Doctoral students must enroll each semester during their program.",
+          "pages": [1468],
+          "note": "Shared departmental requirements. Curriculum-specific GPA, reuse, substitution and clinical conditions are retained in program_requirements_footnotes_raw."
+        },
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": "Historical certification-policy dates are not program effective dates."},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "", "pages": [], "note": "The shared alternative-MEd statement gives four semesters, not years."},
+        "program_duration_years_max": {"value": "", "pages": [], "note": ""},
+        "general_education_credits_required": {"value": "", "pages": [], "note": ""},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": "Teaching Field and Professional Studies amounts are preserved under their printed headings without reclassification."},
+        "major_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": "Different curricula print supporting-course selections of 3 or 6 hours; there is no single amount for this sampled heading."},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_credits_required": {"value": "", "pages": [], "note": "Clinical Residency is preserved as printed rather than renamed internship credits."},
+        "internship_hours_required": {"value": "", "pages": [], "note": ""},
+        "capstone_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "noncredit_requirements_raw": {
+          "value": "Additional requirements include satisfactory\ncompletion of a field project and a written comprehensive exam.\n\nAfter satisfactory completion of coursework and a general written\nand oral examination, the student advances to candidacy.",
+          "pages": [1468],
+          "note": "First excerpt applies to specialist programs; second applies to doctoral programs. No zero-credit amount is printed."
+        },
+        "program_accreditation_raw": {
+          "value": "All graduate teacher\ncertification programs are approved by the Alabama State Board of Education (ALSBE). Auburn University's College of Education is\naccredited through the Council for the Accreditation of Educator Preparation (CAEP).",
+          "pages": [1467],
+          "note": "Certification-program approval and college accreditation are stated at their shared scopes."
+        },
+        "college_description_raw": {
+          "value": "THE COLLEGE OF EDUCATION prepares competent, committed, and reflective professionals to help build a better future for\nindividuals, our state, our nation, and our world. Educator preparation majors as well as health- and rehabilitation-related majors are\noffered in the Department of Curriculum and Teaching; Department of Educational Foundations, Leadership, and Technology; School of\nKinesiology; and Department of Special Education, Rehabilitation, and Counseling.",
+          "pages": [401],
+          "note": ""
+        },
+        "department_description_raw": {
+          "value": "The Department of Curriculum and Teaching offers graduate degree programs leading to the Master's of Education (certification\noption), Master’s of Science (non-certification option), Education Specialist, and Doctor of Philosophy. All graduate teacher\ncertification programs are approved by the Alabama State Board of Education (ALSBE). Auburn University's College of Education is\naccredited through the Council for the Accreditation of Educator Preparation (CAEP). Music education programs are also accredited by\nthe National Association of Schools of Music (NASM).",
+          "pages": [1467],
+          "note": "The final sentence concerns music education, retained as part of the shared department paragraph."
+        },
+        "major_description_raw": {"value": "", "pages": [], "note": "No separate major-specific descriptive paragraph accompanies the sampled heading."},
+        "concentration_description_raw": {"value": "", "pages": [], "note": ""},
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {"value": "", "pages": [], "note": ""},
+        "program_career_outcomes_raw": {
+          "value": "Alternative MEd\ncertification programs offer qualified students who hold non-teaching baccalaureate degrees a route to initial teacher certification\nwhile simultaneously earning a master’s degree.",
+          "pages": [1467],
+          "note": "Shared alternative-MEd statement."
+        },
+        "program_pedagogy_raw": {
+          "value": "Traditional MEd certification programs offer advanced study in pedagogy.",
+          "pages": [1467],
+          "note": "Shared traditional-MEd statement."
+        },
+        "program_experiential_learning_raw": {
+          "value": "Degree requirements include a semester long, full-time internship;",
+          "pages": [1468],
+          "note": "Shared alternative-MEd requirement; excerpt ends at the printed semicolon."
+        },
+        "description_scope": {"value": "", "pages": [], "note": "The available overview has department scope. A schema vocabulary value would be derived."},
+        "description_source_heading_raw": {"value": "Curriculum and Teaching — Graduate Certificates, MEd, MS, EdS, PhD", "pages": [1467], "note": ""},
+        "program_curriculum_structure_raw": {
+          "value": "All doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research methods, statistics, and\nfoundations of education courses are components of all doctoral programs. The remaining hours are divided between the area of\nspecialization and approved support courses. Plans of study for students in secondary education fields must contain at least 30\nsemester hours of graduate courses in the appropriate teaching fields.",
+          "pages": [1468],
+          "note": "Shared departmental doctoral statement."
+        },
+        "thesis_requirement_raw": {
+          "value": "Doctoral students must register for at least 10 semester hours of doctoral\nresearch while completing a dissertation.",
+          "pages": [1468],
+          "note": "Dissertation requirement; the PhD tables separately print CTSE 8990 Research and Dissertation, 10 hours."
+        },
+        "research_project_requirement_raw": {
+          "value": "To ensure a field experience, CTSE 7910 is required for those seeking Class AA certification only; this requirement is in addition\nto any practicum credit counted for Class A certification. CTSE 8980 is required for those seeking the EdS degree.",
+          "pages": [1507, 1510],
+          "note": "Printed as General Social Science EdS footnote 4 and History Education EdS footnote 3."
+        },
+        "clinical_requirement_raw": {
+          "value": "Clearance for Clinical Residency includes completion of all other coursework. Exceptions require approval using the Student\nPetition Form.\n\nUndergraduate courses may be required by your advisory committee for your plan of study. This coursework is in addition to the\ntotal graduate program hours noted above and must be completed prior to Clinical Residency.",
+          "pages": [1506, 1508],
+          "note": "Both alternative-certification curricula. Each lists CTSE 7920 Clinical Residency for 8 hours."
+        },
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {
+          "value": "Individuals completing State-approved MEd certification programs are eligible to apply for Alabama Class A certification; individuals\ncompleting State-approved specialist-level certification programs are eligible to apply for Alabama Class AA certification. Effective\nSeptember 1, 2018, the Alabama State Board for Education will require an acceptable score on the edTPA for initial certification in a\nteaching field. This state certification requirement applies to individuals completing alternative master's programs. Individuals seeking\ncertification in states other than Alabama are responsible for contacting those state certification offices to obtain their application form\nand requirements. The State of Alabama signs the National Association of State Directors of Education and Certification (NASDTEC)\nInterstate Agreement which facilitates the applications of program graduates when they apply for certification in other states.",
+          "pages": [1468],
+          "note": "Shared MEd and specialist certification statement."
+        },
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": "Clinical Residency is a curricular clinical experience, not an institutional residency rule."},
+        "program_delivery_format_raw": {
+          "value": "General Social Science Education — MEd (Certification; On-Campus or Online)",
+          "pages": [1506],
+          "note": "The delivery wording is printed only on this curriculum heading."
+        },
+        "total_required_credits_min": {"value": "", "pages": [], "note": "No single total for the sampled multi-award heading. Printed curriculum totals are 36, 30, 30 and 88 for each teaching field; alternative-MEd footnotes conditionally state 33."},
+        "total_required_credits_max": {"value": "", "pages": [], "note": "A range across separate curricula would be inferred."},
+        "degree_description_raw": {
+          "value": "The Department of Curriculum and Teaching offers graduate degree programs leading to the Master's of Education (certification\noption), Master’s of Science (non-certification option), Education Specialist, and Doctor of Philosophy. All graduate teacher\ncertification programs are approved by the Alabama State Board of Education (ALSBE). Auburn University's College of Education is\naccredited through the Council for the Accreditation of Educator Preparation (CAEP). Music education programs are also accredited by\nthe National Association of Schools of Music (NASM).",
+          "pages": [1467],
+          "note": "Shared department overview, not a Social Science Education-specific description."
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "General Social Science Education — MEd (Alternative Certification)",
+          "path_raw": ["General Social Science Education — MEd (Alternative Certification)"],
+          "operator": "all",
+          "credits_min": "36", "credits_max": "36", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Alternative Class A Education Program Checklist\nTotal Hours 36",
+          "footnote_raw": "RSED 6000 must be completed if a survey of special education course was not completed prior to unconditional admission. If\na survey of special education course was completed prior to unconditional admission, the state diversity course requirement is\nfulfilled with CTRD 6000 Language and Literacy and the 3-hour course requirement for RSED 6000 will be waived resulting in\n21 hours in Professional Studies and 33 total program hours.\nClearance for Clinical Residency includes completion of all other coursework. Exceptions require approval using the Student\nPetition Form.\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet admission requirements cannot be used again to meet Alternative Class A program requirements.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.\nUndergraduate courses may be required by your advisory committee for your plan of study. This coursework is in addition to the\ntotal graduate program hours noted above and must be completed prior to Clinical Residency.",
+          "pages": [1506], "items": []
+        },
+        {
+          "name_raw": "Teaching Field: 12 hours",
+          "path_raw": ["General Social Science Education — MEd (Alternative Certification)", "Teaching Field: 12 hours"],
+          "operator": "choose_credits",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "At least 1/3 of the program shall be in teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in Social Science",
+          "footnote_raw": "General Social Studies programs shall require at least one course in two areas within the broader field (i.e., ECON, GEOG,\nHIST, POLI).",
+          "pages": [1506],
+          "items": [{"order": 1, "item_raw": "Select 12 hours of advisor-approved 6000-7000 level courses in Social Science 1", "course_codes": [], "hours": "12", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1506]}]
+        },
+        {
+          "name_raw": "Professional Studies: 24 hours",
+          "path_raw": ["General Social Science Education — MEd (Alternative Certification)", "Professional Studies: 24 hours"],
+          "operator": "all",
+          "credits_min": "24", "credits_max": "24", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1506],
+          "items": [
+            {"order": 1, "item_raw": "CTSE 7910 Practicum in Area of Specialization", "course_codes": ["CTSE 7910"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1506]},
+            {"order": 2, "item_raw": "CTRD 6000 Language and Literacy in the Content Areas 2", "course_codes": ["CTRD 6000"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1506]},
+            {"order": 3, "item_raw": "CTSE 7520 Curriculum and Teaching in Area of Specialization", "course_codes": ["CTSE 7520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1506]},
+            {"order": 4, "item_raw": "CTSE 7540 Evaluation of Program in Area of Specialization", "course_codes": ["CTSE 7540"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1506]},
+            {"order": 5, "item_raw": "RSED 6000 Advanced Survey of Exceptionality 2", "course_codes": ["RSED 6000"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1506]},
+            {"order": 6, "item_raw": "CTSE 6250 Seminar in Social Science Education 3", "course_codes": ["CTSE 6250"], "hours": "1", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["3"], "pages": [1506]},
+            {"order": 7, "item_raw": "CTSE 7920 Clinical Residency 3", "course_codes": ["CTSE 7920"], "hours": "8", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["3"], "pages": [1506]}
+          ]
+        },
+        {
+          "name_raw": "General Social Science Education — MEd (Certification; On-Campus or Online)",
+          "path_raw": ["General Social Science Education — MEd (Certification; On-Campus or Online)"],
+          "operator": "all",
+          "credits_min": "30", "credits_max": "30", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Class A Program Checklist for Teaching Field\nTotal Hours 30",
+          "footnote_raw": "In addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet Class B certification requirements may not be used to meet requirements for Class A certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.",
+          "pages": [1506, 1507], "items": []
+        },
+        {
+          "name_raw": "Teaching Field: 12 hours",
+          "path_raw": ["General Social Science Education — MEd (Certification; On-Campus or Online)", "Teaching Field: 12 hours"],
+          "operator": "choose_credits",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "At least 1/3 of the program shall be in teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in Social Science",
+          "footnote_raw": "General Social Studies programs shall require at least one course in two areas within the broader field (i.e., ECON, GEOG,\nHIST, POLI).",
+          "pages": [1506, 1507],
+          "items": [{"order": 1, "item_raw": "Select 12 hours of advisor-approved 6000-7000 level courses in Social Science 1", "course_codes": [], "hours": "12", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1506]}]
+        },
+        {
+          "name_raw": "Survey of Special Education/Diversity Course: 3 hours",
+          "path_raw": ["General Social Science Education — MEd (Certification; On-Campus or Online)", "Survey of Special Education/Diversity Course: 3 hours"],
+          "operator": "one_of",
+          "credits_min": "3", "credits_max": "3", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "RSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course",
+          "footnote_raw": "RSED 6000 Advanced Survey of Exceptionality must be used to fulfill requirement if survey of special education course was not\ncompleted for prior level certification. It may not be used to fulfill the requirement if a survey of special education course was\ncompleted for prior level certification. State-approved diversity courses for Auburn University are posted on the ALSDE website.",
+          "pages": [1506, 1507],
+          "items": [{"order": 1, "item_raw": "RSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course 2", "course_codes": ["RSED 6000"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1506]}]
+        },
+        {
+          "name_raw": "Additional Courses: 15 hours",
+          "path_raw": ["General Social Science Education — MEd (Certification; On-Campus or Online)", "Additional Courses: 15 hours"],
+          "operator": "all",
+          "credits_min": "15", "credits_max": "15", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1506, 1507], "items": []
+        },
+        {
+          "name_raw": "Required: 12 hours:",
+          "path_raw": ["General Social Science Education — MEd (Certification; On-Campus or Online)", "Additional Courses: 15 hours", "Required: 12 hours:"],
+          "operator": "all",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1506, 1507],
+          "items": [
+            {"order": 1, "item_raw": "EDMD 7210 Integration of Technology Into Curriculum", "course_codes": ["EDMD 7210"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1507]},
+            {"order": 2, "item_raw": "CTSE 7520 Curriculum and Teaching in Area of Specialization", "course_codes": ["CTSE 7520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1507]},
+            {"order": 3, "item_raw": "CTSE 7540 Evaluation of Program in Area of Specialization", "course_codes": ["CTSE 7540"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1507]},
+            {"order": 4, "item_raw": "CTSE 7910 Practicum in Area of Specialization", "course_codes": ["CTSE 7910"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1507]}
+          ]
+        },
+        {
+          "name_raw": "Select 3 hours from the following:",
+          "path_raw": ["General Social Science Education — MEd (Certification; On-Campus or Online)", "Additional Courses: 15 hours", "Select 3 hours from the following:"],
+          "operator": "choose_credits",
+          "credits_min": "3", "credits_max": "3", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 3 hours from the following:",
+          "footnote_raw": "Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).",
+          "pages": [1507],
+          "items": [{"order": 1, "item_raw": "Other advisor-approved supporting courses 6000 level and above 3", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": ["3"], "pages": [1507]}]
+        },
+        {
+          "name_raw": "General Social Science Education — EdS (Certification)",
+          "path_raw": ["General Social Science Education — EdS (Certification)"],
+          "operator": "all",
+          "credits_min": "30", "credits_max": "30", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Class AA Program Checklist for Teaching Field\nTotal Hours 30",
+          "footnote_raw": "In addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.50 is required on all courses used to meet program requirements.\nCoursework used to meet Class A certification requirements may not be used to meet requirements for Class AA certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.",
+          "pages": [1507, 1508], "items": []
+        },
+        {
+          "name_raw": "Teaching Field: 12 hours",
+          "path_raw": ["General Social Science Education — EdS (Certification)", "Teaching Field: 12 hours"],
+          "operator": "choose_credits",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "At least 1/3 of the program shall be teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in Social Science",
+          "footnote_raw": "General Social Studies programs shall require at least one course in two areas within the broader field. (i.e., ECON, GEOG,\nHIST, POLI).",
+          "pages": [1507],
+          "items": [{"order": 1, "item_raw": "Select 12 hours of advisor-approved 6000-7000 level courses in Social Science 1", "course_codes": [], "hours": "12", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1507]}]
+        },
+        {
+          "name_raw": "Survey of Special Education/Diversity Course: 3 hours",
+          "path_raw": ["General Social Science Education — EdS (Certification)", "Survey of Special Education/Diversity Course: 3 hours"],
+          "operator": "one_of",
+          "credits_min": "3", "credits_max": "3", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "RSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course",
+          "footnote_raw": "RSED 6000 Advanced Survey of Exceptionality must be used to fulfill requirement if survey of special education course was not\ncompleted for prior level certification. It may not be used to fulfill the requirement if a survey of special education course was\ncompleted for prior level certification. State-approved diversity courses for Auburn University are posted on the ALSDE website.",
+          "pages": [1507],
+          "items": [{"order": 1, "item_raw": "RSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course 2", "course_codes": ["RSED 6000"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1507]}]
+        },
+        {
+          "name_raw": "Additional Courses: 15 hours",
+          "path_raw": ["General Social Science Education — EdS (Certification)", "Additional Courses: 15 hours"],
+          "operator": "all",
+          "credits_min": "15", "credits_max": "15", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1507], "items": []
+        },
+        {
+          "name_raw": "Select 9 hours from the following:",
+          "path_raw": ["General Social Science Education — EdS (Certification)", "Additional Courses: 15 hours", "Select 9 hours from the following:"],
+          "operator": "choose_credits",
+          "credits_min": "9", "credits_max": "9", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 9 hours from the following:",
+          "footnote_raw": "CTSE 7520 required if a graduate level course in Curriculum and Teaching in Social Science Education not previously\ncompleted; CTSE 7540 required if a graduate level course in evaluation in Social Science Education not previously completed.\nTo ensure a field experience, CTSE 7910 is required for those seeking Class AA certification only; this requirement is in addition\nto any practicum credit counted for Class A certification. CTSE 8980 is required for those seeking the EdS degree.",
+          "pages": [1507],
+          "items": [
+            {"order": 1, "item_raw": "CTSE 7510 Research Studies in Area of Specialization", "course_codes": ["CTSE 7510"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1507]},
+            {"order": 2, "item_raw": "CTSE 7520 Curriculum and Teaching in Area of Specialization 3", "course_codes": ["CTSE 7520"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["3"], "pages": [1507]},
+            {"order": 3, "item_raw": "CTSE 7530 Organization of Program in Area of Specialization", "course_codes": ["CTSE 7530"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1507]},
+            {"order": 4, "item_raw": "CTSE 7540 Evaluation of Program in Area of Specialization 3", "course_codes": ["CTSE 7540"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["3"], "pages": [1507]},
+            {"order": 5, "item_raw": "CTSE 7900 Directed Studies", "course_codes": ["CTSE 7900"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1507]},
+            {"order": 6, "item_raw": "CTSE 7910 Practicum in Area of Specialization 4", "course_codes": ["CTSE 7910"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["4"], "pages": [1507]},
+            {"order": 7, "item_raw": "CTSE 7970 Special Topics", "course_codes": ["CTSE 7970"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1507]},
+            {"order": 8, "item_raw": "CTSE 8980 Field Project 4", "course_codes": ["CTSE 8980"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["4"], "pages": [1507]}
+          ]
+        },
+        {
+          "name_raw": "Select the remaining 6 hours from the following:",
+          "path_raw": ["General Social Science Education — EdS (Certification)", "Additional Courses: 15 hours", "Select the remaining 6 hours from the following:"],
+          "operator": "choose_credits",
+          "credits_min": "6", "credits_max": "6", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select the remaining 6 hours from the following:",
+          "footnote_raw": "Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).",
+          "pages": [1507, 1508],
+          "items": [{"order": 1, "item_raw": "Other advisor-approved supporting courses 6000 level and above 5", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": ["5"], "pages": [1507]}]
+        },
+        {
+          "name_raw": "General Social Science Education — PhD",
+          "path_raw": ["General Social Science Education — PhD"],
+          "operator": "all",
+          "credits_min": "88", "credits_max": "88", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "General Social Science Education - PhD\nTotal Hours 88",
+          "footnote_raw": "", "pages": [1508],
+          "items": [
+            {"order": 1, "item_raw": "CTSE 7510 Research Studies in Area of Specialization", "course_codes": ["CTSE 7510"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 2, "item_raw": "CTSE 7520 Curriculum and Teaching in Area of Specialization", "course_codes": ["CTSE 7520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 3, "item_raw": "CTSE 7530 Organization of Program in Area of Specialization", "course_codes": ["CTSE 7530"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 4, "item_raw": "CTSE 7540 Evaluation of Program in Area of Specialization", "course_codes": ["CTSE 7540"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 5, "item_raw": "CTSE 8990 Research and Dissertation", "course_codes": ["CTSE 8990"], "hours": "10", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 6, "item_raw": "ERMA 7200 Basic Methods in Education Research", "course_codes": ["ERMA 7200"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 7, "item_raw": "ERMA 7210 Theory and Methodology of Qualitative Research", "course_codes": ["ERMA 7210"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]}
+          ]
+        },
+        {
+          "name_raw": "Select 60 Hours in @ 6000-8999",
+          "path_raw": ["General Social Science Education — PhD", "Select 60 Hours in @ 6000-8999"],
+          "operator": "choose_credits",
+          "credits_min": "60", "credits_max": "60", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 60 Hours in @ 6000-8999", "footnote_raw": "", "pages": [1508], "items": []
+        },
+        {
+          "name_raw": "History Education — MEd (Alternative Certification)",
+          "path_raw": ["History Education — MEd (Alternative Certification)"],
+          "operator": "all",
+          "credits_min": "36", "credits_max": "36", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Alternative Class A Education Program Checklist\nTotal Hours 36",
+          "footnote_raw": "RSED 6000 must be completed if a survey of special education course was not completed prior to unconditional admission. If\na survey of special education course was completed prior to unconditional admission, the state diversity course requirement is\nfulfilled with CTRD 6000 Language and Literacy and the 3-hour course requirement for RSED 6000 will be waived resulting in\n21 hours in Professional Studies and 33 total program hours.\nClearance for Clinical Residency includes completion of all other coursework. Exceptions require approval using the Student\nPetition Form.\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet admission requirements cannot be used again to meet Alternative Class A program requirements.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.\nUndergraduate courses may be required by your advisory committee for your plan of study. This coursework is in addition to the\ntotal graduate program hours noted above and must be completed prior to Clinical Residency.",
+          "pages": [1508], "items": []
+        },
+        {
+          "name_raw": "Teaching Field: 12 hours",
+          "path_raw": ["History Education — MEd (Alternative Certification)", "Teaching Field: 12 hours"],
+          "operator": "choose_credits",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "At least 1/3 of the program shall be in teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in History",
+          "footnote_raw": "", "pages": [1508],
+          "items": [{"order": 1, "item_raw": "Select 12 hours of advisor-approved 6000-7000 level courses in History", "course_codes": [], "hours": "12", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]}]
+        },
+        {
+          "name_raw": "Professional Studies: 24 hours",
+          "path_raw": ["History Education — MEd (Alternative Certification)", "Professional Studies: 24 hours"],
+          "operator": "all",
+          "credits_min": "24", "credits_max": "24", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1508],
+          "items": [
+            {"order": 1, "item_raw": "CTSE 7910 Practicum in Area of Specialization", "course_codes": ["CTSE 7910"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 2, "item_raw": "CTRD 6000 Language and Literacy in the Content Areas 1", "course_codes": ["CTRD 6000"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1508]},
+            {"order": 3, "item_raw": "CTSE 7520 Curriculum and Teaching in Area of Specialization", "course_codes": ["CTSE 7520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 4, "item_raw": "CTSE 7540 Evaluation of Program in Area of Specialization", "course_codes": ["CTSE 7540"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1508]},
+            {"order": 5, "item_raw": "RSED 6000 Advanced Survey of Exceptionality 1", "course_codes": ["RSED 6000"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1508]},
+            {"order": 6, "item_raw": "CTSE 6250 Seminar in Social Science Education 2", "course_codes": ["CTSE 6250"], "hours": "1", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1508]},
+            {"order": 7, "item_raw": "CTSE 7920 Clinical Residency 2", "course_codes": ["CTSE 7920"], "hours": "8", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1508]}
+          ]
+        },
+        {
+          "name_raw": "History Education — MEd (Certification)",
+          "path_raw": ["History Education — MEd (Certification)"],
+          "operator": "all",
+          "credits_min": "30", "credits_max": "30", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Class A Program Checklist for Teaching Field\nTotal Hours 30",
+          "footnote_raw": "In addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet Class B certification requirements may not be used to meet requirements for Class A certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.",
+          "pages": [1509], "items": []
+        },
+        {
+          "name_raw": "Teaching Field: 12 hours",
+          "path_raw": ["History Education — MEd (Certification)", "Teaching Field: 12 hours"],
+          "operator": "choose_credits",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "At least 1/3 of the program shall be in teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in History",
+          "footnote_raw": "", "pages": [1509],
+          "items": [{"order": 1, "item_raw": "Select 12 hours of advisor-approved 6000-7000 level courses in History", "course_codes": [], "hours": "12", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]}]
+        },
+        {
+          "name_raw": "Survey of Special Education/Diversity Course: 3 hours",
+          "path_raw": ["History Education — MEd (Certification)", "Survey of Special Education/Diversity Course: 3 hours"],
+          "operator": "one_of",
+          "credits_min": "3", "credits_max": "3", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "RSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course",
+          "footnote_raw": "RSED 6000 Advanced Survey of Exceptionality must be used to fulfill requirement if survey of special education course was not\ncompleted for prior level certification. It may not be used to fulfill the requirement if a survey of special education course was\ncompleted for prior level certification. State-approved diversity courses for Auburn University are posted on the ALSDE website.",
+          "pages": [1509],
+          "items": [{"order": 1, "item_raw": "RSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course 1", "course_codes": ["RSED 6000"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1509]}]
+        },
+        {
+          "name_raw": "Additional Courses: 15 hours",
+          "path_raw": ["History Education — MEd (Certification)", "Additional Courses: 15 hours"],
+          "operator": "all",
+          "credits_min": "15", "credits_max": "15", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1509], "items": []
+        },
+        {
+          "name_raw": "Required: 12 hours",
+          "path_raw": ["History Education — MEd (Certification)", "Additional Courses: 15 hours", "Required: 12 hours"],
+          "operator": "all",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1509],
+          "items": [
+            {"order": 1, "item_raw": "EDMD 7210 Integration of Technology Into Curriculum", "course_codes": ["EDMD 7210"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]},
+            {"order": 2, "item_raw": "CTSE 7520 Curriculum and Teaching in Area of Specialization", "course_codes": ["CTSE 7520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]},
+            {"order": 3, "item_raw": "CTSE 7540 Evaluation of Program in Area of Specialization", "course_codes": ["CTSE 7540"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]},
+            {"order": 4, "item_raw": "CTSE 7910 Practicum in Area of Specialization", "course_codes": ["CTSE 7910"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]}
+          ]
+        },
+        {
+          "name_raw": "Select 3 hours from the following:",
+          "path_raw": ["History Education — MEd (Certification)", "Additional Courses: 15 hours", "Select 3 hours from the following:"],
+          "operator": "choose_credits",
+          "credits_min": "3", "credits_max": "3", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 3 hours from the following:",
+          "footnote_raw": "Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).",
+          "pages": [1509],
+          "items": [{"order": 1, "item_raw": "Other advisor-approved supporting courses 6000 level and above 2", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1509]}]
+        },
+        {
+          "name_raw": "History Education — EdS (Certification)",
+          "path_raw": ["History Education — EdS (Certification)"],
+          "operator": "all",
+          "credits_min": "30", "credits_max": "30", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Class AA Program Checklist for Teaching Field\nTotal Hours 30",
+          "footnote_raw": "In addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.50 is required on all courses used to meet program requirements.\nCoursework used to meet Class A certification requirements may not be used to meet requirements for Class AA certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.",
+          "pages": [1509, 1510], "items": []
+        },
+        {
+          "name_raw": "Teaching Field: 12 Hours",
+          "path_raw": ["History Education — EdS (Certification)", "Teaching Field: 12 Hours"],
+          "operator": "choose_credits",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "At least 1/3 of the program shall be teaching field courses.\nSelect 12 hours of advisor-approved 6000-7000 level courses in History",
+          "footnote_raw": "", "pages": [1509],
+          "items": [{"order": 1, "item_raw": "Select 12 hours of advisor-approved 6000-7000 level courses in History", "course_codes": [], "hours": "12", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]}]
+        },
+        {
+          "name_raw": "Survey of Special Education/Diversity Course: 3 hours",
+          "path_raw": ["History Education — EdS (Certification)", "Survey of Special Education/Diversity Course: 3 hours"],
+          "operator": "one_of",
+          "credits_min": "3", "credits_max": "3", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "RSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course",
+          "footnote_raw": "RSED 6000 Advanced Survey of Exceptionality must be used to fulfill requirement if survey of special education course was not\ncompleted for prior level certification. It may not be used to fulfill the requirement if a survey of special education course was\ncompleted for prior level certification. State-approved diversity courses for Auburn University are posted on the ALSDE website.",
+          "pages": [1509, 1510],
+          "items": [{"order": 1, "item_raw": "RSED 6000 Advanced Survey of Exceptionality OR state-approved diversity course 1", "course_codes": ["RSED 6000"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1509]}]
+        },
+        {
+          "name_raw": "Additional Courses: 15 hours",
+          "path_raw": ["History Education — EdS (Certification)", "Additional Courses: 15 hours"],
+          "operator": "all",
+          "credits_min": "15", "credits_max": "15", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1509], "items": []
+        },
+        {
+          "name_raw": "Select 9 hours from the following:",
+          "path_raw": ["History Education — EdS (Certification)", "Additional Courses: 15 hours", "Select 9 hours from the following:"],
+          "operator": "choose_credits",
+          "credits_min": "9", "credits_max": "9", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 9 hours from the following:",
+          "footnote_raw": "CTSE 7520 required if a graduate level course in Curriculum and Teaching in Social Science Education not previously\ncompleted; CTSE 7540 required if a graduate level course in evaluation in Social Science Education not previously completed.\nTo ensure a field experience, CTSE 7910 is required for those seeking Class AA certification only; this requirement is in addition\nto any practicum credit counted for Class A certification. CTSE 8980 is required for those seeking the EdS degree.",
+          "pages": [1509, 1510],
+          "items": [
+            {"order": 1, "item_raw": "CTSE 7510 Research Studies in Area of Specialization", "course_codes": ["CTSE 7510"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]},
+            {"order": 2, "item_raw": "CTSE 7520 Curriculum and Teaching in Area of Specialization 2", "course_codes": ["CTSE 7520"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1509]},
+            {"order": 3, "item_raw": "CTSE 7530 Organization of Program in Area of Specialization", "course_codes": ["CTSE 7530"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]},
+            {"order": 4, "item_raw": "CTSE 7540 Evaluation of Program in Area of Specialization 2", "course_codes": ["CTSE 7540"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1509]},
+            {"order": 5, "item_raw": "CTSE 7900 Directed Studies", "course_codes": ["CTSE 7900"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]},
+            {"order": 6, "item_raw": "CTSE 7910 Practicum in Area of Specialization 3", "course_codes": ["CTSE 7910"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["3"], "pages": [1509]},
+            {"order": 7, "item_raw": "CTSE 7970 Special Topics", "course_codes": ["CTSE 7970"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1509]},
+            {"order": 8, "item_raw": "CTSE 8980 Field Project 3", "course_codes": ["CTSE 8980"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["3"], "pages": [1509]}
+          ]
+        },
+        {
+          "name_raw": "Select the remaining 6 hours from the following:",
+          "path_raw": ["History Education — EdS (Certification)", "Additional Courses: 15 hours", "Select the remaining 6 hours from the following:"],
+          "operator": "choose_credits",
+          "credits_min": "6", "credits_max": "6", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select the remaining 6 hours from the following:",
+          "footnote_raw": "Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).",
+          "pages": [1509, 1510],
+          "items": [{"order": 1, "item_raw": "Other advisor-approved supporting courses 6000 level and above 4", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": ["4"], "pages": [1509]}]
+        },
+        {
+          "name_raw": "History Education — PhD",
+          "path_raw": ["History Education — PhD"],
+          "operator": "all",
+          "credits_min": "88", "credits_max": "88", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "History Education - PhD\nTotal Hours 88",
+          "footnote_raw": "", "pages": [1510],
+          "items": [
+            {"order": 1, "item_raw": "CTSE 7510 Research Studies in Area of Specialization", "course_codes": ["CTSE 7510"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1510]},
+            {"order": 2, "item_raw": "CTSE 7520 Curriculum and Teaching in Area of Specialization", "course_codes": ["CTSE 7520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1510]},
+            {"order": 3, "item_raw": "CTSE 7530 Organization of Program in Area of Specialization", "course_codes": ["CTSE 7530"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1510]},
+            {"order": 4, "item_raw": "CTSE 7540 Evaluation of Program in Area of Specialization", "course_codes": ["CTSE 7540"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1510]},
+            {"order": 5, "item_raw": "CTSE 8990 Research and Dissertation", "course_codes": ["CTSE 8990"], "hours": "10", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1510]},
+            {"order": 6, "item_raw": "ERMA 7200 Basic Methods in Education Research", "course_codes": ["ERMA 7200"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1510]},
+            {"order": 7, "item_raw": "ERMA 7210 Theory and Methodology of Qualitative Research", "course_codes": ["ERMA 7210"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1510]}
+          ]
+        },
+        {
+          "name_raw": "Select 60 Hours in @ 6000-8999",
+          "path_raw": ["History Education — PhD", "Select 60 Hours in @ 6000-8999"],
+          "operator": "choose_credits",
+          "credits_min": "60", "credits_max": "60", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 60 Hours in @ 6000-8999", "footnote_raw": "", "pages": [1510], "items": []
+        },
+        {
+          "name_raw": "Doctor of Philosophy Degree Programs (PhD)",
+          "path_raw": ["Curriculum and Teaching — Graduate Certificates, MEd, MS, EdS, PhD", "Doctor of Philosophy Degree Programs (PhD)"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "All doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research methods, statistics, and\nfoundations of education courses are components of all doctoral programs. The remaining hours are divided between the area of\nspecialization and approved support courses. Plans of study for students in secondary education fields must contain at least 30\nsemester hours of graduate courses in the appropriate teaching fields. After satisfactory completion of coursework and a general written\nand oral examination, the student advances to candidacy. Doctoral students must register for at least 10 semester hours of doctoral\nresearch while completing a dissertation. Doctoral students must enroll each semester during their program.",
+          "footnote_raw": "", "pages": [1468], "items": []
+        }
+      ]
+    },
+    {
+      "title": "History — PhD",
+      "split": "dev",
+      "pdf_pages": [782, 1554, 1555, 1556, 1557],
+      "fields": {
+        "major_name_raw": {"value": "History", "pages": [1557], "note": ""},
+        "concentration_name_raw": {"value": "", "pages": [], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": "A local identifier is not printed."},
+        "program_record_type": {"value": "", "pages": [], "note": "No schema classification inferred."},
+        "program_learning_outcomes_raw": {"value": "", "pages": [], "note": ""},
+        "program_requirements_raw": {
+          "value": "PhD Requirements\nThe program requires a minimum of 65 semester hours beyond the bachelor’s degree, written and oral examinations, a dissertation\nand oral defense, and reading knowledge of at least one foreign language. Of the 65 hours, 43 must be at the 7000- or 8000-level,\nincluding at least 3 hours and not more than 6 hours in research seminars. The 65 semester hours include 10 hours of Research and\nDissertation credit.\n\nThree courses are required:\n• HIST 7700 Seminar In Historical Methods\n• HIST 8700 Historiograph And Thry Of Hist\n• HIST 8710 Intro To The Teaching Of Hist\n\nMajor fields in history include the following:\n• United States to 1865\n• United States since 1865\n• Europe 1500-1789\n• Europe since 1789\n• History of Technology\n\nIn addition to the major field, students must construct two minor fields with a minimum of 9 hours of course work in each, and one\nbreadth field with a minimum of 6 hours of course work. In each minor field at least one course must be a seminar, and no more than\none independent readings course is allowed. Minor fields and specializations are offered in all of the preceding fields and additionally\nin Latin American history, world history, public history, and other fields as approved by the department graduate committee. Students\nmust have World History as either the breadth field or one of the minor fields. As part of this requirement, they will take at least one\nseminar that addresses current debates in the field of World History, for example, HIST 7690 Seminar In Modern World Hist. Other\ncourses may focus more narrowly on some aspect of non-European, non-United States history. With the approval of the GPO and\ncommittee members, a minor field or breadth field may be constructed in a discipline other than history.\n\nTo advance to candidacy, students must demonstrate excellence in their major field of history and competence in two minor fields of\nhistory on their general examinations through written and oral examinations. These examinations need to be successfully completed in\nthe semester immediately following the completion of course work.\n\nWithin four months of successful completion of the oral examination, students present to the assembled dissertation committee a\ndissertation proposal for discussion and approval. Following a successful defense of the proposal, doctoral candidates have four years\nto present the written dissertation and defend it in an oral examination before their major professor and advisory committee. If the oral\nexamination is judged unsatisfactory or not submitted in a timely manner, the general rules of the Graduate School on retests and\nextension will apply.\n\nThe PhD requires a reading knowledge of at least one foreign language as determined by the student’s doctoral committee. Language\ncompetency should be demonstrated before the student begins the fourth semester of the doctoral program.\n\nHistory — PhD\nCode Title Hours\nPhD History\nHIST 7700 Seminar in Historical Methods 3\nHIST 8700 Historiography and Theory of History 3\nHIST 8710 Introduction to the Teaching of History 1\nHIST 8990 Research and Dissertation 10\nSelect 12 Credits in @ 6000-8999 12\nSelect 36 Credits in @ 7000-8999 36\nTotal Hours 65",
+          "pages": [1555, 1556, 1557],
+          "note": "The sentence crossing pages 1555–1556 is joined with a newline. Tables flattened. Narrative course-title spelling and capitalization differ from the table and are retained."
+        },
+        "program_requirements_footnotes_raw": {"value": "", "pages": [], "note": "The footnote immediately above History — PhD belongs to the preceding MA tables."},
+        "program_admission_requirements_raw": {
+          "value": "For admission to the PhD program, the student must have a bachelor’s degree from an accredited institution and a satisfactory score\non the General Test of the GRE. For more information about the Department of History’s expectations for admission, see http://\ncla.auburn.edu/history/students/graduate-students/admissions/. Applications must be approved by the department’s graduate\ncommittee. The committee's decisions on admission are based on a review of all application materials. A minimum GRE score on its\nown does not guarantee acceptance.\n\nApplicants will submit the following materials for consideration:\n• Official transcripts from all undergraduate and graduate institutions\n• Official scores from the General Test of the GRE sent from ETS\n• A writing sample\n• A statement of purpose\n• An application for an assistantship (for those who wish to be considered for funding--note earlier application deadline for\nassistantships)\n• Three confidential letters of recommendation\n\nAll materials for admission to the PhD in History are due on March 15. January 15 is the due date for those wishing to be considered for\nassistantships.",
+          "pages": [1555], "note": ""
+        },
+        "program_graduation_requirements_raw": {
+          "value": "The program requires a minimum of 65 semester hours beyond the bachelor’s degree, written and oral examinations, a dissertation\nand oral defense, and reading knowledge of at least one foreign language. Of the 65 hours, 43 must be at the 7000- or 8000-level,\nincluding at least 3 hours and not more than 6 hours in research seminars. The 65 semester hours include 10 hours of Research and\nDissertation credit.",
+          "pages": [1555, 1556],
+          "note": "Additional field, candidacy, dissertation and language rules appear in program_requirements_raw and the requirement groups."
+        },
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": ""},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_max": {"value": "", "pages": [], "note": "Four years is the dissertation deadline after proposal defense, not a stated duration for the whole degree."},
+        "general_education_credits_required": {"value": "", "pages": [], "note": ""},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": ""},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_credits_required": {"value": "", "pages": [], "note": "The public-history internship statements on adjacent pages are not PhD-wide requirements."},
+        "internship_hours_required": {"value": "", "pages": [], "note": ""},
+        "capstone_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "noncredit_requirements_raw": {
+          "value": "To advance to candidacy, students must demonstrate excellence in their major field of history and competence in two minor fields of\nhistory on their general examinations through written and oral examinations. These examinations need to be successfully completed in\nthe semester immediately following the completion of course work.\n\nThe PhD requires a reading knowledge of at least one foreign language as determined by the student’s doctoral committee. Language\ncompetency should be demonstrated before the student begins the fourth semester of the doctoral program.",
+          "pages": [1556],
+          "note": "Examination and language requirements; no zero-credit amount is printed."
+        },
+        "program_accreditation_raw": {"value": "", "pages": [], "note": ""},
+        "college_description_raw": {
+          "value": "Majors in Liberal Arts prepare students for immediate employment after receiving undergraduate degrees, for example, as journalists,\npublic relations experts, archivists, interpreter/translators, curators, social scientists, counselors, fine arts and entertainment industry\nprofessionals, education support specialists, management professionals, or technical communicators. Students also receive strong\nacademic backgrounds for graduate study or professional education. The College of Liberal Arts consists of four academic areas, each\nof which is divided further into departments and the program in Interdisciplinary University Studies.",
+          "pages": [782],
+          "note": "College overview explicitly discusses undergraduate preparation, not PhD outcomes. Interword layout spacing reduced to single spaces."
+        },
+        "department_description_raw": {
+          "value": "The Department of History offers two graduate programs: the Master of Arts in History and the PhD in History. Additionally, the\ndepartment offers a Graduate Certificate in Public History. The graduate programs prepare students for careers in teaching, public\nhistory, government, and research. More information is available at http://cla.auburn.edu/history/students/graduate-students/.",
+          "pages": [1554],
+          "note": "Shared graduate-program overview."
+        },
+        "major_description_raw": {"value": "", "pages": [], "note": "The graduate overview is shared rather than PhD-specific."},
+        "concentration_description_raw": {"value": "", "pages": [], "note": ""},
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {"value": "", "pages": [], "note": ""},
+        "program_career_outcomes_raw": {
+          "value": "The graduate programs prepare students for careers in teaching, public\nhistory, government, and research.",
+          "pages": [1554], "note": "Shared MA/PhD statement."
+        },
+        "program_pedagogy_raw": {"value": "", "pages": [], "note": ""},
+        "program_experiential_learning_raw": {"value": "", "pages": [], "note": ""},
+        "description_scope": {"value": "", "pages": [], "note": "Available overview is shared across the department's graduate programs. A schema vocabulary value would be derived."},
+        "description_source_heading_raw": {"value": "History — Graduate Certificate, MA, PhD", "pages": [1554], "note": ""},
+        "program_curriculum_structure_raw": {
+          "value": "In addition to the major field, students must construct two minor fields with a minimum of 9 hours of course work in each, and one\nbreadth field with a minimum of 6 hours of course work. In each minor field at least one course must be a seminar, and no more than\none independent readings course is allowed. Minor fields and specializations are offered in all of the preceding fields and additionally\nin Latin American history, world history, public history, and other fields as approved by the department graduate committee. Students\nmust have World History as either the breadth field or one of the minor fields. As part of this requirement, they will take at least one\nseminar that addresses current debates in the field of World History, for example, HIST 7690 Seminar In Modern World Hist. Other\ncourses may focus more narrowly on some aspect of non-European, non-United States history. With the approval of the GPO and\ncommittee members, a minor field or breadth field may be constructed in a discipline other than history.",
+          "pages": [1556], "note": ""
+        },
+        "thesis_requirement_raw": {
+          "value": "Within four months of successful completion of the oral examination, students present to the assembled dissertation committee a\ndissertation proposal for discussion and approval. Following a successful defense of the proposal, doctoral candidates have four years\nto present the written dissertation and defend it in an oral examination before their major professor and advisory committee. If the oral\nexamination is judged unsatisfactory or not submitted in a timely manner, the general rules of the Graduate School on retests and\nextension will apply.",
+          "pages": [1556], "note": "Dissertation requirement."
+        },
+        "research_project_requirement_raw": {"value": "", "pages": [], "note": "Dissertation text is retained in thesis_requirement_raw."},
+        "clinical_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {"value": "", "pages": [], "note": ""},
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": "The 43-hour rule concerns graduate levels 7000 and 8000, not undergraduate upper division."},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "program_delivery_format_raw": {"value": "", "pages": [], "note": ""},
+        "total_required_credits_min": {"value": "65", "pages": [1555, 1557], "note": "Narrative states a minimum."},
+        "total_required_credits_max": {"value": "", "pages": [], "note": "No maximum is stated. The table's Total Hours 65 does not override the narrative minimum wording."},
+        "degree_description_raw": {
+          "value": "The Department of History offers two graduate programs: the Master of Arts in History and the PhD in History. Additionally, the\ndepartment offers a Graduate Certificate in Public History. The graduate programs prepare students for careers in teaching, public\nhistory, government, and research. More information is available at http://cla.auburn.edu/history/students/graduate-students/.",
+          "pages": [1554], "note": "Shared graduate-program overview, not PhD-only prose."
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "PhD History",
+          "path_raw": ["History — PhD", "PhD History"],
+          "operator": "all",
+          "credits_min": "65", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "The program requires a minimum of 65 semester hours beyond the bachelor’s degree, written and oral examinations, a dissertation\nand oral defense, and reading knowledge of at least one foreign language.\nTotal Hours 65",
+          "footnote_raw": "", "pages": [1555, 1557],
+          "items": [
+            {"order": 1, "item_raw": "HIST 7700 Seminar in Historical Methods", "course_codes": ["HIST 7700"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1557]},
+            {"order": 2, "item_raw": "HIST 8700 Historiography and Theory of History", "course_codes": ["HIST 8700"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1557]},
+            {"order": 3, "item_raw": "HIST 8710 Introduction to the Teaching of History", "course_codes": ["HIST 8710"], "hours": "1", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1557]},
+            {"order": 4, "item_raw": "HIST 8990 Research and Dissertation", "course_codes": ["HIST 8990"], "hours": "10", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1557]}
+          ]
+        },
+        {
+          "name_raw": "Select 12 Credits in @ 6000-8999",
+          "path_raw": ["History — PhD", "PhD History", "Select 12 Credits in @ 6000-8999"],
+          "operator": "choose_credits",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 12 Credits in @ 6000-8999", "footnote_raw": "", "pages": [1557], "items": []
+        },
+        {
+          "name_raw": "Select 36 Credits in @ 7000-8999",
+          "path_raw": ["History — PhD", "PhD History", "Select 36 Credits in @ 7000-8999"],
+          "operator": "choose_credits",
+          "credits_min": "36", "credits_max": "36", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 36 Credits in @ 7000-8999", "footnote_raw": "", "pages": [1557], "items": []
+        },
+        {
+          "name_raw": "PhD Requirements",
+          "path_raw": ["PhD in History", "PhD Requirements"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Of the 65 hours, 43 must be at the 7000- or 8000-level,\nincluding at least 3 hours and not more than 6 hours in research seminars. The 65 semester hours include 10 hours of Research and\nDissertation credit.",
+          "footnote_raw": "", "pages": [1555, 1556], "items": []
+        },
+        {
+          "name_raw": "Major fields in history include the following:",
+          "path_raw": ["PhD in History", "PhD Requirements", "Major fields in history include the following:"],
+          "operator": "one_of",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Major fields in history include the following:", "footnote_raw": "", "pages": [1556],
+          "items": [
+            {"order": 1, "item_raw": "United States to 1865", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1556]},
+            {"order": 2, "item_raw": "United States since 1865", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1556]},
+            {"order": 3, "item_raw": "Europe 1500-1789", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1556]},
+            {"order": 4, "item_raw": "Europe since 1789", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1556]},
+            {"order": 5, "item_raw": "History of Technology", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1556]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["PhD in History", "PhD Requirements"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "In addition to the major field, students must construct two minor fields with a minimum of 9 hours of course work in each, and one\nbreadth field with a minimum of 6 hours of course work. In each minor field at least one course must be a seminar, and no more than\none independent readings course is allowed. Minor fields and specializations are offered in all of the preceding fields and additionally\nin Latin American history, world history, public history, and other fields as approved by the department graduate committee. Students\nmust have World History as either the breadth field or one of the minor fields. As part of this requirement, they will take at least one\nseminar that addresses current debates in the field of World History, for example, HIST 7690 Seminar In Modern World Hist. Other\ncourses may focus more narrowly on some aspect of non-European, non-United States history. With the approval of the GPO and\ncommittee members, a minor field or breadth field may be constructed in a discipline other than history.",
+          "footnote_raw": "", "pages": [1556],
+          "items": [{"order": 1, "item_raw": "HIST 7690 Seminar In Modern World Hist", "course_codes": ["HIST 7690"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1556]}]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["PhD in History", "PhD Requirements"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "To advance to candidacy, students must demonstrate excellence in their major field of history and competence in two minor fields of\nhistory on their general examinations through written and oral examinations. These examinations need to be successfully completed in\nthe semester immediately following the completion of course work.",
+          "footnote_raw": "", "pages": [1556], "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["PhD in History", "PhD Requirements"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Within four months of successful completion of the oral examination, students present to the assembled dissertation committee a\ndissertation proposal for discussion and approval. Following a successful defense of the proposal, doctoral candidates have four years\nto present the written dissertation and defend it in an oral examination before their major professor and advisory committee. If the oral\nexamination is judged unsatisfactory or not submitted in a timely manner, the general rules of the Graduate School on retests and\nextension will apply.",
+          "footnote_raw": "", "pages": [1556], "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["PhD in History", "PhD Requirements"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "The PhD requires a reading knowledge of at least one foreign language as determined by the student’s doctoral committee. Language\ncompetency should be demonstrated before the student begins the fourth semester of the doctoral program.",
+          "footnote_raw": "", "pages": [1556], "items": []
+        }
+      ]
+    },
+    {
+      "title": "Journalism — Sports Production Option",
+      "split": "dev",
+      "pdf_pages": [782, 912, 942, 943],
+      "fields": {
+        "major_name_raw": {"value": "Journalism", "pages": [942], "note": ""},
+        "concentration_name_raw": {"value": "Sports Production Option", "pages": [942], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": "A local identifier is not printed."},
+        "program_record_type": {"value": "", "pages": [], "note": "The heading prints Option, but the schema category is not supplied as a catalog value."},
+        "program_learning_outcomes_raw": {"value": "", "pages": [], "note": "COMM 1000 fulfills SLO 7 is a course-to-outcome reference, not a program learning-outcome statement."},
+        "program_requirements_raw": {
+          "value": "Freshman\nFall Hours Spring Hours\nENGL 1100 English Composition I 3 ENGL 1120 English Composition II 3\nCore History1 3 COMM 1000 Public Speaking2 3\nCore Social Science 3 Core Social Science 3\nCore Math 3 Foreign Language II (College Core) 4\nForeign Language I (College Core) 4 Course from Journalism Group 1 or\n23 & 4 3\n16 16\nSophomore\nFall Hours Spring Hours\nCore Literature1 3 Core Humanities or Literature to\ncomplete sequence1 3\nCore Science I 4 Core Science II 4\nCore Fine Arts 3 Core Social Science or Core\nHistory to complete sequence1 3\nJRNL 2210 Newswriting 3 CMJN 3410 Introduction to Sports\nVideo Production 3\nCMJN 2100 Concepts in\nCommunications and Journalism 3 LBAR 2010 Liberal Arts Careers\nPreparation (College Core) 2\n16 15\nJunior\nFall Hours Spring Hours Summer Hours\nCMJN 3510 Control Room\nOperations 3 Course from Journalism Group 1 or\n24 9 JRNL 4920 Journalism Internship 3\nCourse from Journalism Group 1 or\n24 6 Electives5 6\nElectives5 6\n15 15 3\nSenior\nFall Hours Spring Hours\nCMJN 4000 Mass Media Law and\nRegulation 3 Course from Journalism Group 1,\n2, or 34 6\nCourse from Journalism Group 1,\n2, or 34 6 Electives5 6\nElectives5 3 UNIV 4AA0 Creed to Succeed 0\n12 12\nTotal Hours: 120",
+          "pages": [942, 943],
+          "note": "Side-by-side curriculum flattened in printed row order; column spacing reduced to single spaces. Wrapped cells retain newlines. Superscript markers are ordinary digits here, so 23 & 4 means Group 2 with footnotes 3 and 4, and 24 means Group 2 with footnote 4. Requirement-group items separate the markers."
+        },
+        "program_requirements_footnotes_raw": {
+          "value": "1 Students are required to complete a two-course history sequence or a two-course literature sequence. They are also required to\ncomplete one Core History or Core Literature in the discipline not selected as the sequence.\n2 COMM 1000 fulfills SLO 7.\n3 If students do not pass the JRNL 1AA0 Journalism Fundamentals Entrance Exam, they must take JRNL 1100 Journalism\nFundamentals as a Group 2 course.\n4 Students should meet with their advisers about appropriate courses from Groups 1, 2 and 3.\n5 Electives must be selected from courses outside the School of Communication and Journalism. Students must see their\nadvisers for appropriate electives.",
+          "pages": [943], "note": ""
+        },
+        "program_admission_requirements_raw": {
+          "value": "Students must apply for admission to the JRNL major. Before applying, students must: 1) Have a minimum of a 2.3 GPA in ENGL 1120\nand a Core Social Science course*; 2) Complete ENGL 1120, CMJN 2100, and a Core Social Science course* with a C or better; 3)\nSuccessfully pass JRNL 1AA0 or JRNL 1100 with a “B” or better; 4) Complete JRNL 2210 with a “C” or better; 5) Successfully complete\n30 hours of degree-applicable course credits (including AP and proficiency credits; and 6) Write a 300-word essay explaining how the\napplicant expects to contribute to the field of Journalism and his/her career goals. See the School adviser or the associate director\nfor Journalism for further information. Students who transfer to Auburn University must apply to the JRNL major and complete one\nsemester at Auburn University before applying for admission. Transfer students are required to take a minimum of 24 hours in the AU\nJRNL program.\n\n* May not use a History course to fulfill the Core Social Science requirement",
+          "pages": [942],
+          "note": "The unmatched parenthesis after including AP and proficiency credits is printed."
+        },
+        "program_graduation_requirements_raw": {"value": "Total Hours: 120", "pages": [943], "note": "Curriculum and its footnotes supply the detailed requirements."},
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": ""},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "", "pages": [], "note": "Freshman through Senior headings do not state a duration in years."},
+        "program_duration_years_max": {"value": "", "pages": [], "note": ""},
+        "general_education_credits_required": {"value": "", "pages": [], "note": "No aggregate printed; individual core rows are not summed."},
+        "college_core_credits_required": {"value": "", "pages": [], "note": "No aggregate printed; individual College Core rows are not summed."},
+        "major_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_elective_credits_required": {"value": "", "pages": [], "note": "No aggregate printed; group selections are not summed."},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": ""},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": "No aggregate printed; term elective rows are preserved separately."},
+        "internship_credits_required": {"value": "3", "pages": [943], "note": "Junior Summer JRNL 4920 Journalism Internship."},
+        "internship_hours_required": {"value": "", "pages": [], "note": "Clock hours are not stated in this program entry."},
+        "capstone_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "noncredit_requirements_raw": {"value": "UNIV 4AA0 Creed to Succeed", "pages": [943], "note": "Senior Spring table lists 0 hours."},
+        "program_accreditation_raw": {"value": "", "pages": [], "note": ""},
+        "college_description_raw": {
+          "value": "Majors in Liberal Arts prepare students for immediate employment after receiving undergraduate degrees, for example, as journalists,\npublic relations experts, archivists, interpreter/translators, curators, social scientists, counselors, fine arts and entertainment industry\nprofessionals, education support specialists, management professionals, or technical communicators. Students also receive strong\nacademic backgrounds for graduate study or professional education. The College of Liberal Arts consists of four academic areas, each\nof which is divided further into departments and the program in Interdisciplinary University Studies.",
+          "pages": [782],
+          "note": "Interword layout spacing reduced to single spaces."
+        },
+        "department_description_raw": {
+          "value": "Majors from the School of Communication and Journalism are employed as HR managers, event coordinators, account executives,\nresearch associates, project managers, public affairs directors, news and sports reporters, anchors, film editors, cinematographers,\nproducers, public relations specialists, not-for-profit managers, magazine writers, and legislative aides. The School offers\nundergraduate degree programs in Communication, Journalism, Public Relations, and Media Studies. Options within these degree\nprograms include Journalism-Sports Production (JRSP) and Visual Media (MDIV). These programs offer students opportunities to\ncreate and understand the transmission and reception of messages within specific contexts.",
+          "pages": [912],
+          "note": "School-level overview."
+        },
+        "major_description_raw": {"value": "", "pages": [], "note": "The available descriptive paragraph applies to the school."},
+        "concentration_description_raw": {"value": "Options within these degree\nprograms include Journalism-Sports Production (JRSP) and Visual Media (MDIV).", "pages": [912], "note": "An option-identification sentence, not a dedicated Sports Production description."},
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {"value": "", "pages": [], "note": ""},
+        "program_career_outcomes_raw": {
+          "value": "Majors from the School of Communication and Journalism are employed as HR managers, event coordinators, account executives,\nresearch associates, project managers, public affairs directors, news and sports reporters, anchors, film editors, cinematographers,\nproducers, public relations specialists, not-for-profit managers, magazine writers, and legislative aides.",
+          "pages": [912], "note": "Shared school-level career statement."
+        },
+        "program_pedagogy_raw": {"value": "", "pages": [], "note": ""},
+        "program_experiential_learning_raw": {"value": "JRNL 4920 Journalism Internship", "pages": [943], "note": "Required Junior Summer course, listed for 3 hours."},
+        "description_scope": {"value": "", "pages": [], "note": "Available overview has school scope. A schema vocabulary value would be derived."},
+        "description_source_heading_raw": {"value": "School of Communication & Journalism", "pages": [912], "note": ""},
+        "program_curriculum_structure_raw": {"value": "", "pages": [], "note": "The curriculum provides year and term headings rather than a narrative structure description."},
+        "thesis_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "research_project_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "clinical_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {"value": "", "pages": [], "note": ""},
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {
+          "value": "Transfer students are required to take a minimum of 24 hours in the AU\nJRNL program.",
+          "pages": [942], "note": "Explicit transfer-student condition."
+        },
+        "program_delivery_format_raw": {"value": "", "pages": [], "note": ""},
+        "total_required_credits_min": {"value": "120", "pages": [943], "note": "Printed Total Hours."},
+        "total_required_credits_max": {"value": "120", "pages": [943], "note": "Printed curriculum total, not an explicit maximum-enrollment rule."},
+        "degree_description_raw": {
+          "value": "Majors from the School of Communication and Journalism are employed as HR managers, event coordinators, account executives,\nresearch associates, project managers, public affairs directors, news and sports reporters, anchors, film editors, cinematographers,\nproducers, public relations specialists, not-for-profit managers, magazine writers, and legislative aides. The School offers\nundergraduate degree programs in Communication, Journalism, Public Relations, and Media Studies. Options within these degree\nprograms include Journalism-Sports Production (JRSP) and Visual Media (MDIV). These programs offer students opportunities to\ncreate and understand the transmission and reception of messages within specific contexts.",
+          "pages": [912], "note": "Shared school overview; no dedicated option description accompanies pages 942–943."
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "Journalism — Sports Production Option",
+          "path_raw": ["Journalism — Sports Production Option"],
+          "operator": "all",
+          "credits_min": "120", "credits_max": "120", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Total Hours: 120",
+          "footnote_raw": "1 Students are required to complete a two-course history sequence or a two-course literature sequence. They are also required to\ncomplete one Core History or Core Literature in the discipline not selected as the sequence.\n2 COMM 1000 fulfills SLO 7.\n3 If students do not pass the JRNL 1AA0 Journalism Fundamentals Entrance Exam, they must take JRNL 1100 Journalism\nFundamentals as a Group 2 course.\n4 Students should meet with their advisers about appropriate courses from Groups 1, 2 and 3.\n5 Electives must be selected from courses outside the School of Communication and Journalism. Students must see their\nadvisers for appropriate electives.",
+          "pages": [942, 943], "items": []
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Journalism — Sports Production Option", "Freshman", "Fall"],
+          "operator": "all",
+          "credits_min": "16", "credits_max": "16", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [942],
+          "items": [
+            {"order": 1, "item_raw": "ENGL 1100 English Composition I", "course_codes": ["ENGL 1100"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [942]},
+            {"order": 2, "item_raw": "Core History1", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": ["1"], "pages": [942]},
+            {"order": 3, "item_raw": "Core Social Science", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [942]},
+            {"order": 4, "item_raw": "Core Math", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [942]},
+            {"order": 5, "item_raw": "Foreign Language I (College Core)", "course_codes": [], "hours": "4", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [942]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Journalism — Sports Production Option", "Freshman", "Spring"],
+          "operator": "all",
+          "credits_min": "16", "credits_max": "16", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [942],
+          "items": [
+            {"order": 1, "item_raw": "ENGL 1120 English Composition II", "course_codes": ["ENGL 1120"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [942]},
+            {"order": 2, "item_raw": "COMM 1000 Public Speaking2", "course_codes": ["COMM 1000"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": ["2"], "pages": [942]},
+            {"order": 3, "item_raw": "Core Social Science", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [942]},
+            {"order": 4, "item_raw": "Foreign Language II (College Core)", "course_codes": [], "hours": "4", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [942]},
+            {"order": 5, "item_raw": "Course from Journalism Group 1 or\n23 & 4", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": ["3", "4"], "pages": [942]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Journalism — Sports Production Option", "Sophomore", "Fall"],
+          "operator": "all",
+          "credits_min": "16", "credits_max": "16", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [942, 943],
+          "items": [
+            {"order": 1, "item_raw": "Core Literature1", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": ["1"], "pages": [942]},
+            {"order": 2, "item_raw": "Core Science I", "course_codes": [], "hours": "4", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [942]},
+            {"order": 3, "item_raw": "Core Fine Arts", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [942]},
+            {"order": 4, "item_raw": "JRNL 2210 Newswriting", "course_codes": ["JRNL 2210"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [943]},
+            {"order": 5, "item_raw": "CMJN 2100 Concepts in\nCommunications and Journalism", "course_codes": ["CMJN 2100"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [943]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Journalism — Sports Production Option", "Sophomore", "Spring"],
+          "operator": "all",
+          "credits_min": "15", "credits_max": "15", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [942, 943],
+          "items": [
+            {"order": 1, "item_raw": "Core Humanities or Literature to\ncomplete sequence1", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": ["1"], "pages": [942]},
+            {"order": 2, "item_raw": "Core Science II", "course_codes": [], "hours": "4", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [942]},
+            {"order": 3, "item_raw": "Core Social Science or Core\nHistory to complete sequence1", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": ["1"], "pages": [942]},
+            {"order": 4, "item_raw": "CMJN 3410 Introduction to Sports\nVideo Production", "course_codes": ["CMJN 3410"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [943]},
+            {"order": 5, "item_raw": "LBAR 2010 Liberal Arts Careers\nPreparation (College Core)", "course_codes": ["LBAR 2010"], "hours": "2", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [943]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Journalism — Sports Production Option", "Junior", "Fall"],
+          "operator": "all",
+          "credits_min": "15", "credits_max": "15", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [943],
+          "items": [
+            {"order": 1, "item_raw": "CMJN 3510 Control Room\nOperations", "course_codes": ["CMJN 3510"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [943]},
+            {"order": 2, "item_raw": "Course from Journalism Group 1 or\n24", "course_codes": [], "hours": "6", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": ["4"], "pages": [943]},
+            {"order": 3, "item_raw": "Electives5", "course_codes": [], "hours": "6", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": ["5"], "pages": [943]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Journalism — Sports Production Option", "Junior", "Spring"],
+          "operator": "all",
+          "credits_min": "15", "credits_max": "15", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [943],
+          "items": [
+            {"order": 1, "item_raw": "Course from Journalism Group 1 or\n24", "course_codes": [], "hours": "9", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": ["4"], "pages": [943]},
+            {"order": 2, "item_raw": "Electives5", "course_codes": [], "hours": "6", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": ["5"], "pages": [943]}
+          ]
+        },
+        {
+          "name_raw": "Summer",
+          "path_raw": ["Journalism — Sports Production Option", "Junior", "Summer"],
+          "operator": "all",
+          "credits_min": "3", "credits_max": "3", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [943],
+          "items": [{"order": 1, "item_raw": "JRNL 4920 Journalism Internship", "course_codes": ["JRNL 4920"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Summer", "footnote_markers": [], "pages": [943]}]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Journalism — Sports Production Option", "Senior", "Fall"],
+          "operator": "all",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [943],
+          "items": [
+            {"order": 1, "item_raw": "CMJN 4000 Mass Media Law and\nRegulation", "course_codes": ["CMJN 4000"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [943]},
+            {"order": 2, "item_raw": "Course from Journalism Group 1,\n2, or 34", "course_codes": [], "hours": "6", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": ["4"], "pages": [943]},
+            {"order": 3, "item_raw": "Electives5", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": ["5"], "pages": [943]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Journalism — Sports Production Option", "Senior", "Spring"],
+          "operator": "all",
+          "credits_min": "12", "credits_max": "12", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [943],
+          "items": [
+            {"order": 1, "item_raw": "Course from Journalism Group 1,\n2, or 34", "course_codes": [], "hours": "6", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": ["4"], "pages": [943]},
+            {"order": 2, "item_raw": "Electives5", "course_codes": [], "hours": "6", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": ["5"], "pages": [943]},
+            {"order": 3, "item_raw": "UNIV 4AA0 Creed to Succeed", "course_codes": ["UNIV 4AA0"], "hours": "0", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [943]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reading Education — MEd/MS, PhD",
+      "split": "dev",
+      "pdf_pages": [401, 1467, 1468, 1495, 1496],
+      "fields": {
+        "major_name_raw": {"value": "Reading Education", "pages": [1495], "note": ""},
+        "concentration_name_raw": {"value": "", "pages": [], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": "A local identifier is not printed."},
+        "program_record_type": {"value": "", "pages": [], "note": "The sampled heading contains separate MEd, MS and PhD curricula, not a stated combined pathway."},
+        "program_learning_outcomes_raw": {"value": "", "pages": [], "note": ""},
+        "program_requirements_raw": {
+          "value": "Reading Education — MEd (Certification, Online Option Available)\nCode Title Hours\nReading Specialist: Class A Program Checklist for Teaching Field\nTeaching Field: 18 hours\nAt least 1/3 of the program shall be teaching field courses.\nCTRD 6000 Language and Literacy in the Content Areas 3\nCTRD 6700 Developmental Reading K-12 3\nCTRD 7400 Assessment and Instruction for Reading Intervention 3\nCTRD 7510 Research Studies in Reading Education 3\nCTRD 7520 Curriculum and Teaching in Reading Education 3\nCTRD 7530 Organization of Program in Reading Education 3\nSurvey of Special Education / Diversity Course\nSee RSED 6000 in Additional Courses AND CTRD 6000 in Teaching Field 1\nAdditional Courses: 6 hours 6\nCTRD 7990 Research and Thesis\nRSED 6000 Advanced Survey of Exceptionality 1\nOther advisor-approved supporting courses 6000 level and above 2\nInternship: 6 hours\nCTRD 7920 Clinical Residency (with CTRD 7400) 2\nCTRD 7920 Clinical Residency (with CTRD 7520) 2\nCTRD 7920 Clinical Residency (with CTRD 7530) 2\nTotal Hours 30\n\nReading Education — MS (Non-certification, Online Option Available)\nCode Title Hours\nReading Education - MS (Non-certification)\nCTSE 7000 Orientation to Teaching and Learning 1\nCTSE 7800 Capstone in Teaching and Learning 2\nCTRD 6000 Language and Literacy in the Content Areas 3\nSelect 9 hours of CTRD (Reading Education) Advisor approved courses 9\nSelect 15 hours of Advisor approved Electives 15\nTotal Hours 30\n\nReading Education — PhD\nCode Title Hours\nReading Education - PhD\nCTRD 6710 Literacy and Inquiry in the Content Areas: Grades 6-12 3\nCTRD 7400 Assessment and Instruction for Reading Intervention 3\nCTRD 7510 Research Studies in Reading Education 3\nCTRD 7520 Curriculum and Teaching in Reading Education 3\nCTRD 7530 Organization of Program in Reading Education 3\nCTRD 7920 Clinical Residency 6\nCTRD 8990 Research and Dissertation 10\nERMA 7200 Basic Methods in Education Research 3\nERMA 7210 Theory and Methodology of Qualitative Research 3\nSelect 43 Hours in @ 6000-8999 43\nTotal Hours 80",
+          "pages": [1495, 1496],
+          "note": "Tables flattened with column spacing reduced to single spaces. Footnotes are transcribed separately. The 90-hour total above the Reading Education heading belongs to the preceding program."
+        },
+        "program_requirements_footnotes_raw": {
+          "value": "1 RSED 6000 Advanced Survey of Exceptionality must be completed if survey of special education course was not completed\nfor prior level certification. If a survey of special education course was completed for prior level certification, the state diversity\ncourse requirement is fulfilled with CTRD 6000 Language and Literacy.\n2 Supporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet Class B certification requirements may not be used to meet requirements for Class A certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.",
+          "pages": [1495], "note": "These footnotes accompany the MEd curriculum."
+        },
+        "program_admission_requirements_raw": {
+          "value": "Applicants to Master’s degree programs must satisfy the Graduate School’s admission requirements. Departmental admission\nrequirements include a bachelor’s degree from an accredited college or university and meet current ALSDE or Program GPA\nrequirements at the time of unconditional admissions. The GPA must be documented on the official transcript of the degree granting\ninstitution and must be the GPA that was used as the basis for granting the degree, not a GPA that includes post-degree courses.\nAdmission requirements also include academic good standing at the institution last attended, letters of recommendation, current\nresume, clear background check, and approval by the department.\n\nAdmission to the MEd\ncertification program in reading education includes (a) a valid bachelor's-level professional educator certificate in early childhood\neducation, elementary education, or collaborative special education teacher Grades K-6 and two full years of full-time classroom\nteaching experience or (b) a valid bachelor's-level professional educator certificate in any area of education, two full years of full-time\nclassroom teaching experience, and a passing score on the Praxis II Teaching Reading test validated for use in Alabama.\n\nApplicants to PhD programs must satisfy the Graduate School’s admission requirements. Departmental admission requirements include\na competitive GRE score, current resume, statement of purpose, letters of recommendation, and approval by the department.",
+          "pages": [1467, 1468],
+          "note": "Reading-specific MEd admission sentence starts at the end of page 1467 and continues on page 1468. Other excerpts are shared departmental rules."
+        },
+        "program_graduation_requirements_raw": {
+          "value": "Traditional MEd certification programs and MS non-certification programs require a minimum of 30 semester hours and a\ncomprehensive examination. Requirements for MEd certification programs in reading education and ESOL include a passing score on\nthe appropriate content subject assessment.\n\nAll doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research methods, statistics, and\nfoundations of education courses are components of all doctoral programs. The remaining hours are divided between the area of\nspecialization and approved support courses. Plans of study for students in secondary education fields must contain at least 30\nsemester hours of graduate courses in the appropriate teaching fields. After satisfactory completion of coursework and a general written\nand oral examination, the student advances to candidacy. Doctoral students must register for at least 10 semester hours of doctoral\nresearch while completing a dissertation. Doctoral students must enroll each semester during their program.\n\nIn addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet Class B certification requirements may not be used to meet requirements for Class A certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.",
+          "pages": [1468, 1495],
+          "note": "Last three sentences are MEd footnote text. The departmental doctoral paragraph retains its conditional secondary-education sentence without assuming that it governs Reading Education."
+        },
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": "Historical certification-policy dates are not program effective dates."},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_max": {"value": "", "pages": [], "note": ""},
+        "general_education_credits_required": {"value": "", "pages": [], "note": ""},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": "The MEd labels 18 hours Teaching Field; no major-core reclassification inferred."},
+        "major_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": "The six-hour MEd Additional Courses block includes thesis, special education and supporting-course entries without a separate supporting-course total."},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": "The MS prints 15 hours of advisor-approved electives, not explicitly free electives."},
+        "internship_credits_required": {"value": "6", "pages": [1495], "note": "MEd only: Internship: 6 hours."},
+        "internship_hours_required": {"value": "", "pages": [], "note": "Clock hours are not stated."},
+        "capstone_requirement_raw": {"value": "CTSE 7800 Capstone in Teaching and Learning", "pages": [1495], "note": "MS curriculum; listed for 2 hours."},
+        "noncredit_requirements_raw": {
+          "value": "Traditional MEd certification programs and MS non-certification programs require a minimum of 30 semester hours and a\ncomprehensive examination. Requirements for MEd certification programs in reading education and ESOL include a passing score on\nthe appropriate content subject assessment.\n\nAfter satisfactory completion of coursework and a general written\nand oral examination, the student advances to candidacy.",
+          "pages": [1468],
+          "note": "Shared examination requirements, with MEd/MS and doctoral applicability retained. No zero-credit amounts are printed."
+        },
+        "program_accreditation_raw": {
+          "value": "All graduate teacher\ncertification programs are approved by the Alabama State Board of Education (ALSBE). Auburn University's College of Education is\naccredited through the Council for the Accreditation of Educator Preparation (CAEP).",
+          "pages": [1467],
+          "note": "Certification-program approval and college accreditation are stated at their shared scopes."
+        },
+        "college_description_raw": {
+          "value": "THE COLLEGE OF EDUCATION prepares competent, committed, and reflective professionals to help build a better future for\nindividuals, our state, our nation, and our world. Educator preparation majors as well as health- and rehabilitation-related majors are\noffered in the Department of Curriculum and Teaching; Department of Educational Foundations, Leadership, and Technology; School of\nKinesiology; and Department of Special Education, Rehabilitation, and Counseling.",
+          "pages": [401], "note": ""
+        },
+        "department_description_raw": {
+          "value": "The Department of Curriculum and Teaching offers graduate degree programs leading to the Master's of Education (certification\noption), Master’s of Science (non-certification option), Education Specialist, and Doctor of Philosophy. All graduate teacher\ncertification programs are approved by the Alabama State Board of Education (ALSBE). Auburn University's College of Education is\naccredited through the Council for the Accreditation of Educator Preparation (CAEP). Music education programs are also accredited by\nthe National Association of Schools of Music (NASM).",
+          "pages": [1467],
+          "note": "The final sentence concerns music education, retained as part of the shared department paragraph."
+        },
+        "major_description_raw": {"value": "", "pages": [], "note": "No separate Reading Education descriptive paragraph accompanies the sampled heading."},
+        "concentration_description_raw": {"value": "", "pages": [], "note": ""},
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {"value": "", "pages": [], "note": ""},
+        "program_career_outcomes_raw": {
+          "value": "MS non-\ncertification programs provide interdisciplinary graduate-level education for community-based or international educators who do not\nwish to gain teacher certification/licensure in the United States.",
+          "pages": [1467],
+          "note": "Shared MS statement; the printed line-end hyphen is retained."
+        },
+        "program_pedagogy_raw": {"value": "Traditional MEd certification programs offer advanced study in pedagogy.", "pages": [1467], "note": "Shared traditional-MEd statement."},
+        "program_experiential_learning_raw": {"value": "Internship: 6 hours", "pages": [1495], "note": "MEd; three CTRD 7920 Clinical Residency rows follow."},
+        "description_scope": {"value": "", "pages": [], "note": "The available overview has department scope. A schema vocabulary value would be derived."},
+        "description_source_heading_raw": {"value": "Curriculum and Teaching — Graduate Certificates, MEd, MS, EdS, PhD", "pages": [1467], "note": ""},
+        "program_curriculum_structure_raw": {
+          "value": "All doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research methods, statistics, and\nfoundations of education courses are components of all doctoral programs. The remaining hours are divided between the area of\nspecialization and approved support courses.",
+          "pages": [1468], "note": "Shared departmental doctoral statement."
+        },
+        "thesis_requirement_raw": {
+          "value": "CTRD 7990 Research and Thesis\n\nDoctoral students must register for at least 10 semester hours of doctoral\nresearch while completing a dissertation.",
+          "pages": [1495, 1468],
+          "note": "CTRD 7990 appears within the MEd six-hour Additional Courses block without individual hours or an explicit statement that every student must take it. The second excerpt applies to doctoral programs."
+        },
+        "research_project_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "clinical_requirement_raw": {
+          "value": "CTRD 7920 Clinical Residency (with CTRD 7400)\nCTRD 7920 Clinical Residency (with CTRD 7520)\nCTRD 7920 Clinical Residency (with CTRD 7530)\n\nCTRD 7920 Clinical Residency",
+          "pages": [1495, 1496],
+          "note": "MEd lists three separate 2-hour rows. PhD lists one 6-hour row. Repeated MEd course code is intentional."
+        },
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {
+          "value": "Individuals completing State-approved MEd certification programs are eligible to apply for Alabama Class A certification;",
+          "pages": [1468],
+          "note": "Shared MEd statement, excerpt ending at the printed semicolon. The Reading MS heading explicitly states Non-certification."
+        },
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": "Clinical Residency is a curricular clinical experience, not an institutional residency rule."},
+        "program_delivery_format_raw": {
+          "value": "Reading Education — MEd (Certification, Online Option Available)\nReading Education — MS (Non-certification, Online Option Available)",
+          "pages": [1495],
+          "note": "Online wording is printed for MEd and MS; no delivery format is stated on the PhD heading."
+        },
+        "total_required_credits_min": {"value": "", "pages": [], "note": "Separate printed totals: MEd 30, MS 30, PhD 80. No single total for the sampled heading."},
+        "total_required_credits_max": {"value": "", "pages": [], "note": "A range across separate curricula would be inferred."},
+        "degree_description_raw": {
+          "value": "The Department of Curriculum and Teaching offers graduate degree programs leading to the Master's of Education (certification\noption), Master’s of Science (non-certification option), Education Specialist, and Doctor of Philosophy. All graduate teacher\ncertification programs are approved by the Alabama State Board of Education (ALSBE). Auburn University's College of Education is\naccredited through the Council for the Accreditation of Educator Preparation (CAEP). Music education programs are also accredited by\nthe National Association of Schools of Music (NASM).",
+          "pages": [1467],
+          "note": "Shared department overview, not a Reading Education-specific description."
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "Reading Education — MEd (Certification, Online Option Available)",
+          "path_raw": ["Reading Education — MEd (Certification, Online Option Available)"],
+          "operator": "all",
+          "credits_min": "30", "credits_max": "30", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Reading Specialist: Class A Program Checklist for Teaching Field\nTotal Hours 30",
+          "footnote_raw": "In addition to the Graduate School requirement of a cumulative 3.0 GPA on all AU courses carrying graduate credit, a minimum\ncumulative GPA of 3.25 is required on all courses used to meet program requirements.\nCoursework used to meet Class B certification requirements may not be used to meet requirements for Class A certification.\nAll substitutions for required courses must be approved using the Course Substitution Form, including transfer work.",
+          "pages": [1495], "items": []
+        },
+        {
+          "name_raw": "Teaching Field: 18 hours",
+          "path_raw": ["Reading Education — MEd (Certification, Online Option Available)", "Teaching Field: 18 hours"],
+          "operator": "all",
+          "credits_min": "18", "credits_max": "18", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "At least 1/3 of the program shall be teaching field courses.",
+          "footnote_raw": "", "pages": [1495],
+          "items": [
+            {"order": 1, "item_raw": "CTRD 6000 Language and Literacy in the Content Areas", "course_codes": ["CTRD 6000"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 2, "item_raw": "CTRD 6700 Developmental Reading K-12", "course_codes": ["CTRD 6700"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 3, "item_raw": "CTRD 7400 Assessment and Instruction for Reading Intervention", "course_codes": ["CTRD 7400"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 4, "item_raw": "CTRD 7510 Research Studies in Reading Education", "course_codes": ["CTRD 7510"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 5, "item_raw": "CTRD 7520 Curriculum and Teaching in Reading Education", "course_codes": ["CTRD 7520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 6, "item_raw": "CTRD 7530 Organization of Program in Reading Education", "course_codes": ["CTRD 7530"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]}
+          ]
+        },
+        {
+          "name_raw": "Survey of Special Education / Diversity Course",
+          "path_raw": ["Reading Education — MEd (Certification, Online Option Available)", "Survey of Special Education / Diversity Course"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "See RSED 6000 in Additional Courses AND CTRD 6000 in Teaching Field",
+          "footnote_raw": "RSED 6000 Advanced Survey of Exceptionality must be completed if survey of special education course was not completed\nfor prior level certification. If a survey of special education course was completed for prior level certification, the state diversity\ncourse requirement is fulfilled with CTRD 6000 Language and Literacy.",
+          "pages": [1495],
+          "items": [{"order": 1, "item_raw": "See RSED 6000 in Additional Courses AND CTRD 6000 in Teaching Field 1", "course_codes": ["RSED 6000", "CTRD 6000"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1495]}]
+        },
+        {
+          "name_raw": "Additional Courses: 6 hours",
+          "path_raw": ["Reading Education — MEd (Certification, Online Option Available)", "Additional Courses: 6 hours"],
+          "operator": "choose_credits",
+          "credits_min": "6", "credits_max": "6", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Additional Courses: 6 hours",
+          "footnote_raw": "RSED 6000 Advanced Survey of Exceptionality must be completed if survey of special education course was not completed\nfor prior level certification. If a survey of special education course was completed for prior level certification, the state diversity\ncourse requirement is fulfilled with CTRD 6000 Language and Literacy.\nSupporting courses must be applicable to the area of certification (e.g., research, assessment/evaluation, classroom\nmanagement, pedagogy, human behavior/development, foundations, technology, teaching field).",
+          "pages": [1495],
+          "items": [
+            {"order": 1, "item_raw": "CTRD 7990 Research and Thesis", "course_codes": ["CTRD 7990"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 2, "item_raw": "RSED 6000 Advanced Survey of Exceptionality 1", "course_codes": ["RSED 6000"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": ["1"], "pages": [1495]},
+            {"order": 3, "item_raw": "Other advisor-approved supporting courses 6000 level and above 2", "course_codes": [], "hours": "", "noncourse": true, "recommended_year": "", "recommended_term": "", "footnote_markers": ["2"], "pages": [1495]}
+          ]
+        },
+        {
+          "name_raw": "Internship: 6 hours",
+          "path_raw": ["Reading Education — MEd (Certification, Online Option Available)", "Internship: 6 hours"],
+          "operator": "all",
+          "credits_min": "6", "credits_max": "6", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "", "footnote_raw": "", "pages": [1495],
+          "items": [
+            {"order": 1, "item_raw": "CTRD 7920 Clinical Residency (with CTRD 7400)", "course_codes": ["CTRD 7920", "CTRD 7400"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 2, "item_raw": "CTRD 7920 Clinical Residency (with CTRD 7520)", "course_codes": ["CTRD 7920", "CTRD 7520"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 3, "item_raw": "CTRD 7920 Clinical Residency (with CTRD 7530)", "course_codes": ["CTRD 7920", "CTRD 7530"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]}
+          ]
+        },
+        {
+          "name_raw": "Reading Education — MS (Non-certification, Online Option Available)",
+          "path_raw": ["Reading Education — MS (Non-certification, Online Option Available)"],
+          "operator": "all",
+          "credits_min": "30", "credits_max": "30", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Reading Education - MS (Non-certification)\nTotal Hours 30",
+          "footnote_raw": "", "pages": [1495, 1496],
+          "items": [
+            {"order": 1, "item_raw": "CTSE 7000 Orientation to Teaching and Learning", "course_codes": ["CTSE 7000"], "hours": "1", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 2, "item_raw": "CTSE 7800 Capstone in Teaching and Learning", "course_codes": ["CTSE 7800"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]},
+            {"order": 3, "item_raw": "CTRD 6000 Language and Literacy in the Content Areas", "course_codes": ["CTRD 6000"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1495]}
+          ]
+        },
+        {
+          "name_raw": "Select 9 hours of CTRD (Reading Education) Advisor approved courses",
+          "path_raw": ["Reading Education — MS (Non-certification, Online Option Available)", "Select 9 hours of CTRD (Reading Education) Advisor approved courses"],
+          "operator": "choose_credits",
+          "credits_min": "9", "credits_max": "9", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 9 hours of CTRD (Reading Education) Advisor approved courses",
+          "footnote_raw": "", "pages": [1495], "items": []
+        },
+        {
+          "name_raw": "Select 15 hours of Advisor approved Electives",
+          "path_raw": ["Reading Education — MS (Non-certification, Online Option Available)", "Select 15 hours of Advisor approved Electives"],
+          "operator": "choose_credits",
+          "credits_min": "15", "credits_max": "15", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 15 hours of Advisor approved Electives",
+          "footnote_raw": "", "pages": [1496], "items": []
+        },
+        {
+          "name_raw": "Reading Education — PhD",
+          "path_raw": ["Reading Education — PhD"],
+          "operator": "all",
+          "credits_min": "80", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Reading Education - PhD\nTotal Hours 80",
+          "footnote_raw": "", "pages": [1496],
+          "items": [
+            {"order": 1, "item_raw": "CTRD 6710 Literacy and Inquiry in the Content Areas: Grades 6-12", "course_codes": ["CTRD 6710"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]},
+            {"order": 2, "item_raw": "CTRD 7400 Assessment and Instruction for Reading Intervention", "course_codes": ["CTRD 7400"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]},
+            {"order": 3, "item_raw": "CTRD 7510 Research Studies in Reading Education", "course_codes": ["CTRD 7510"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]},
+            {"order": 4, "item_raw": "CTRD 7520 Curriculum and Teaching in Reading Education", "course_codes": ["CTRD 7520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]},
+            {"order": 5, "item_raw": "CTRD 7530 Organization of Program in Reading Education", "course_codes": ["CTRD 7530"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]},
+            {"order": 6, "item_raw": "CTRD 7920 Clinical Residency", "course_codes": ["CTRD 7920"], "hours": "6", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]},
+            {"order": 7, "item_raw": "CTRD 8990 Research and Dissertation", "course_codes": ["CTRD 8990"], "hours": "10", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]},
+            {"order": 8, "item_raw": "ERMA 7200 Basic Methods in Education Research", "course_codes": ["ERMA 7200"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]},
+            {"order": 9, "item_raw": "ERMA 7210 Theory and Methodology of Qualitative Research", "course_codes": ["ERMA 7210"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1496]}
+          ]
+        },
+        {
+          "name_raw": "Select 43 Hours in @ 6000-8999",
+          "path_raw": ["Reading Education — PhD", "Select 43 Hours in @ 6000-8999"],
+          "operator": "choose_credits",
+          "credits_min": "43", "credits_max": "43", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Select 43 Hours in @ 6000-8999",
+          "footnote_raw": "", "pages": [1496], "items": []
+        },
+        {
+          "name_raw": "Master’s Degree Programs (MEd/MS)",
+          "path_raw": ["Curriculum and Teaching — Graduate Certificates, MEd, MS, EdS, PhD", "Master’s Degree Programs (MEd/MS)"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "Traditional MEd certification programs and MS non-certification programs require a minimum of 30 semester hours and a\ncomprehensive examination. Requirements for MEd certification programs in reading education and ESOL include a passing score on\nthe appropriate content subject assessment.",
+          "footnote_raw": "", "pages": [1468], "items": []
+        },
+        {
+          "name_raw": "Doctor of Philosophy Degree Programs (PhD)",
+          "path_raw": ["Curriculum and Teaching — Graduate Certificates, MEd, MS, EdS, PhD", "Doctor of Philosophy Degree Programs (PhD)"],
+          "operator": "rule_only",
+          "credits_min": "", "credits_max": "", "course_count_min": "", "course_count_max": "",
+          "rule_raw": "All doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research methods, statistics, and\nfoundations of education courses are components of all doctoral programs. The remaining hours are divided between the area of\nspecialization and approved support courses. Plans of study for students in secondary education fields must contain at least 30\nsemester hours of graduate courses in the appropriate teaching fields. After satisfactory completion of coursework and a general written\nand oral examination, the student advances to candidacy. Doctoral students must register for at least 10 semester hours of doctoral\nresearch while completing a dissertation. Doctoral students must enroll each semester during their program.",
+          "footnote_raw": "", "pages": [1468], "items": []
+        }
+      ]
+    }
+  ],
+  "university_01": {"fields": {}},
+  "notes": "Independent extraction from the allowed reference text and PDF, with field meanings from the allowed documentation. No runs, output, parity report, structure report or pipeline output was read. No files were modified. Owner checks first: (1) Social Science Education covers eight curricula; the 36-hour alternative MEd tables conditionally become 33 hours. (2) History PhD narrative on pages 1555–1556 adds level, research-seminar, minor-field, breadth-field, World History, examination, dissertation and language rules beyond its page-1557 table; HIST 7690 is explicitly an example, not a universally required course. (3) Journalism course-group pools are not printed in this entry; no eligible course list was invented. Its year/term placement is recorded without asserting mandatory sequencing. (4) Reading MEd Additional Courses has a six-hour total but no individual credit allocations or explicit selection verb; choose_credits is a provisional structural interpretation requiring owner review, and CTRD 7990 is not asserted mandatory for every student. Reading MEd repeats CTRD 7920 in three distinct two-hour rows. (5) Noncourse=true on unnamed course selections denotes an item without a specific course code, not a claim that the requirement involves no coursework. (6) Derived identifiers and schema classification values are blank under the verbatim-only instruction. Shared narrative excerpts retain their actual scope in notes. Tables use single spaces between columns; superscript footnote digits are serialized as ordinary digits, with markers separately identified. Multi-award sample headings remain one sampled object each, with separate curriculum groups and no inferred aggregate credit range."
+}

@@ -1,0 +1,96 @@
+split dev; results runs/20261203T024156_dev_program_requirements_v6_qwen3.7-flash/results.json; L3 run runs/20261130T142714_auburn-university
+memberships: recall 54/56, precision 54/54
+groups: recall 60/73, precision 38/99 (our groups matched to a gold group)
+  operator: 34/60 on matched groups
+  credits_min: 20/45 on matched groups
+  credits_max: 21/45 on matched groups
+  count_min: 0/0 on matched groups
+  count_max: 0/0 on matched groups
+  value History — PhD g1 operator: gold 'all', ours 'rule_only'
+  value History — PhD g1 credits_min: gold '65', ours None
+  value History — PhD g5 operator: gold 'one_of', ours 'rule_only'
+  value Horticulture — ABM g1 operator: gold 'choose_credits', ours 'rule_only'
+  miss  Horticulture — ABM g4: 'ENTM 4020 Economic Entomology\nor 3040 General Entomology'
+  miss  Horticulture — ABM g6: 'Core Literature II or Core\nHumanities'
+  miss  Horticulture — ABM g12: 'Select 7 Credits in 6000-8999'
+  value Horticulture — ABM g13 credits_min: gold '10', ours '11'
+  value Horticulture — ABM g13 credits_max: gold '10', ours '11'
+  miss  Horticulture — ABM g14: 'Select 6 credits in 6000-8999'
+  miss  Horticulture — ABM g15: 'To be considered for admission, students must have at least 45 hours of credit, with at least 24 hou'
+  miss  Horticulture — ABM g16: 'Students earning a B or higher in a graduate course can apply the course credit toward the undergrad'
+  value Journalism — Sports Production Option g1 operator: gold 'all', ours None
+  miss  Journalism — Sports Production Option g7: '[]'
+  miss  Journalism — Sports Production Option gnew1: 'Students are required to complete a two-course history sequence or a two-course literature sequence.'
+  value Social Science Education: General Social g1 operator: gold 'all', ours 'rule_only'
+  value Social Science Education: General Social g1 credits_min: gold '33', ours None
+  value Social Science Education: General Social g1 credits_max: gold '36', ours None
+  value Social Science Education: General Social g2 operator: gold 'choose_credits', ours 'rule_only'
+  value Social Science Education: General Social g2 credits_min: gold '12', ours None
+  value Social Science Education: General Social g2 credits_max: gold '12', ours None
+  value Social Science Education: General Social g3 operator: gold 'all', ours 'rule_only'
+  value Social Science Education: General Social g3 credits_min: gold '21', ours None
+  value Social Science Education: General Social g3 credits_max: gold '24', ours None
+  value Social Science Education: General Social g5 operator: gold 'choose_credits', ours 'rule_only'
+  value Social Science Education: General Social g5 credits_min: gold '12', ours None
+  value Social Science Education: General Social g5 credits_max: gold '12', ours None
+  value Social Science Education: General Social g6 operator: gold 'one_of', ours 'rule_only'
+  value Social Science Education: General Social g6 credits_min: gold '3', ours None
+  value Social Science Education: General Social g6 credits_max: gold '3', ours None
+  miss  Social Science Education: General Social g7: '[]'
+  value Social Science Education: General Social g8 operator: gold 'all', ours 'choose_credits'
+  value Social Science Education: General Social g8 credits_min: gold '12', ours 9
+  value Social Science Education: General Social g8 credits_max: gold '12', ours 9
+  value Social Science Education: General Social g9 operator: gold 'choose_credits', ours 'rule_only'
+  value Social Science Education: General Social g9 credits_min: gold '3', ours None
+  value Social Science Education: General Social g9 credits_max: gold '3', ours None
+  value Social Science Education: General Social g11 operator: gold 'choose_credits', ours 'rule_only'
+  value Social Science Education: General Social g11 credits_min: gold '12', ours None
+  value Social Science Education: General Social g11 credits_max: gold '12', ours None
+  value Social Science Education: General Social g12 operator: gold 'one_of', ours 'rule_only'
+  value Social Science Education: General Social g12 credits_min: gold '3', ours None
+  value Social Science Education: General Social g12 credits_max: gold '3', ours None
+  miss  Social Science Education: General Social g13: '[]'
+  value Social Science Education: General Social g15 operator: gold 'choose_credits', ours 'rule_only'
+  value Social Science Education: General Social g15 credits_min: gold '6', ours None
+  value Social Science Education: General Social g15 credits_max: gold '6', ours None
+  value Social Science Education: General Social g16 credits_min: gold '88', ours 36
+  value Social Science Education: General Social g16 credits_max: gold '88', ours 36
+  value Social Science Education: General Social g17 operator: gold 'choose_credits', ours 'all'
+  value Social Science Education: General Social g17 credits_min: gold '60', ours 36
+  value Social Science Education: General Social g17 credits_max: gold '60', ours 36
+  value Social Science Education: General Social g18 operator: gold 'all', ours 'rule_only'
+  value Social Science Education: General Social g18 credits_min: gold '33', ours None
+  value Social Science Education: General Social g18 credits_max: gold '36', ours None
+  value Social Science Education: General Social g19 operator: gold 'choose_credits', ours 'all'
+  value Social Science Education: General Social g19 credits_min: gold '12', ours 36
+  value Social Science Education: General Social g19 credits_max: gold '12', ours 36
+  value Social Science Education: General Social g20 operator: gold 'all', ours 'rule_only'
+  value Social Science Education: General Social g20 credits_min: gold '21', ours None
+  value Social Science Education: General Social g20 credits_max: gold '24', ours None
+  value Social Science Education: General Social g22 operator: gold 'choose_credits', ours 'all'
+  value Social Science Education: General Social g22 credits_min: gold '12', ours 36
+  value Social Science Education: General Social g22 credits_max: gold '12', ours 36
+  value Social Science Education: General Social g23 operator: gold 'one_of', ours 'rule_only'
+  value Social Science Education: General Social g23 credits_min: gold '3', ours None
+  value Social Science Education: General Social g23 credits_max: gold '3', ours None
+  miss  Social Science Education: General Social g24: '[]'
+  value Social Science Education: General Social g25 operator: gold 'all', ours 'choose_credits'
+  value Social Science Education: General Social g25 credits_min: gold '12', ours 9
+  value Social Science Education: General Social g25 credits_max: gold '12', ours 9
+  value Social Science Education: General Social g26 operator: gold 'choose_credits', ours 'rule_only'
+  value Social Science Education: General Social g26 credits_min: gold '3', ours None
+  value Social Science Education: General Social g26 credits_max: gold '3', ours None
+  value Social Science Education: General Social g28 operator: gold 'choose_credits', ours 'all'
+  value Social Science Education: General Social g28 credits_min: gold '12', ours 36
+  value Social Science Education: General Social g28 credits_max: gold '12', ours 36
+  value Social Science Education: General Social g29 operator: gold 'one_of', ours 'rule_only'
+  value Social Science Education: General Social g29 credits_min: gold '3', ours None
+  value Social Science Education: General Social g29 credits_max: gold '3', ours None
+  miss  Social Science Education: General Social g30: '[]'
+  value Social Science Education: General Social g32 operator: gold 'choose_credits', ours 'rule_only'
+  value Social Science Education: General Social g32 credits_min: gold '6', ours None
+  value Social Science Education: General Social g32 credits_max: gold '6', ours None
+  value Social Science Education: General Social g34 operator: gold 'choose_credits', ours 'all'
+  value Social Science Education: General Social g34 credits_min: gold '60', ours 36
+  value Social Science Education: General Social g34 credits_max: gold '60', ours 36
+  miss  Social Science Education: General Social g35: 'All doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research '

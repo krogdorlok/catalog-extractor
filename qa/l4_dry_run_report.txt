@@ -1,0 +1,9 @@
+L4 dry-run report on runs/20261203T193056_auburn-university at commit a1c41be+dirty (qa/dry_run_report.py; production.run dry run, model qwen/qwen3.7-flash).
+First-call bound: each unit once at its output cap. Worst case (D16): every unit fails, is retried with the validator's message and escalated to the escalation model. D9 envelope: each of those requests also exhausts its transport retries, each assumed billed. Prompt tokens are llm.estimate_tokens counts. Allocation in config: $0.66.
+
+course        prompt course_fields v3 (2026-11-30)                    units  6363 skipped  240 prompt tokens  4,843,493 max  1,143 output cap total  1,272,600 first-call $0.3107 worst $4.2824 D9 envelope $17.1296
+program       prompt program_fields v6 (2026-12-03)                   units   645 skipped    0 prompt tokens  2,145,700 max 13,406 output cap total    967,500 first-call $0.1901 worst $2.3542 D9 envelope $9.4168
+requirements  prompt program_requirements v9 hybrid (2026-12-03)      units   645 skipped    0 prompt tokens  2,712,212 max 20,351 output cap total    895,675 first-call $0.1978 worst $2.4588 D9 envelope $9.8353
+overview      prompt overview_fields v2 (2026-12-03)                  units   114 skipped    0 prompt tokens    230,093 max 12,511 output cap total     45,600 first-call $0.0128 worst $0.1663 D9 envelope $0.6652
+university    prompt university_fields v2 (2026-12-03)                units    12 skipped    0 prompt tokens    245,067 max 21,442 output cap total     18,000 first-call $0.0097 worst $0.1218 D9 envelope $0.4870
+total         first-call $0.7212 worst $9.3835 D9 envelope $37.5339

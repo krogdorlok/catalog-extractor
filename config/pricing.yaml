@@ -1,0 +1,77 @@
+# LLM provider and prices. Single source for D4, D5, D12. USD per 1M tokens.
+# Provider: Qwen models via OpenRouter (owner, 2026-11-29; supersedes Alibaba Model Studio, whose account could not call any model).
+# Verified 2026-11-29 from the public model list (GET https://openrouter.ai/api/v1/models, no key) and the docs below.
+# Swap provider by editing this file only.
+verified: 2026-11-29   # tiers rechecked from the models API the same day
+sources:
+  models_api: https://openrouter.ai/api/v1/models
+  batch: https://openrouter.ai/docs/guides/features/batch-api.md
+  batch_quickstart: https://openrouter.ai/docs/batch-quickstart
+  reasoning: https://openrouter.ai/docs/guides/best-practices/reasoning-tokens.md
+  structured_outputs: https://openrouter.ai/docs/guides/features/structured-outputs.md
+  fees: https://openrouter.ai/docs/faq.md
+  usage: https://openrouter.ai/docs/cookbook/administration/usage-accounting.md
+
+provider:
+  name: openrouter
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY   # read from .env via python-dotenv only; never exported, printed or logged
+  endpoint: /v1/chat/completions
+  extra_body: {reasoning: {enabled: false}}   # thinking off (owner); reasoning tokens would bill as output
+  timeout_seconds: 300   # per attempt (12-03: a flash request hung over an hour; slowest dev call 84 s); no SDK retries
+  transport_retries: 3   # D9: retries with backoff 2, 4, 8 s; each failed attempt's bound counted as spent (owner 12-03)
+  temperature: 0   # owner 12-03: identical requests give comparable dev scores (the default added sampling noise)
+  response_format: json_object   # qwen3.7-flash has no structured_outputs on OpenRouter: our validators are authoritative
+
+budget_usd_total: 3.00   # D12 (owner 2026-11-29), LLM usage, enforced in code
+production_allocation_usd: 0.66   # owner 12-04: expected production + 25%, pooled over both payload-check runs of the same sample (qa/payload_check_report.txt), at most 1.80; earlier 0.79 (12-03 run alone), 1.20 (SYNCD-05, SYNCE-01): the production run pauses when projected spend passes it; raised per run with --allocation
+fees:
+  credit_purchase: 5.5% with $0.80 minimum (card); 5% crypto   # operational cost line in COST.md, not LLM usage
+  inference_markup: none ("pass through the pricing of the underlying model providers without any markup")
+
+# Production model is fixed by the owner (2026-11-29): qwen/qwen3.7-flash, real-time. qwen3.7-plus only for the gold
+# comparison, the 3-request test batch and D16 escalation. If flash misses a pass bar: report failed, stop, ask the owner.
+production_model: qwen/qwen3.7-flash
+escalation_model: qwen/qwen3.7-plus   # D16 only (owner-fixed, v3.4)
+production_mode: realtime
+# Every price tier, chosen by prompt tokens per request (min_prompt_tokens inclusive). Source: models API overrides (V1 G1-17, G1R2-07).
+# Units are split so prompts stay at or below 31,999 tokens (base tier); the dry run refuses a request above max_prompt_tokens and prices any
+# request by its tier, so reservations stay bounded.
+max_prompt_tokens: 31999   # the 32K tier starts inclusively at 32,000 (SYNC-06)
+models:
+  qwen/qwen3.7-flash:          # production (real-time only; no :batch variant)
+    realtime_tiers:
+      - {min_prompt_tokens: 0,      input: 0.030, output: 0.130}
+      - {min_prompt_tokens: 32000,  input: 0.100, output: 0.400}
+      - {min_prompt_tokens: 256000, input: 0.200, output: 0.800}
+    batch_tiers: none
+    context: 1000000
+    max_output_tokens: 65536
+    structured_outputs: false   # response_format only
+    reasoning: {default_enabled: true, mandatory: false}
+  qwen/qwen3.7-plus:           # gold comparison, test batch, D16 escalation only
+    realtime_tiers:
+      - {min_prompt_tokens: 0,      input: 0.32, output: 1.28}
+      - {min_prompt_tokens: 256000, input: 0.96, output: 3.84}
+    batch_tiers:               # the :batch variant; 28.1% below real-time base, not 50%
+      - {min_prompt_tokens: 0,      input: 0.23, output: 0.92}
+    batch_context: 262144
+    max_output_tokens: 131072
+    structured_outputs: true
+    reasoning: {default_enabled: true, mandatory: false}
+  # Other Qwen :batch variants, recorded (V3 audit), not in the bake-off:
+  #   qwen/qwen3.8-27b:batch $0.16 / $2.00: cheaper than qwen3.7-plus:batch only if output/input tokens < 6.5%; recheck against the measured ratio
+  #   qwen/qwen3.8-max-0902:batch $1.15 / $3.45: reasoning is mandatory, so it breaks the thinking-off rule; dropped as escalation candidate
+
+batch_limits:   # OpenRouter Batch API
+  submit: POST /api/v1/batches with inline JSON {endpoint, model, completion_window, requests:[{custom_id, body}]} (keys before requests, else 400)
+  model_slug: normal slug (qwen/qwen3.7-plus); a model without a batch variant returns 400
+  completion_window: 24h only
+  max_body_mb: 200
+  max_requests: follows the upstream provider, not stated
+  cancel: none (wait for a final state, then DELETE; deleting does not refund)
+  final_states: [completed, failed, expired, cancelled]
+  results: GET /api/v1/batches/{id}/results, paginated, matched by custom_id, not in input order; kept 30 days
+  structured_outputs_in_batch: not stated   # test batch checks it; json_object + local validation regardless
+  usage_cost: usage.cost per response, in credits (USD)
+data_policy: prompts and completions not logged by default; batch keeps requests and results 30 days and does not train

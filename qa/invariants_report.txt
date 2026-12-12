@@ -1,0 +1,7 @@
+run runs/20261130T142714_auburn-university
+1. block ownership: overlaps 0; orphans inside program sections 0 blocks on 0 pages
+2. hours: grid terms 1616/1616 reconcile; tables 386/390 reconcile; allowlisted source errors 1
+  table International Minor in Human Sciences #300 t2  p.781 printed 15 items 38-52
+  table Intercultural Communication Minor #323 t2  p.941 printed 18 items 12-12
+  table Consumer and Design Sciences — MS, PhD #596 t1  p.1464 printed 30 items 4-4
+  table Fisheries, Aquaculture, and Aquatic Sciences — MAq #659 t1  p.1544 printed 40 items 42-56

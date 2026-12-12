@@ -1,0 +1,18 @@
+split dev; results runs/20261203T191210_dev_university_fields_v2_qwen3.7-plus_plus/results.json; conflicts 6
+| field | gold | ours | score |
+|---|---|---|---|
+| academic_calendar_system | 'semester' | 'semester' | match |
+| catalog_rights_policy_raw | 'Curriculum Model Change\nWhen the univers' | 'However, since the catalog must be publi' | words: recall 108/213, precision 108/134 |
+| catalog_rights_policy_source | '[{"pdf_page":111,"source_block_id":"p011' | "[{'source_block_id': 'p0086:b003', 'pdf_" | set: 2/8 gold found, 2/4 ours in gold |
+| catalog_scope_raw | "Auburn's bulletin provides a listing of " | "Auburn's bulletin provides a listing of " | words: recall 27/27, precision 27/161 |
+| institution_alternate_names | '["East Alabama Male College","Agricultur' | "['Auburn University Montgomery', 'AUM', " | set: 3/5 gold found, 3/5 ours in gold |
+| institution_campus_name | 'Auburn University Main Campus' | 'Auburn University Main Campus Auburn Uni' | words: recall 4/4, precision 4/6 |
+| university_description_raw | 'AUBURN UNIVERSITY, chartered in 1856, is' | 'A Land-Grant University\n\nAuburn Universi' | words: recall 125/125, precision 125/307 |
+| university_experiential_education_raw | 'Cooperative Education (Co-op) Program\nTh' | 'Cooperative Education Program\n$100.00\n\nC' | words: recall 204/675, precision 204/224 |
+| university_learning_outcomes_raw | 'General Education Student Learning Outco' | 'The Core Curriculum provides students wi' | words: recall 53/87, precision 53/88 |
+conflict institution_alternate_names: kept "['Auburn University Montgomery', 'AUM', 'East Alabama Male C", other "['Auburn University', 'AUM']" (01:3)
+conflict catalog_credit_unit: kept 'College of Engineering Undergraduate SO/\nJR/SR (per semester', other 'At Auburn University, the minimum number of semester hours i' (01:5)
+conflict catalog_credit_unit: kept 'College of Engineering Undergraduate SO/\nJR/SR (per semester', other 'The figures in parentheses denote the\nnumber of hours of sem' (01:6)
+conflict institution_campus_name: kept 'Auburn University Main Campus Auburn University at Montgomer', other 'Transferring from Auburn University Montgomery (AUM)' (01:7)
+conflict institution_campus_name: kept 'Auburn University Main Campus Auburn University at Montgomer', other 'Classification as a student in one component unit of the uni' (01:9)
+conflict catalog_credit_unit: kept 'College of Engineering Undergraduate SO/\nJR/SR (per semester', other 'Withdrawal refers to the situation where a student drops a c' (01:9)

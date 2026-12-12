@@ -1,0 +1,10 @@
+reference: owner gold; units 15 (sent 12, skipped 3, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| course_instructional_methods_raw | 4 | 4/4 | 5 | 4/5 |
+| course_objectives_raw | 1 | 1/1 | 1 | 1/1 |
+| course_topics_raw | 11 | 10/11 | 10 | 10/10 |
+| course_student_activities_raw | 4 | 4/4 | 4 | 4/4 |
+| course_required_deliverables_raw | 1 | 1/1 | 1 | 1/1 |
+| course_special_designations_raw | 1 | 1/1 | 1 | 1/1 |
+overall recall 21/22, precision 21/22

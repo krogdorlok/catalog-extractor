@@ -1,0 +1,13 @@
+split dev; results runs/20261204T091448_dev_university_fields_v2_qwen3.7-flash_g2b/results.json; conflicts 1
+| field | gold | ours | score |
+|---|---|---|---|
+| academic_calendar_system | 'semester' | 'semester' | match |
+| catalog_rights_policy_raw | 'Curriculum Model Change\nWhen the univers' | 'However, since the catalog must be publi' | words: recall 22/213, precision 22/37 |
+| catalog_rights_policy_source | '[{"pdf_page":111,"source_block_id":"p011' | "[{'source_block_id': 'p0086:b003', 'pdf_" | set: 0/8 gold found, 0/1 ours in gold |
+| catalog_scope_raw | "Auburn's bulletin provides a listing of " | "Auburn's bulletin provides a listing of " | words: recall 27/27, precision 27/480 |
+| institution_alternate_names | '["East Alabama Male College","Agricultur' | "['Auburn University Bulletin']" | set: 0/5 gold found, 0/1 ours in gold |
+| institution_campus_name | 'Auburn University Main Campus' | 'Auburn University offers a comprehensive' | words: recall 2/4, precision 2/13 |
+| university_description_raw | 'AUBURN UNIVERSITY, chartered in 1856, is' | 'General Information\n\nAUBURN UNIVERSITY, ' | words: recall 125/125, precision 125/235 |
+| university_experiential_education_raw | 'Cooperative Education (Co-op) Program\nTh' | 'Service Learning & Student Engagement\n\nA' | words: recall 149/675, precision 149/156 |
+| university_learning_outcomes_raw | 'General Education Student Learning Outco' | 'Locate, evaluate, and use information (S' | words: recall 51/87, precision 51/51 |
+conflict institution_alternate_names: kept "['Auburn University Bulletin']", other "['Auburn University']" (01:3)

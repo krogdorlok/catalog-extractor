@@ -1,0 +1,949 @@
+{
+  "courses": [],
+  "programs": [
+    {
+      "title": "Horticulture — ABM",
+      "split": "dev",
+      "pdf_pages": [153, 170, 257, 1353, 1374, 1375],
+      "fields": {
+        "major_name_raw": {
+          "value": "Horticulture",
+          "pages": [1353, 1374],
+          "note": ""
+        },
+        "concentration_name_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "concentration_id": {
+          "value": "",
+          "pages": [],
+          "note": "No catalog identifier stated."
+        },
+        "program_record_type": {
+          "value": "",
+          "pages": [1374],
+          "note": "The catalog identifies an Accelerated Bachelor’s/Master’s Program (ABM). A normalized record-type label is not printed."
+        },
+        "program_learning_outcomes_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_requirements_raw": {
+          "value": "Below is a chart of all the approved courses that can be taken in the ABM program and what course that replaces at the undergraduate\nlevel.\nCode Title Hours\nHORT 6110 Tree Fruit Culture (Replaces HORT 5110 Tree Fruit Culture) 3\nHORT 6120 Small Fruit and Pecan Culture (Replaces HORT 5120 Small Fruit and Pecan Culture) 4\nHORT 6130 Sustainable Vegetable Crop Production (Replaces HORT 5130 Sustainable Vegetable Crop\nProduction)\n3\nHORT 6140 Post-Harvest Biology and Technology (Replaces HORT 5140 Post-Harvest Biology and\nTechnology)\n3\nHORT 6210 Landscape Bidding, Installation and Maintenance (Replaces HORT 5210 Landscape Bidding,\nInstallation and Maintance)\n4\nHORT 6220 Greenhouse Management Science (Replaces HORT 5220 Greenhouse Management\nScience)\n4\nHORT 6230 Nursery Management (Replaces HORT 5230 Nursery Management) 4\nHORT 7050 Nutritional Requirements of Horticultural Plants (Replaces Group 1 or 2 or General Elective) 3\nHORT 7040 Advanced Growth and Development of Horticultural Plants (Replaces Group 1 or 2 or General\nElective)\n3\nSenior Year for Students in ABM Program - Horticulture\nCourses marked with an asterisk are those that can be substituted by graduate level courses by students enrolled in the ABM program\nto meet nine undergraduate hours during their junior and senior year and nine graduate hours to be used toward their graduate degree.\nJunior\nFall Hours Spring Hours Summer Hours\nHORT 3000 Growth and\nDevelopment of Horticultural Plants\n3 *HORT 5120 Small Fruit and\nPecan Culture\n4 *HORT 5110 Tree Fruit Culture 3\n*Group 1 or 23  *Group 1 or 2 3\nHORT 2060 Hydroponics:\nPrinciples and Techniques of\nSoilless Plant Production\n3 HORT 3950 Careers in Horticulture 2\nENTM 4020 Economic Entomology\nor 3040 General Entomology\n4 PLPA 3000 General Plant\nPathology\n4\nCore Literature II or Core\nHumanities\n3\nSenior\nFall Hours Spring Hours\n*Group 1 or 2 3 *HORT 5130 Sustainable\nVegetable Crop Production\n3\n*Group 1 or 2 3 *HORT 5140 Post-Harvest Biology\nand Technology\n3\nHORT 4000 Pesticide\nManagement in Horticulture\n3 HORT 5910 Horticulture Practicum 4\n*General Elective 3 *General Elective 3\nUNIV 4AA0 Creed to Succeed 0\nAccelerated Master of Science in Horticulture\nFifth Year\nFall Hours Spring Hours\nHORT 7950 Seminar 1 HORT 7950 Seminar 1\nHORT 7990 Research and Thesis 3 HORT 7990 Research and Thesis 3\nSelect 7 Credits in 6000-8999 7 Select 6 credits in 6000-8999 6\n11 10\nTotal Hours: 21",
+          "pages": [1374, 1375],
+          "note": "Tables are serialized as text. In '*Group 1 or 23', the final 3 is superscript in the PDF, not an hours-cell value. 'Maintance' is printed."
+        },
+        "program_requirements_footnotes_raw": {
+          "value": "Courses marked with an asterisk are those that can be substituted by graduate level courses by students enrolled in the ABM program\nto meet nine undergraduate hours during their junior and senior year and nine graduate hours to be used toward their graduate degree.",
+          "pages": [1374],
+          "note": "Explains asterisk markers. No explanation for the superscript 3 on the Junior Fall '*Group 1 or 2' entry appears within this ABM section."
+        },
+        "program_admission_requirements_raw": {
+          "value": "Admission Criteria\n\nTo be considered for admission, students must have at least 45 hours of credit, with at least 24 hours completed at Auburn University,\nand must have a cumulative GPA of 3.4 or higher on all coursework completed at Auburn. Individual graduate programs may set higher\nstandards or require additional criteria for admission to the accelerated degree program.\n\nStudents must earn the bachelor’s degree and meet departmental admission criteria to be fully admitted into the graduate program.\n\nAdmission Procedures\n\nStudents must work with a graduate advisor in the degree-granting department to complete an Accelerated Bachelor’s/Master’s Degree\nProgram Application, available on the Graduate School website, including:\n\n1. a list of the courses that count toward both the undergraduate and graduate degree and,\n2. the projected dates for the completion of the bachelor’s and master’s degrees.\n\nStudents in the Honors College remain eligible to graduate with Honors while participating and should consult with an Honors advisor.",
+          "pages": [153],
+          "note": "University-wide ABM admission policy. The Horticulture ABM summary row on PDF page 1353 separately prints 3.4 under Minimum GPA for Admission."
+        },
+        "program_graduation_requirements_raw": {
+          "value": "",
+          "pages": [],
+          "note": "The ABM curriculum tables are retained in program_requirements_raw; no separate program-specific graduation narrative is printed in the unit."
+        },
+        "program_catalog_rights_policy_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_effective_start_date": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_effective_end_date": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_duration_years_min": {
+          "value": "5",
+          "pages": [1353],
+          "note": "Printed as '5 years' under Estimated Length for Completion. This is an estimate, not an expressly guaranteed minimum."
+        },
+        "program_duration_years_max": {
+          "value": "5",
+          "pages": [1353],
+          "note": "Printed as '5 years' under Estimated Length for Completion. This is an estimate, not an expressly guaranteed maximum."
+        },
+        "general_education_credits_required": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "college_core_credits_required": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "major_core_credits_required": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "major_elective_credits_required": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "concentration_credits_required": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "supporting_course_credits_required": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "free_elective_credits_required": {
+          "value": "",
+          "pages": [1375],
+          "note": "Individual General Elective entries print 3 hours each. No aggregate free-elective total for the combined program is stated."
+        },
+        "internship_credits_required": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "internship_hours_required": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "capstone_requirement_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "noncredit_requirements_raw": {
+          "value": "UNIV 4AA0 Creed to Succeed 0",
+          "pages": [1375],
+          "note": "Printed in Senior Spring with 0 hours."
+        },
+        "program_accreditation_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "college_description_raw": {
+          "value": "THE COLLEGE OF AGRICULTURE prepares students for a variety of opportunities throughout a global food, agricultural and natural\nresource system by emphasizing living sciences and providing challenging science-based curricula. Graduates are prepared to become\nproductive global citizens and to address the challenges of providing a safe, affordable food, fiber and renewable bio-energy system\nwhile protecting environmental and water resources. Many of the basic science courses taken in the freshman and sophomore years\nserve as a foundation for additional basic and applied coursework in a specific major during the junior and senior year. The college’s\nstudent-focused atmosphere fosters strong academic, engaged learning environments and student development around life-skills and\ninternational issues.\n\nCurricula are offered in agricultural business and economics, agricultural communications, agricultural science, animal sciences,\napplied biotechnology, biological and agricultural technology management, crop and soil science, environmental science, fisheries,\naquaculture & aquatic sciences, horticulture, and poultry science. The College of Agriculture also furnishes the subject matter training in\nagriculture for the curricula of biosystems engineering and agriscience education.\n\nEmployment opportunities for graduates with expertise gained in these majors are forecast to remain strong. Possible careers\ninclude: agricultural economists, agricultural engineers, crop scientists, animal nutritionists, aquaculturalists, biochemists, biological\nengineers, biometricians, botanists, business managers, cell biologists, climatologists, educators, extension specialists, entomologists,\nenvironmental scientists, farm services, fisheries scientists, florists, food systems and safety workers, geneticists, golf course\nmanagers, poultry scientists, molecular biologists, plant pathologists, plant physiologists, quality assurance workers, rural sociologists,\nscience writers, soil scientists, toxicologists, turf scientist/specialists, as well as the foundation for entrance to graduate school, law, and\nhealth-related professional schools.",
+          "pages": [170],
+          "note": "College-level overview. The ABM summary table places Horticulture in Agriculture on PDF page 1353."
+        },
+        "department_description_raw": {
+          "value": "Courses prepare horticulture graduates for the following careers: nursery manager, landscape designer, landscape installer, landscape\nmaintenance, interior landscaping, plant propagator, city or state horticulturist, extension horticulturist, horticulture writer, horticulture\nteacher, florist shop manager, greenhouse manager, vegetable producer, orchard manager, chemical company representative, seed\ncompany representative or retail garden center manager.\n\nFour undergraduate tracks are available to students in horticulture: landscape horticulture, nursery and greenhouse science, pre-\nlandscape architecture, and fruit and vegetable production. Horticulture offers masters’ and doctoral degrees, which lead to professional\npositions.",
+          "pages": [257],
+          "note": "Shared overview under Horticulture, not an ABM-specific description."
+        },
+        "major_description_raw": {
+          "value": "",
+          "pages": [],
+          "note": "Shared Horticulture overview retained in department_description_raw; ABM overview retained in degree_description_raw."
+        },
+        "concentration_description_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_mission_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_educational_objectives_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_career_outcomes_raw": {
+          "value": "",
+          "pages": [],
+          "note": "No ABM-specific career statement in the unit. Shared Horticulture career text is retained at department scope."
+        },
+        "program_pedagogy_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_experiential_learning_raw": {
+          "value": "HORT 5910 Horticulture Practicum",
+          "pages": [1375],
+          "note": "Named practicum in Senior Spring. The ABM unit supplies no further description of its activities."
+        },
+        "description_scope": {
+          "value": "",
+          "pages": [1374],
+          "note": "The overview governs the Horticulture ABM program. A normalized scope label is not printed."
+        },
+        "description_source_heading_raw": {
+          "value": "Accelerated Bachelor’s/Master’s Curriculum for the Department of Horticulture",
+          "pages": [1374],
+          "note": "Under Horticulture — ABM."
+        },
+        "program_curriculum_structure_raw": {
+          "value": "The Bachelor of Science in Horticulture can lead to a Master of Science in Horticulture or a Master of Agriculture in Horticulture in the\nABM track. Please see the Department of Horticulture website for additional information, ABM tracks and curriculum models.\n\nBelow is a chart of all the approved courses that can be taken in the ABM program and what course that replaces at the undergraduate\nlevel.\n\nCourses marked with an asterisk are those that can be substituted by graduate level courses by students enrolled in the ABM program\nto meet nine undergraduate hours during their junior and senior year and nine graduate hours to be used toward their graduate degree.",
+          "pages": [1374],
+          "note": "Separate passages from the same page; the substitution table and its heading intervene before the last paragraph."
+        },
+        "thesis_requirement_raw": {
+          "value": "HORT 7990 Research and Thesis",
+          "pages": [1375],
+          "note": "Listed for 3 hours in both Fall and Spring under Accelerated Master of Science in Horticulture. No thesis requirement for the named MAg pathway is inferred."
+        },
+        "research_project_requirement_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "clinical_requirement_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "portfolio_requirement_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "professional_certification_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "minimum_upper_division_credits": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "residency_requirement_raw": {
+          "value": "",
+          "pages": [],
+          "note": ""
+        },
+        "program_delivery_format_raw": {
+          "value": "Accelerated Bachelor’s/Master’s",
+          "pages": [1374],
+          "note": ""
+        },
+        "total_required_credits_min": {
+          "value": "",
+          "pages": [1375],
+          "note": "'Total Hours: 21' belongs to the fifth-year MS table. No combined bachelor's/master's total is stated."
+        },
+        "total_required_credits_max": {
+          "value": "",
+          "pages": [1375],
+          "note": "'Total Hours: 21' belongs to the fifth-year MS table. No combined bachelor's/master's total is stated."
+        },
+        "degree_description_raw": {
+          "value": "The Accelerated Bachelor’s/Master’s Program (ABM) offers outstanding students in the Department of Horticulture an opportunity to\nearn both the bachelor's and the master's degrees in less time and at less cost than usual. The ABM program allows these exceptional\nhorticulture students to count up to 9 hours toward both the bachelor's and master's degrees.\n\nThe Bachelor of Science in Horticulture can lead to a Master of Science in Horticulture or a Master of Agriculture in Horticulture in the\nABM track. Please see the Department of Horticulture website for additional information, ABM tracks and curriculum models.",
+          "pages": [1374],
+          "note": ""
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Accelerated Bachelor’s/Master’s Curriculum for the Department of Horticulture"
+          ],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Below is a chart of all the approved courses that can be taken in the ABM program and what course that replaces at the undergraduate\nlevel.",
+          "footnote_raw": "",
+          "pages": [1374],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "HORT 6110 Tree Fruit Culture (Replaces HORT 5110 Tree Fruit Culture) 3",
+              "course_codes": ["HORT 6110", "HORT 5110"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 2,
+              "item_raw": "HORT 6120 Small Fruit and Pecan Culture (Replaces HORT 5120 Small Fruit and Pecan Culture) 4",
+              "course_codes": ["HORT 6120", "HORT 5120"],
+              "hours": "4",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 3,
+              "item_raw": "HORT 6130 Sustainable Vegetable Crop Production (Replaces HORT 5130 Sustainable Vegetable Crop\nProduction) 3",
+              "course_codes": ["HORT 6130", "HORT 5130"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 4,
+              "item_raw": "HORT 6140 Post-Harvest Biology and Technology (Replaces HORT 5140 Post-Harvest Biology and\nTechnology) 3",
+              "course_codes": ["HORT 6140", "HORT 5140"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 5,
+              "item_raw": "HORT 6210 Landscape Bidding, Installation and Maintenance (Replaces HORT 5210 Landscape Bidding,\nInstallation and Maintance) 4",
+              "course_codes": ["HORT 6210", "HORT 5210"],
+              "hours": "4",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 6,
+              "item_raw": "HORT 6220 Greenhouse Management Science (Replaces HORT 5220 Greenhouse Management\nScience) 4",
+              "course_codes": ["HORT 6220", "HORT 5220"],
+              "hours": "4",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 7,
+              "item_raw": "HORT 6230 Nursery Management (Replaces HORT 5230 Nursery Management) 4",
+              "course_codes": ["HORT 6230", "HORT 5230"],
+              "hours": "4",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 8,
+              "item_raw": "HORT 7050 Nutritional Requirements of Horticultural Plants (Replaces Group 1 or 2 or General Elective) 3",
+              "course_codes": ["HORT 7050"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 9,
+              "item_raw": "HORT 7040 Advanced Growth and Development of Horticultural Plants (Replaces Group 1 or 2 or General\nElective) 3",
+              "course_codes": ["HORT 7040"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "",
+              "recommended_term": "",
+              "footnote_markers": [],
+              "pages": [1374]
+            }
+          ]
+        },
+        {
+          "name_raw": "Senior Year for Students in ABM Program - Horticulture",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Senior Year for Students in ABM Program - Horticulture"
+          ],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "Courses marked with an asterisk are those that can be substituted by graduate level courses by students enrolled in the ABM program\nto meet nine undergraduate hours during their junior and senior year and nine graduate hours to be used toward their graduate degree.",
+          "pages": [1374],
+          "items": []
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Senior Year for Students in ABM Program - Horticulture",
+            "Junior",
+            "Fall"
+          ],
+          "operator": "all",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1374],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "HORT 3000 Growth and\nDevelopment of Horticultural Plants 3",
+              "course_codes": ["HORT 3000"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "Junior",
+              "recommended_term": "Fall",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 2,
+              "item_raw": "*Group 1 or 23",
+              "course_codes": [],
+              "hours": "",
+              "noncourse": true,
+              "recommended_year": "Junior",
+              "recommended_term": "Fall",
+              "footnote_markers": ["*", "3"],
+              "pages": [1374]
+            },
+            {
+              "order": 3,
+              "item_raw": "HORT 2060 Hydroponics:\nPrinciples and Techniques of\nSoilless Plant Production 3",
+              "course_codes": ["HORT 2060"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "Junior",
+              "recommended_term": "Fall",
+              "footnote_markers": [],
+              "pages": [1374]
+            }
+          ]
+        },
+        {
+          "name_raw": "ENTM 4020 Economic Entomology\nor 3040 General Entomology",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Senior Year for Students in ABM Program - Horticulture",
+            "Junior",
+            "Fall"
+          ],
+          "operator": "one_of",
+          "credits_min": "4",
+          "credits_max": "4",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "ENTM 4020 Economic Entomology\nor 3040 General Entomology",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "ENTM 4020 Economic Entomology",
+              "course_codes": ["ENTM 4020"],
+              "hours": "",
+              "noncourse": false,
+              "recommended_year": "Junior",
+              "recommended_term": "Fall",
+              "footnote_markers": [],
+              "pages": [1375]
+            },
+            {
+              "order": 2,
+              "item_raw": "or 3040 General Entomology",
+              "course_codes": [],
+              "hours": "",
+              "noncourse": false,
+              "recommended_year": "Junior",
+              "recommended_term": "Fall",
+              "footnote_markers": [],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Senior Year for Students in ABM Program - Horticulture",
+            "Junior",
+            "Spring"
+          ],
+          "operator": "all",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1374, 1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "*HORT 5120 Small Fruit and\nPecan Culture 4",
+              "course_codes": ["HORT 5120"],
+              "hours": "4",
+              "noncourse": false,
+              "recommended_year": "Junior",
+              "recommended_term": "Spring",
+              "footnote_markers": ["*"],
+              "pages": [1374]
+            },
+            {
+              "order": 2,
+              "item_raw": "*Group 1 or 2 3",
+              "course_codes": [],
+              "hours": "3",
+              "noncourse": true,
+              "recommended_year": "Junior",
+              "recommended_term": "Spring",
+              "footnote_markers": ["*"],
+              "pages": [1374]
+            },
+            {
+              "order": 3,
+              "item_raw": "HORT 3950 Careers in Horticulture 2",
+              "course_codes": ["HORT 3950"],
+              "hours": "2",
+              "noncourse": false,
+              "recommended_year": "Junior",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1374]
+            },
+            {
+              "order": 4,
+              "item_raw": "PLPA 3000 General Plant\nPathology 4",
+              "course_codes": ["PLPA 3000"],
+              "hours": "4",
+              "noncourse": false,
+              "recommended_year": "Junior",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Core Literature II or Core\nHumanities",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Senior Year for Students in ABM Program - Horticulture",
+            "Junior",
+            "Spring"
+          ],
+          "operator": "one_of",
+          "credits_min": "3",
+          "credits_max": "3",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Core Literature II or Core\nHumanities",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "Core Literature II",
+              "course_codes": [],
+              "hours": "",
+              "noncourse": true,
+              "recommended_year": "Junior",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1375]
+            },
+            {
+              "order": 2,
+              "item_raw": "Core\nHumanities",
+              "course_codes": [],
+              "hours": "",
+              "noncourse": true,
+              "recommended_year": "Junior",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Summer",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Senior Year for Students in ABM Program - Horticulture",
+            "Junior",
+            "Summer"
+          ],
+          "operator": "all",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1374],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "*HORT 5110 Tree Fruit Culture 3",
+              "course_codes": ["HORT 5110"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "Junior",
+              "recommended_term": "Summer",
+              "footnote_markers": ["*"],
+              "pages": [1374]
+            }
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Senior Year for Students in ABM Program - Horticulture",
+            "Senior",
+            "Fall"
+          ],
+          "operator": "all",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "*Group 1 or 2 3",
+              "course_codes": [],
+              "hours": "3",
+              "noncourse": true,
+              "recommended_year": "Senior",
+              "recommended_term": "Fall",
+              "footnote_markers": ["*"],
+              "pages": [1375]
+            },
+            {
+              "order": 2,
+              "item_raw": "*Group 1 or 2 3",
+              "course_codes": [],
+              "hours": "3",
+              "noncourse": true,
+              "recommended_year": "Senior",
+              "recommended_term": "Fall",
+              "footnote_markers": ["*"],
+              "pages": [1375]
+            },
+            {
+              "order": 3,
+              "item_raw": "HORT 4000 Pesticide\nManagement in Horticulture 3",
+              "course_codes": ["HORT 4000"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "Senior",
+              "recommended_term": "Fall",
+              "footnote_markers": [],
+              "pages": [1375]
+            },
+            {
+              "order": 4,
+              "item_raw": "*General Elective 3",
+              "course_codes": [],
+              "hours": "3",
+              "noncourse": true,
+              "recommended_year": "Senior",
+              "recommended_term": "Fall",
+              "footnote_markers": ["*"],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Senior Year for Students in ABM Program - Horticulture",
+            "Senior",
+            "Spring"
+          ],
+          "operator": "all",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "*HORT 5130 Sustainable\nVegetable Crop Production 3",
+              "course_codes": ["HORT 5130"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "Senior",
+              "recommended_term": "Spring",
+              "footnote_markers": ["*"],
+              "pages": [1375]
+            },
+            {
+              "order": 2,
+              "item_raw": "*HORT 5140 Post-Harvest Biology\nand Technology 3",
+              "course_codes": ["HORT 5140"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "Senior",
+              "recommended_term": "Spring",
+              "footnote_markers": ["*"],
+              "pages": [1375]
+            },
+            {
+              "order": 3,
+              "item_raw": "HORT 5910 Horticulture Practicum 4",
+              "course_codes": ["HORT 5910"],
+              "hours": "4",
+              "noncourse": false,
+              "recommended_year": "Senior",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1375]
+            },
+            {
+              "order": 4,
+              "item_raw": "*General Elective 3",
+              "course_codes": [],
+              "hours": "3",
+              "noncourse": true,
+              "recommended_year": "Senior",
+              "recommended_term": "Spring",
+              "footnote_markers": ["*"],
+              "pages": [1375]
+            },
+            {
+              "order": 5,
+              "item_raw": "UNIV 4AA0 Creed to Succeed 0",
+              "course_codes": ["UNIV 4AA0"],
+              "hours": "0",
+              "noncourse": false,
+              "recommended_year": "Senior",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Accelerated Master of Science in Horticulture",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Accelerated Master of Science in Horticulture"
+          ],
+          "operator": "all",
+          "credits_min": "21",
+          "credits_max": "21",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Total Hours: 21",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": []
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Accelerated Master of Science in Horticulture",
+            "Fifth Year",
+            "Fall"
+          ],
+          "operator": "all",
+          "credits_min": "11",
+          "credits_max": "11",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "HORT 7950 Seminar 1",
+              "course_codes": ["HORT 7950"],
+              "hours": "1",
+              "noncourse": false,
+              "recommended_year": "Fifth Year",
+              "recommended_term": "Fall",
+              "footnote_markers": [],
+              "pages": [1375]
+            },
+            {
+              "order": 2,
+              "item_raw": "HORT 7990 Research and Thesis 3",
+              "course_codes": ["HORT 7990"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "Fifth Year",
+              "recommended_term": "Fall",
+              "footnote_markers": [],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Select 7 Credits in 6000-8999",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Accelerated Master of Science in Horticulture",
+            "Fifth Year",
+            "Fall"
+          ],
+          "operator": "choose_credits",
+          "credits_min": "7",
+          "credits_max": "7",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Select 7 Credits in 6000-8999",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "Select 7 Credits in 6000-8999 7",
+              "course_codes": [],
+              "hours": "7",
+              "noncourse": true,
+              "recommended_year": "Fifth Year",
+              "recommended_term": "Fall",
+              "footnote_markers": [],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Accelerated Master of Science in Horticulture",
+            "Fifth Year",
+            "Spring"
+          ],
+          "operator": "all",
+          "credits_min": "10",
+          "credits_max": "10",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "HORT 7950 Seminar 1",
+              "course_codes": ["HORT 7950"],
+              "hours": "1",
+              "noncourse": false,
+              "recommended_year": "Fifth Year",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1375]
+            },
+            {
+              "order": 2,
+              "item_raw": "HORT 7990 Research and Thesis 3",
+              "course_codes": ["HORT 7990"],
+              "hours": "3",
+              "noncourse": false,
+              "recommended_year": "Fifth Year",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Select 6 credits in 6000-8999",
+          "path_raw": [
+            "Horticulture — ABM",
+            "Accelerated Master of Science in Horticulture",
+            "Fifth Year",
+            "Spring"
+          ],
+          "operator": "choose_credits",
+          "credits_min": "6",
+          "credits_max": "6",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Select 6 credits in 6000-8999",
+          "footnote_raw": "",
+          "pages": [1375],
+          "items": [
+            {
+              "order": 1,
+              "item_raw": "Select 6 credits in 6000-8999 6",
+              "course_codes": [],
+              "hours": "6",
+              "noncourse": true,
+              "recommended_year": "Fifth Year",
+              "recommended_term": "Spring",
+              "footnote_markers": [],
+              "pages": [1375]
+            }
+          ]
+        },
+        {
+          "name_raw": "Admission Criteria",
+          "path_raw": [
+            "Accelerated Bachelor’s/Master’s Degree Plan",
+            "Admission Criteria"
+          ],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "To be considered for admission, students must have at least 45 hours of credit, with at least 24 hours completed at Auburn University,\nand must have a cumulative GPA of 3.4 or higher on all coursework completed at Auburn. Individual graduate programs may set higher\nstandards or require additional criteria for admission to the accelerated degree program.\n\nStudents must earn the bachelor’s degree and meet departmental admission criteria to be fully admitted into the graduate program.",
+          "footnote_raw": "",
+          "pages": [153],
+          "items": []
+        },
+        {
+          "name_raw": "Performance Expectations",
+          "path_raw": [
+            "Accelerated Bachelor’s/Master’s Degree Plan",
+            "Performance Expectations"
+          ],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Students earning a B or higher in a graduate course can apply the course credit toward the undergraduate and graduate degree (if\nadmitted to the graduate program). A passing grade less than a B cannot count towards the graduate degree but may count toward the\nundergraduate degree if allowed by the degree program.",
+          "footnote_raw": "",
+          "pages": [153],
+          "items": []
+        }
+      ]
+    }
+  ],
+  "university_01": {
+    "fields": {}
+  },
+  "notes": "Check first: PDF p.1374 Junior Fall '*Group 1 or 2' has a superscript 3 and a blank hours cell; the reference text joins this as '*Group 1 or 23'. No corresponding numbered footnote appears within pp.1374–1375. The approved-course chart is an eligibility/substitution list, not a requirement to take all nine courses. Preserve the printed misspelling 'Maintance' in the HORT 6210 replacement text. The ENTM alternative on p.1375 prints only '3040 General Entomology'; its course_codes array is empty rather than adding an unprinted subject prefix. The p.1375 total of 21 covers the fifth-year MS model, not the combined program. The p.1374 total of 21 above the Horticulture heading belongs to Geology and is excluded. The MAg pathway is named, but this unit supplies only an MS fifth-year model. Duration candidates use the explicitly estimated '5 years' on p.1353 and need owner review before treating them as bounds. The section heading says Senior Year although the model includes Junior and Senior; both are preserved. Supporting college and department descriptions retain their broader scopes. Only the permitted reference text, PDF, sample, and field-definition files were used; no pipeline outputs were read."
+}

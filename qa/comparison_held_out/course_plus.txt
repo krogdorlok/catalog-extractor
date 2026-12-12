@@ -1,0 +1,12 @@
+reference: owner gold; units 25 (sent 22, skipped 3, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| course_learning_outcomes_raw | 2 | 1/2 | 1 | 1/1 |
+| course_instructional_methods_raw | 8 | 2/8 | 2 | 2/2 |
+| course_objectives_raw | 5 | 4/5 | 6 | 4/6 |
+| course_topics_raw | 15 | 14/15 | 16 | 14/16 |
+| course_student_activities_raw | 7 | 5/7 | 5 | 5/5 |
+| course_required_deliverables_raw | 0 | 0/0 | 1 | 0/1 |
+| course_special_designations_raw | 1 | 1/1 | 1 | 1/1 |
+| course_credit_increment_raw | 0 | 0/0 | 1 | 0/1 |
+overall recall 27/38, precision 27/33

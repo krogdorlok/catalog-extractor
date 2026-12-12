@@ -1,0 +1,536 @@
+{
+ "seed": 20261130,
+ "run": "20261129T223205_auburn-university",
+ "courses": {
+  "dev": [
+   {
+    "code": "ISMN 8030",
+    "stratum": "level_8XXX",
+    "pages": [
+     1957
+    ],
+    "blocks": [
+     "p1957:b011"
+    ]
+   },
+   {
+    "code": "PHIL 3640",
+    "stratum": "level_3XXX",
+    "pages": [
+     2039
+    ],
+    "blocks": [
+     "p2039:b009"
+    ]
+   },
+   {
+    "code": "CTES 7480",
+    "stratum": "level_7XXX",
+    "pages": [
+     1885
+    ],
+    "blocks": [
+     "p1885:b002"
+    ]
+   },
+   {
+    "code": "INSY 6850",
+    "stratum": "level_6XXX",
+    "pages": [
+     1949
+    ],
+    "blocks": [
+     "p1949:b005"
+    ]
+   },
+   {
+    "code": "COUN 8510",
+    "stratum": "level_8XXX",
+    "pages": [
+     1846
+    ],
+    "blocks": [
+     "p1846:b015"
+    ]
+   },
+   {
+    "code": "ISMN 5900",
+    "stratum": "level_5XXX",
+    "pages": [
+     1955
+    ],
+    "blocks": [
+     "p1955:b007"
+    ]
+   },
+   {
+    "code": "GLOB 0820",
+    "stratum": "level_0XXX",
+    "pages": [
+     1773
+    ],
+    "blocks": [
+     "p1773:b010"
+    ]
+   },
+   {
+    "code": "BUSI 7970",
+    "stratum": "repeatable",
+    "pages": [
+     1798
+    ],
+    "blocks": [
+     "p1798:b012"
+    ]
+   },
+   {
+    "code": "HDFS 4950",
+    "stratum": "repeatable",
+    "pages": [
+     1940
+    ],
+    "blocks": [
+     "p1940:b015"
+    ]
+   },
+   {
+    "code": "UNIV 4900",
+    "stratum": "variable_credit",
+    "pages": [
+     2103
+    ],
+    "blocks": [
+     "p2103:b013"
+    ]
+   },
+   {
+    "code": "FDSC 4960",
+    "stratum": "variable_credit",
+    "pages": [
+     1898
+    ],
+    "blocks": [
+     "p1898:b012"
+    ]
+   },
+   {
+    "code": "AGEC 4967",
+    "stratum": "no_description",
+    "pages": [
+     1756
+    ],
+    "blocks": [
+     "p1756:b013"
+    ]
+   },
+   {
+    "code": "COMP 8970",
+    "stratum": "no_description",
+    "pages": [
+     1834
+    ],
+    "blocks": [
+     "p1834:b009"
+    ]
+   },
+   {
+    "code": "SOCY 6300",
+    "stratum": "cross_or_exclusion",
+    "pages": [
+     2084
+    ],
+    "blocks": [
+     "p2084:b009"
+    ]
+   },
+   {
+    "code": "SOCY 6970",
+    "stratum": "cross_or_exclusion",
+    "pages": [
+     2084
+    ],
+    "blocks": [
+     "p2084:b018"
+    ]
+   }
+  ],
+  "held_out": [
+   {
+    "code": "GLOB 0900",
+    "stratum": "level_0XXX",
+    "pages": [
+     1773
+    ],
+    "blocks": [
+     "p1773:b014"
+    ]
+   },
+   {
+    "code": "PYPD 9040",
+    "stratum": "level_9XXX",
+    "pages": [
+     2029
+    ],
+    "blocks": [
+     "p2029:b015"
+    ]
+   },
+   {
+    "code": "CTSE 6210",
+    "stratum": "level_6XXX",
+    "pages": [
+     2078
+    ],
+    "blocks": [
+     "p2078:b012"
+    ]
+   },
+   {
+    "code": "ELEC 5780",
+    "stratum": "level_5XXX",
+    "pages": [
+     1870
+    ],
+    "blocks": [
+     "p1870:b005"
+    ]
+   },
+   {
+    "code": "VMED 9490",
+    "stratum": "level_9XXX",
+    "pages": [
+     2108
+    ],
+    "blocks": [
+     "p2108:b003"
+    ]
+   },
+   {
+    "code": "FLSP 1030",
+    "stratum": "level_1XXX",
+    "pages": [
+     2131
+    ],
+    "blocks": [
+     "p2131:b021"
+    ]
+   },
+   {
+    "code": "CSES 3150",
+    "stratum": "level_3XXX",
+    "pages": [
+     1847
+    ],
+    "blocks": [
+     "p1847:b019"
+    ]
+   },
+   {
+    "code": "PSYC 2140",
+    "stratum": "level_2XXX",
+    "pages": [
+     2060
+    ],
+    "blocks": [
+     "p2060:b013"
+    ]
+   },
+   {
+    "code": "WILD 1100",
+    "stratum": "level_1XXX",
+    "pages": [
+     2117
+    ],
+    "blocks": [
+     "p2117:b004"
+    ]
+   },
+   {
+    "code": "GRAD 8100",
+    "stratum": "level_8XXX",
+    "pages": [
+     1917
+    ],
+    "blocks": [
+     "p1917:b005"
+    ]
+   },
+   {
+    "code": "RSOC 4960",
+    "stratum": "level_4XXX",
+    "pages": [
+     2075
+    ],
+    "blocks": [
+     "p2075:b003"
+    ]
+   },
+   {
+    "code": "FOUN 7900",
+    "stratum": "level_7XXX",
+    "pages": [
+     1908
+    ],
+    "blocks": [
+     "p1908:b004"
+    ]
+   },
+   {
+    "code": "VMED 9860",
+    "stratum": "level_9XXX",
+    "pages": [
+     2110
+    ],
+    "blocks": [
+     "p2110:b007"
+    ]
+   },
+   {
+    "code": "BIOL 6560",
+    "stratum": "level_6XXX",
+    "pages": [
+     1786
+    ],
+    "blocks": [
+     "p1786:b011"
+    ]
+   },
+   {
+    "code": "HOSP 2600",
+    "stratum": "level_2XXX",
+    "pages": [
+     1935
+    ],
+    "blocks": [
+     "p1935:b009"
+    ]
+   },
+   {
+    "code": "CMJN 2910",
+    "stratum": "repeatable",
+    "pages": [
+     1826
+    ],
+    "blocks": [
+     "p1826:b009"
+    ]
+   },
+   {
+    "code": "ENGL 4630",
+    "stratum": "repeatable",
+    "pages": [
+     1882
+    ],
+    "blocks": [
+     "p1882:b003"
+    ]
+   },
+   {
+    "code": "PSYC 7990",
+    "stratum": "variable_credit",
+    "pages": [
+     2064
+    ],
+    "blocks": [
+     "p2064:b009"
+    ]
+   },
+   {
+    "code": "BUAL 5900",
+    "stratum": "variable_credit",
+    "pages": [
+     1799
+    ],
+    "blocks": [
+     "p1799:b008"
+    ]
+   },
+   {
+    "code": "UNIV 7010",
+    "stratum": "no_description",
+    "pages": [
+     2104
+    ],
+    "blocks": [
+     "p2104:b007"
+    ]
+   },
+   {
+    "code": "CTEE 8970",
+    "stratum": "no_description",
+    "pages": [
+     1875
+    ],
+    "blocks": [
+     "p1875:b018"
+    ]
+   },
+   {
+    "code": "GEOL 1100",
+    "stratum": "cross_or_exclusion",
+    "pages": [
+     1911
+    ],
+    "blocks": [
+     "p1911:b016"
+    ]
+   },
+   {
+    "code": "GEOG 5710",
+    "stratum": "cross_or_exclusion",
+    "pages": [
+     1910
+    ],
+    "blocks": [
+     "p1910:b002"
+    ]
+   },
+   {
+    "code": "INDD 7620",
+    "stratum": "level_7XXX",
+    "pages": [
+     1953
+    ],
+    "blocks": [
+     "p1953:b012"
+    ]
+   },
+   {
+    "code": "CHEM 4081",
+    "stratum": "level_4XXX",
+    "pages": [
+     1809
+    ],
+    "blocks": [
+     "p1809:b016"
+    ]
+   }
+  ]
+ },
+ "programs": {
+  "dev": [
+   {
+    "title": "Social Science Education: General Social Science or History — MEd, EdS, PhD",
+    "why": "heavy choose-N or footnotes",
+    "family": "social science education",
+    "record_type": "degree",
+    "level": "graduate",
+    "start_page": 1506
+   },
+   {
+    "title": "History — PhD",
+    "why": "PhD",
+    "family": "history",
+    "record_type": "degree",
+    "level": "graduate",
+    "start_page": 1557
+   },
+   {
+    "title": "Journalism — Sports Production Option",
+    "why": "option",
+    "family": "journalism",
+    "record_type": "option",
+    "level": "undergraduate",
+    "start_page": 942
+   },
+   {
+    "title": "Horticulture — ABM",
+    "why": "combined degree (accelerated bachelor's/master's)",
+    "family": "horticulture",
+    "record_type": "degree",
+    "level": "",
+    "start_page": 1374
+   }
+  ],
+  "held_out": [
+   {
+    "title": "BFA Curriculum in Theatre — Music Theatre",
+    "why": "heavy choose-N or footnotes",
+    "family": "theatre",
+    "record_type": "degree",
+    "level": "undergraduate",
+    "start_page": 1054
+   },
+   {
+    "title": "Curriculum in Biosystems Engineering",
+    "why": "plan-of-study grid",
+    "family": "biosystems engineering",
+    "record_type": "degree",
+    "level": "undergraduate",
+    "start_page": 606
+   },
+   {
+    "title": "Professional Flight Management Minor",
+    "why": "minor",
+    "family": "professional flight management",
+    "record_type": "minor",
+    "level": "undergraduate",
+    "start_page": 400
+   },
+   {
+    "title": "Pharmaceutics (Non-Thesis) — MS",
+    "why": "MS",
+    "family": "pharmaceutics",
+    "record_type": "degree",
+    "level": "graduate",
+    "start_page": 1606
+   },
+   {
+    "title": "Wildlife Enterprise Management",
+    "why": "bachelor with options",
+    "family": "wildlife enterprise management",
+    "record_type": "degree",
+    "level": "undergraduate",
+    "start_page": 705
+   },
+   {
+    "title": "Automotive Manufacturing Systems — Graduate Certificate",
+    "why": "certificate",
+    "family": "automotive manufacturing systems",
+    "record_type": "certificate",
+    "level": "graduate",
+    "start_page": 1568
+   }
+  ]
+ },
+ "university_01_fields": {
+  "dev": [
+   "academic_calendar_system",
+   "catalog_publication_date",
+   "catalog_rights_policy_raw",
+   "catalog_rights_policy_source",
+   "catalog_scope_raw",
+   "institution_alternate_names",
+   "institution_campus_name",
+   "institution_website_url",
+   "institution_zip",
+   "university_description_raw",
+   "university_experiential_education_raw",
+   "university_learning_outcomes_raw"
+  ],
+  "held_out": [
+   "catalog_credit_unit",
+   "catalog_effective_end_date",
+   "catalog_effective_start_date",
+   "catalog_title_raw",
+   "course_numbering_policy_raw",
+   "credit_hour_policy_raw",
+   "general_education_objectives_raw",
+   "institution_country",
+   "university_core_requirements_raw",
+   "university_educational_objectives_raw",
+   "university_graduation_requirements_raw",
+   "university_mission_raw"
+  ]
+ },
+ "replacements": [
+  {
+   "old": "Reading Education — MEd/MS, PhD",
+   "new": "Horticulture — ABM",
+   "split": "dev",
+   "seed": 20261131,
+   "reason": "G2a re-check CR P2-d: the old pick is separate MEd, MS and PhD offerings (p.1495), not a combined degree; replaced by a seeded draw among accelerated bachelor's/master's (ABM) units, families not already in the sample",
+   "approved": "owner 2026-11-29"
+  }
+ ]
+}

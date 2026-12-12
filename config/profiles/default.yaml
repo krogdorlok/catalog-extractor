@@ -1,0 +1,446 @@
+# Default extraction profile: lexicons and patterns that are general across US catalogs.
+# Catalog-specific facts (numbering policy, head fonts, section names) are learned from each document, not listed here.
+# A new platform gets its own profile file only when the defaults fail; the pipeline reports which profile it used.
+
+course_code:
+  # list form in rule text: 'ENTM/HORT/PLPA 5330/5333/6330/6336' expands to every subject x number
+  list: '(?P<subjects>[A-Z]{2,5}(?:/[A-Z]{2,5})*)(?:\s|-)?(?P<numbers>\d[0-9A-Z]{2,4}[A-Z]{0,2}(?:/\d[0-9A-Z]{2,4}[A-Z]{0,2})*)'
+  # subject: 2-5 capitals, optionally a second subject after '/' (cross-listed 'ACCT/FIN'); separator space, hyphen or none;
+  # number: a digit then 2-4 digits or letters (2301, 101L, 1010H, 4AA0, 8XX0), optional 1-2 letter suffix.
+  pattern: '(?P<subject>[A-Z]{2,5}(?:/[A-Z]{2,5})?)[ \-]?(?P<number>\d[0-9A-Z]{2,4}[A-Z]{0,2})'
+  # 'Accounting (ACCT)' then '2000. Essentials of Accounting (3).' The code in parentheses is the subject.
+  # The heading may share a block with the first entry. A degree abbreviation is an award, not a subject ('Biology (BS)').
+  subject_code_heading: '^(?P<name>.+?)\s+\((?P<subject>[A-Z]{2,5})\)$'
+  number_first_head: '^[ \t]*(?P<number>\d[0-9A-Z]{2,4}[A-Z]{0,2})\.\s+(?P<title>.+?)\s+\((?P<credits>(?:\d+(?:\.\d+)?|\.\d+)(?:\s*[-–]\s*(?:\d+(?:\.\d+)?|\.\d+))?|Variable|VAR|V)\)\.?'
+  # a number with a mask letter (BIOL 6XXX: any 6000-level course) that matches no course entry is a placeholder, never a course
+  # (GRAD 8XX0 is a real entry and stays a course; M1 12-03)
+  placeholder_number: 'X'
+
+credits:
+  # '(3)', '(1-3)', '(1–3)', '(0)', '(1.5)', '(Variable)'; also bare '3 Credits' on other platforms
+  paren: '\((?P<credits>(?:\d+(?:\.\d+)?|\.\d+)(?:\s*[-–]\s*(?:\d+(?:\.\d+)?|\.\d+))?|Variable|VAR|V)\)'   # '(.67-13.34)' too
+  variable_words: [Variable, VAR, V]
+  # second form, tried when the parenthesised form finds fewer than min_heads_primary heads: 'CS 101 Introduction. 3 Credits.'
+  suffix: '[.:]?\s*(?P<credits>(?:\d+(?:\.\d+)?|\.\d+)(?:\s*[-–]\s*(?:\d+(?:\.\d+)?|\.\d+))?)\s+(?:Credits?|Credit Hours?|Hours?|Units?)\b\.?'
+  min_heads_primary: 20
+
+format_code:
+  # one or more instruction-format codes after credits, e.g. 'LEC. 3. LAB. 3.', 'AAB.', 'DSL/MST.', 'SEM. 0.', 'LEC. 1-3.'
+  token: '(?:[A-Z][A-Z0-9]{1,3}(?:/[A-Z][A-Z0-9]{1,3})*\.(?:\s(?:\d+(?:\.\d+)?|\.\d+)(?:[-–](?:\d+(?:\.\d+)?|\.\d+))?[.,])?)'   # 'LEC. 2, LST. 10.', 'LEC. .5.', 'DR1/LEC.'
+  meaning:   # code -> contact-hour column; a scalar is filled only when the code is alone and its hours are exact (G1R2-08)
+    LEC: lecture_contact_hours
+    LAB: lab_contact_hours
+    SEM: seminar_contact_hours
+    STU: studio_contact_hours
+    CLN: clinical_contact_hours
+    FLD: fieldwork_contact_hours
+  no_hours: [AAB, DSL, MST, DSR, IND, INT, LST]   # arranged, directed study, internship...: never a scalar
+
+grading_markers: ['SU.', 'S/U.', 'Pass/Fail.', 'P/F.']
+
+clause_markers:   # sentence starts that name the field; matched case-sensitively at a sentence start
+  prerequisites: ['Pr.', 'Prerequisite:', 'Prerequisites:', 'Prereq:', 'Prereq.']
+  corequisites: ['Coreq.', 'Corequisite:', 'Corequisites:', 'Coreq:']
+
+restriction_patterns:   # leading sentences that restrict enrollment (template: restrictions_raw)
+  - '^[A-D][+-]? or better\b'
+  - '^Departmental approval\.'
+  - '^Department(al)? (approval|permission|consent)'
+  - '^(?:Credit(?: hours)?|Hours) to be arranged'
+  - '^(?:Enrollment|Enrolled) in\b'
+  - '^(?:Current )?standing in the\b'
+  - '^Declared major in\b'
+  - '^Grade of [A-D][+-]? or better\b'
+  - '^Required of (?:all|every)\b'
+  - '^Or equivalent[,.;]?$'
+  - '^(Admission|Acceptance) (to|into)\b'
+  - '^(Junior|Senior|Sophomore|Freshman|Graduate) standing'
+  - '^(Instructor|Consent of instructor|Permission of)'
+  - '^Restricted to\b'
+  - '(?i)^[a-z][a-z -]{0,40} majors? only(?: or departmental approval)?\.$'
+  - '(?i)^program approval for (?:non[- ]majors|majors)(?: and [a-z]+ students)?\.$'
+  - '^(Open|Not open) (only )?to\b'
+  - '^And permission\b'
+  - '^\d+ [Yy]ears [Oo]ld\b'
+  - '^Membership in\b'
+  - '\bis limited to\b'
+  - '\bapproval required\.?$'
+  - '^Must (be|have)\b'
+
+explicit_enrollment_restriction: '(?i)^open to (?:non[- ]science majors(?: only)?|[a-z][a-z -]+ majors only)\.$'
+restriction_splits:
+  - '^(?P<before>Pr\..+?)\s+(?i:and)\s+(?P<tail>Declared major in\b.*)$'
+  - '^(?P<before>(?:Enrollment|Enrolled) in\b.+?\b(?:Option|Program|curriculum))\s+(?P<tail>Introduction to\b.*)$'
+  - '^(?P<before>(?i:departmental approval required));\s+(?P<tail>[A-Z].*)$'
+
+trailing_patterns:   # sentences after the description
+  repeatability: ['\bmay be repeated\b', '\bmay be taken more than once\b', '\brepeatable\b']
+  credit_exclusion: ['\bnot (be )?(given|receive|earn)\w* credit for\b', '\bcredit will not be given\b', '\bmay (count|receive credit for) (either|only one)\b', '\bmay not receive credit for both\b', '^May count\b']
+  offering_frequency: ['\b(offered|taught) (every|each|alternate|odd|even|in (alternate|odd|even|the )?(fall|spring|summer))\b', '\b(fall|spring|summer) (semester )?only\b', '\boffered\b[^.]*\bdiscretion\b']   # not 'taught in the Department' (FLNG 1020)
+  term_sequence: '^(?:Fall|Spring|Summer|Winter)(?:(?:,\s*(?:(?:and|or)\s+)?|\s+(?:and|or)\s+|/\s*)(?:Fall|Spring|Summer|Winter))*\.$'
+  late_restriction: true   # restriction sentences may also follow the description ('Departmental approval. Spring.')
+
+current_reference_counting: '(?i)^May (?:count|receive credit for) either (?P<first>.+?) or (?P<second>.+?)[.]$'
+cross_list_patterns: ['\b(Same as|Also listed as|Cross[- ]listed (with|as))\b']   # stated cross-listing; a shared slash listing ('ENTM/HORT/PLPA 6330') also counts, a credit exclusion alone never does (G2aR-05)
+
+repeat_phrase: '(?:Course )?[Mm]ay (?:also )?be repeated'
+
+repeat_max_credits: 'maximum of (?P<n>(?:\d+(?:\.\d+)?|\.\d+))\s+(?:credit\s+)?(?:hours|credits)'
+
+numbering_policy:
+  # learned from the catalog: lines like '1XXX — Undergraduate courses ...' or 'XXX7 — ... Honors ...'
+  line: '^(?P<mask>(?:\d|X){4,5})\s*[—–-]\s*(?P<text>.+)$'
+  honors_words: ['Honors']
+  honors_title: '\bHONORS\b'   # an explicit title word also sets honors_flag (CHEM 1128)
+  level_standardized:   # course_level_raw -> 03.course_level_standardized (dictionary vocabulary); first match wins
+    - ['(?i)^graduate courses exclusively in the professional', 'professional_practice_doctoral']
+    - ['(?i)\bprofessional students\b', 'undergraduate_or_professional']
+    - ['(?i)^graduate\b', 'graduate']
+    - ['(?i)^undergraduate\b', 'undergraduate']
+
+university_text_skip_titles: ['index', 'table of contents']   # top-level sections never sent to the 01 unit (page-number lists)
+courses_section_titles: ['courses of instruction', 'course descriptions', 'course offerings', 'courses', 'course catalog']
+min_heads_for_courses_section: 3   # a page with this many course heads counts as course-entry dense
+
+unit_words:   # how college and department names are found in the outline path
+  college: '\b(College|School)\b'
+  department_mention: '\b(?:Department|School) of\b'   # a unit named in prose: when a record's opening text names one beside a college, the college alone does not place it
+  program_match_stopwords: ['certificate', 'certificates', 'concentration', 'concentrations', 'degree', 'degrees', 'graduate', 'option', 'options', 'program', 'programs', 'thesis', 'track', 'tracks']
+  generic_titles: ['departments', 'academic departments', 'majors', 'minors', 'certificates', 'graduate certificates', 'courses', 'programs', 'degrees', 'curriculum', 'schools']   # list headings, never a unit name
+
+programs:
+  outline_patterns: ['^Curriculum in\b', '^(BA|BS|BM|BFA|BSN|BAE|BSBA) Curriculum in\b', '\s[—–-]\s', '\bMinor\b', '\bCertificate\b', '\b(Option|Concentration|Track)\b',
+                     '\b(Bachelor|Master|Doctor)s? of\b', '\bMajor in\b', ',\s*(?:{abbr})\s*$', '\((?:{abbr})\)\s*$']   # V3G2a-10: 'Bachelor of Science in Biology', 'Major in History', 'Biology, B.S.', 'Biology (BS)'
+  generic_titles: ['minors', 'certificates', 'majors', 'graduate certificates', 'undergraduate certificates', 'departments']
+  record_types:   # our vocabulary (dictionary 02.program_record_type, owner-approved 11-29)
+    minor: ['\bMinor\b']
+    certificate: ['\bCertificate\b', '\bCert\b']
+    option: ['\b(Option|Concentration|Track)\b']
+  track_variant: '(?:Non-)?Thesis(?:\s*/\s*Non-Thesis)?'   # a printed qualifier that alone names the track ('Statistics (Non-Thesis) — MS')
+  family_variant: '(?:Distance(?: Learning)?|On[- ]?Line|On[- ]?Campus|(?:Non[- ]?)?Thesis(?:\s*/\s*Non-Thesis)?|[^()]*\b(?:Option|Track)\b[^()]*)'
+  combined_total: '\b(?:combined (?:degree|program|pathway) total|total (?:hours?|credits?) (?:for|across) (?:the )?(?:combined (?:degree|program|pathway)|both degrees))\b'
+  stated_program_credit_unit: '(?i)^(?P<subject>(?:the\s+)?(?:[a-z][a-z-]*\s+){0,3}(?:program|degree|major|minor|certificate))\s+requires\s+(?:at least\s+|a minimum of\s+)?\d+(?:\.\d+)?\s+(?P<unit>(?:semester|quarter)\s+(?:credit\s+hours?|hours?|credits?))\b'
+  stated_exact_program_total: '(?i)^the program will consist of (?P<credits>\d+(?:\.\d+)?) (?:credit hours?|credits?)\b'
+  shared_award_overview: '(?i)^(?:graduate|undergraduate) study\b[^.!?]{0,100}\bleads to\b'
+  family_separator: '\s[—–-]\s'   # 'History — MA, PhD': the text before it names the department or family (overview match, PLAN 3c)
+  family_prefix: '(?i)^(?:(?:BA|BS|BM|BFA|BSN|BAE|BSBA)\s+)?curriculum in\s+'   # removed before a program title is matched by name (PLAN 3c)
+  award_patterns:   # tried in order; the first match gives the award (V3G2a-10: other catalogs' title forms)
+    - '\s[—–-]\s(?P<award>(?:[A-Z][A-Za-z]{0,5}\b(?:\s*,\s*)?)+|Graduate Certificate|Certificate|Minor)\s*$'   # 'Biology — BS'
+    - '^(?!.*\s[—–-]\s).*,\s*(?P<award>{abbr})\s*$'   # 'Biology, B.S.', 'History, Ph.D.'; never a family title ('Biology — Graduate Certificate, MS, PhD' names several awards)
+    - '\((?P<award>{abbr})\)\s*$'   # 'Biology (BS)'; never a program or subject code ('(IDSC)', '(GMAE)')
+    - '^(?!.*\s[—–-]\s)(?P<award>(?:Bachelor|Master|Doctor)s? of [A-Z][a-z]+(?: [A-Z][a-z]+)?)\b'   # 'Bachelor of Science in Biology'; not a family title
+  degree_abbreviations: [BA, BS, BFA, BM, BME, BSN, BAE, BSBA, BArch, BCS, AA, AS, MA, MS, MBA, MEd, MFA, MPA, MPH, MAcc, MSW, MArch, MM, MSN, MAg, PhD, EdD, EdS, DNP, DVM, PharmD, AuD, JD]   # '{abbr}' in the patterns above: each with optional periods ('B.S.', 'Ph.D.')
+  levels:   # checked level by level over the whole path: a combined pathway first, then an exact level heading
+    combined: ['\bABM\b', '\bAccelerated Bachelor', "\bBachelor['’]s/Master['’]s\b"]   # template degree_level 'combined' (bachelors_masters_pathway)
+    undergraduate: ['^Undergraduate$']
+    graduate: ['^Graduate School$', '^Graduate$']
+  levels_anywhere:   # else a level word anywhere in the path, nearest entry first, then the award (V3G2a-10)
+    undergraduate: ['\bundergraduate\b']
+    graduate: ['\bgraduate\b']
+  award_levels:
+    undergraduate: ['^B', '^Bachelor', '^A\.?A\b', '^Associate']
+    graduate: ['^M(?!inor\b)', '^Master', '^D', '^Doctor', '^Ph\.?D', '^Ed\.?S', '^Graduate Certificate']
+  award_detail:   # printed award -> 02.degree_level_detail (dictionary vocabulary); an award not listed leaves it blank (no associate value in the vocabulary)
+    bachelors: [BA, BS, BFA, BM, BME, BSN, BAE, BSBA, BArch, BCS]
+    masters: [MA, MS, MBA, MEd, MFA, MPA, MPH, MAcc, MSW, MArch, MM, MSN, MAg, MEM]
+    doctorate: [PhD, EdD]
+    education_specialist: [EdS]
+    professional_doctorate: [DNP, DVM, PharmD, AuD, JD, Doctor of Pharmacy, Doctor of Veterinary Medicine, Doctor of Audiology, Doctor of Nursing Practice, Juris Doctor]
+  professional_awards: [DNP, DVM, PharmD, AuD, JD, Doctor of Pharmacy, Doctor of Veterinary Medicine, Doctor of Audiology, Doctor of Nursing Practice, Juris Doctor]   # 02.degree_level 'professional'
+  award_name_heads: {B: Bachelor, M: Master, D: Doctor}   # an award not in award_names: its capitals spell the name ('MBC' = 'Master of Building Construction')
+  award_names:   # award abbreviation -> its printed name forms: 02.award_name is the printed occurrence in the program's own text, else its department's, else its college's
+    BA: [Bachelor of Arts]
+    BS: [Bachelor of Science]
+    BFA: [Bachelor of Fine Arts]
+    BM: [Bachelor of Music]
+    BME: [Bachelor of Music Education]
+    BSN: [Bachelor of Science in Nursing]
+    BAE: [Bachelor of Agricultural Engineering]
+    BSBA: [Bachelor of Science in Business Administration]
+    BArch: [Bachelor of Architecture]
+    BCS: [Bachelor of Computer Science]
+    MA: [Master of Arts]
+    MS: [Master of Science]
+    MBA: [Master of Business Administration]
+    MEd: [Master of Education]
+    MFA: [Master of Fine Arts]
+    MPA: [Master of Public Administration]
+    MPH: [Master of Public Health]
+    MAcc: [Master of Accountancy]
+    MSW: [Master of Social Work]
+    MArch: [Master of Architecture]
+    MM: [Master of Music]
+    MSN: [Master of Science in Nursing]
+    MAg: [Master of Agriculture]
+    MEM: [Master of Engineering Management]
+    PhD: [Doctor of Philosophy]
+    EdD: [Doctor of Education]
+    EdS: [Education Specialist, Specialist in Education]
+    DNP: [Doctor of Nursing Practice]
+    DVM: [Doctor of Veterinary Medicine]
+    PharmD: [Doctor of Pharmacy]
+    AuD: [Doctor of Audiology]
+    JD: [Juris Doctor]
+  certificate_awards: [Certificate, Graduate Certificate, Undergraduate Certificate]
+  program_scope_fields:
+    - noncredit_requirements_raw
+    - residency_requirement_raw
+    - thesis_requirement_raw
+    - program_admission_requirements_raw
+    - program_graduation_requirements_raw
+    - program_catalog_rights_policy_raw
+    - professional_certification_raw
+    - program_requirements_footnotes_raw
+    - stated_experiential_requirement_raw
+    - program_experiential_learning_raw
+    - capstone_requirement_raw
+    - research_project_requirement_raw
+    - clinical_requirement_raw
+    - portfolio_requirement_raw
+  program_award_scope:
+    masters: '(?i)(?:^(?:(?:all|the|traditional|alternative)\s+|(?:degree )?requirements for\s+)?(?:master(?:[''’]s)?(?:-level|\s+(?:degree|students?|programs?|of))\b|MEd\b|MA\b|MS\b)|\b(?:used to meet master[''’]s-level certification program requirements|applies to individuals completing alternative master[''’]s programs)\b)'
+    education_specialist: '(?i)(?:^(?:(?:all|the)\s+|degree requirements for\s+)?(?:specialist(?:-level|\s+(?:degree|students?|programs?))|EdS\b)|\bused to meet specialist-level certification program requirements\b)'
+    doctorate: '(?i)(?:^(?:(?:all|the)\s+|degree requirements for\s+)?(?:doctoral\b|Ph\.?D\b|doctor of philosophy\b|department of [A-Z][A-Za-z &-]+ offers the doctor of philosophy degree\b)|\brequired to earn (?:an? |the )?(?:Ph\.?D\.?|doctor of philosophy) degree\b)'
+  residency_evidence: '(?i)\b(?:in[- ]residence|residency|residence requirement|residence at|must (?:study|attend|earn) (?:in person|on[- ]campus))\b'
+  residency_institution_credits: '(?i)\b\d+(?:\.\d+)?\s+(?:of (?:these|the)\s+)?(?:semester\s+|credit\s+)*(?:hours?|credits?)\b[^.!?;]{0,120}\bmust be (?:completed|taken|earned) (?:at|through|from) {institution}(?=$|[,.;:!?)]|\s+(?:and|to)\b)'
+  program_component_scopes:
+    bachelors_masters_pathway: [bachelors, masters]
+  generic_award_table_heading: '(?i)^degree program\s*:?$'
+  degree_overview_opening: '(?i)^(?P<award>[^.!?]{1,110}?) degree program is a\b'
+  degree_overview_directory_heading: '(?i)^(?:graduate|undergraduate|degree|certificate) programs?$'
+  named_degree_opening: '(?i)^the (?P<name>[a-z][a-z &-]{2,100}?) (?:degree(?: program)?|program) (?:offers|provides|prepares|is designed to|was approved)\b'
+  named_service_learning: '(?i)^(?:one (?:unique )?aspect of the program is|the program includes) a community service project\b[^.]+\.$'
+  department_curriculum_opening: '(?i)^the curriculum in (?P<name>[a-z][a-z &-]{2,75}?) (?:provides|prepares|offers|is designed to|emphasizes)\b'
+  department_program_listing: '(?i)^(?:the (?:department|school) [^.]{0,125} offers?|we offer) (?:degree curricula|(?:undergraduate|graduate) degree programs) in (?P<listing>[^.]{3,135})'
+  named_graduate_careers: '(?i)^courses prepare (?P<name>[a-z][a-z &-]{2,75}?) graduates for (?:the following )?careers\b'
+  graduate_career_preparation: '(?i)^the graduate programs? prepare students for careers\b[^.]+\.$'
+  abm_curriculum_heading: '(?i)^(?P<format>Accelerated Bachelor[’'']s/Master[’'']s) Curriculum for the Department of [^.!?]+$'
+  abm_program_opening: '(?i)^The Accelerated Bachelor[’'']s/Master[’'']s Program \(ABM\) offers\b'
+  abm_degree_path: '(?i)^the bachelor of science in [a-z &-]{2,75} can lead to .+? in the ABM track\.$'
+  exact_program_policy_headings:
+    Admission Requirements: program_admission_requirements_raw
+    Graduation Requirements: program_graduation_requirements_raw
+  degree_credit_only_description: '(?i)^(?:a (?:minimum|total) of )\d+(?:\.\d+)? (?:semester )?(?:credit )?(?:hours|credits) (?:is|are) required\.?$'
+  printed_college_offering: '^(?:The\s+)?(?P<college>(?:[A-Z][A-Za-z&.-]*\s+){0,8}College of [A-Z][A-Za-z&,. -]{2,68}?)\s+(?:offers|o#ers|awards|confers)\b'
+  conditional_degree_award: '(?i)^students who (?:successfully )?(?:complete|fulfill)\b[^.]{0,220}\bmay be awarded\b'
+  cross_award_department_opening: '(?i)^the department of [^.]{3,120} offers graduate degree programs leading to\b'
+  degree_description_bridge: '(?i)^examples of minors that can be embedded in the degree include\b'
+  required_experiential_course: '(?i)(?<!pre-)\b(?:practicum|internship|clinical (?:practice|placement|rotation)|field (?:experience|placement|practicum))\b'
+  program_catalog_cross_reference: '(?i)^(?:for [^.!?]{1,150},\s*)?(?:see|refer to|consult) (?:the )?(?:catalog|bulletin)\s*[.]?$'
+  program_catalog_table_header: '(?i)^(?:(?:fall|spring|summer|winter|credits?|hours?|term|code|title)\s*){2,12}$'
+  program_enrollment_only: '(?i)^(?!.*\b(?:residen\w*|on campus|(?:at|through) [a-z][a-z -]{0,45} university)\b).*\b(?:must|shall) (?:enroll|register) (?:each|every) semester\b'
+  program_catalog_grade_misclassification: '(?i)^(?!.*\b(?:catalog|bulletin|curriculum model)\b).*\b(?:minimum GPA|grade.point average)\b'
+  practice_experience_only: '(?i)\b(?:practice|clinical) experiences?\b'
+  certificate_title_aliases: [['\bw/\s*', 'with '], ['\s&\s', ' and ']]
+  certificate_coursework_heading: '(?i)^course\s*work\s*[-–—:]\s*\d+(?:\.\d+)?\s+(?:credit\s+)?(?:hours?|credits?)$'
+  award_overview_opening: '(?i)^(?:\d+[.)]\s+)?(?:The\s+)?(?P<award>[A-Z][^:;.!?]{1,70}?)\s+(?:may be earned|earned|requires|is intended|provides|students must|students are)\b'
+  award_restriction: '(?i)^(?:for\s+)?(?P<award>.+?)\s+only$'
+  index_link: '^(College|School) of\b|\bCollege of\b'   # list bullets that point to a unit, not a program
+  page_reference: '\(p\.\s*(?P<page>\d+)\)'   # a printed pointer to another page ('— MS (p. 1444)'): a navigation entry, not a heading
+  list_types: {'undergraduate minors': minor, 'minors': minor, 'graduate minors': minor, 'certificates': certificate}   # a list's own type wins over a title without a type word
+  linked_certificate_heading: '^(?P<award>(?:Undergraduate |Graduate )?Certificate)\s+[—–-]\s+(?P<name>\S[^.;]{2,100})$'
+  linked_certificate_pointer: '(?i)^(?:(?:Undergraduate|Graduate) )?Certificate(?:\s+(?:in|of)\s+|\s+[—–-]\s+)(?P<name>.+)$'
+  curriculum_heading: ['^Curriculum in (?P<name>[A-Z].{2,80})$', '^(?P<name>[A-Z][^.:;]{2,80}?)\s+Curriculum$',
+                       '^(?P<name>[A-Z][^.:;]{2,80}?)\s+Major$',
+                       '^(?P<name>Requirements for .+?)(?:\s*:|\s+Semester Hours\b|\s*\.{3,}|\s*$)',
+                       '^(?P<name>Summary of Requirements for .+?)(?:\s*:|\s+Semester Hours\b|\s*\.{3,}|\s*$)']   # 'Doctor of Pharmacy Curriculum', 'Biology Major', 'Requirements for the Biology Major'
+  curriculum_heading_row_only: ['^(?P<name>[A-Z][^.:;]{2,80}? Requirements)(?:\s*:|\s+Semester Hours\b|\s*\.{3,}|\s*$)']   # 'Accounting Specialization Requirements'; a term grid does not confirm these
+  term_grid: '(?i)^(?:fall|spring|summer)\s+hours\b'   # the term grid header that must follow it within 3 blocks
+  curriculum_row: '[A-Z]{2,5}\s+\d[0-9A-Z]{2,4}[A-Z]{0,2}\s+\S.{0,80}?\.{5,}\s*\d'   # 'BIOL 1000 Intro ........ 4', the other shape that confirms a curriculum heading
+  curriculum_mark: '\.{5,}\s*\d'   # hours after a dot leader, including on the heading block itself
+  list_section_titles: ['undergraduate majors', 'undergraduate minors', 'graduate programs', 'graduate degrees', 'certificates', 'majors', 'minors']
+
+requirements:
+  year_words: {'Freshman': 1, 'Sophomore': 2, 'Junior': 3, 'Senior': 4, 'Fifth Year': 5, 'First Year': 1, 'Second Year': 2, 'Third Year': 3, 'Fourth Year': 4, 'Year 1': 1, 'Year 2': 2, 'Year 3': 3, 'Year 4': 4, 'Year 5': 5}   # printed label -> academic year (G2a-06)
+  term_words: ['Fall', 'Spring', 'Summer', 'Winter']
+  hours_word: 'Hours'
+  table_header: ['Code', 'Title', 'Hours']
+  replacement_plan_scope: '^Horticulture\s+[—–-]\s+ABM$'   # initial rollout on the audited program
+  replacement_table_intro: '(?i)^(?:Below is )?(?:a|the)\s+(?:chart|table|list)\b[^.]{0,120}\bapproved courses?\b[^.]{0,150}\breplaces?\b[^.]{0,60}\bundergraduate level\b[^.]{0,110}\.$'
+  replacement_clause: '(?i)\(Replaces\s+[^()]+\)\s*$'
+  replacement_plan_credit_cap: '(?i)\bThe\s+[A-Z]+\s+program\s+allows\s+[^.]{1,110}\bstudents\s+to\s+count\s+up\s+to\s+\d+(?:\.\d+)?\s+(?:credit\s+)?hours\s+toward\s+both\s+the\s+bachelor[''’]s\s+and\s+master[''’]s\s+degrees\.'
+  abm_marked_substitution: '(?i)^courses marked with an asterisk (?:are those that can|may) be substituted by graduate level courses by students enrolled in the ABM program to meet (?:up to )?(?:\d+|[a-z]+) undergraduate hours during their junior and senior year and (?:up to )?(?:\d+|[a-z]+) graduate hours to be used toward their graduate degree\.$'
+  grid_stage_heading: '(?i)^Accelerated\s+Master\s+of\s+\S.{0,95}$'
+  marked_grid_row: '^\*\s*\S'
+  term_column_word: 'Term'   # numbered-term plans: 'Term | Course 1 | Hours | Course 2 | Hours'
+  table_total: '^Total (?:Credit )?(?:Hours|Credits)(?: Required)?\b:?\s*(?P<n>\d+(?:\.\d+)?(?:-\d+)?)?'
+  continuation_option_heading: '(?i)^.{2,100}\([^()]*\b(?:non[- ]?thesis|thesis)\s+option\)\s*$'
+  vertical_year_row: '^(?P<entry>{code}\s+\S.*?)\s+(?P<hours>\d+(?:\.\d+)?)(?:\s+(?i:total hours))?$'
+  vertical_year_total: '(?i)^total\s+program\s+(?:credit\s+)?(?:hours|credits)\s*(?:=|:)\s*(?P<n>\d+(?:\.\d+)?)$'
+  credited_list_heading: '(?i)^(?:(?P<required>Required (?:Core )?Courses)|Elective Courses)\s*\((?P<hours>\d+(?:\.\d+)?)\s+(?:credit )?hours?(?P<minimum> minimum)?\)$'
+  credited_list_row: '(?i)^\s+\((?P<hours>\d+(?:\.\d+)?)\s*cr(?:edits?)?\)\s+\S.*$'
+  # 'INFO 3200 C++I ........ 3': the hours sit after a dot leader, in the same text line.
+  dot_leader_item: '(?P<entry>{code}\s+\S.*?)\s*\.{5,}\s*(?P<hours>\d+(?:\.\d+)?(?:\s*[-–]\s*\d+(?:\.\d+)?)?)'   # hours may be a range ('1-6')
+  credited_certificate_total: '(?i)\bTotal (?:credit )?hours (?:for|in) (?:the )?[^.!?]{1,100}\bcertificate (?:is|are) (?P<hours>\d+(?:\.\d+)?(?:[-–]\d+(?:\.\d+)?)?) (?:credit )?hours?[.]'
+  credit_list_group: '(?i)^(?:(?P<required>Required(?: Courses?)?)|Electives?)\s*\(\d+(?:\.\d+)?\s+(?:credit\s+)?(?:hours?|credits?)\)$'
+  credit_list_item: '^(?P<entry>{code}\s+\S.*?)\s+\((?P<hours>\d+(?:\.\d+)?)(?:,\s*[^()]*)?\)(?:\s+\([^()]*\))*$'
+  bullet_group: '(?i)^(?:(?P<required>Required Courses?)|[A-Z][A-Z -]*\bElectives?)\s*:[^\n]{1,110}$'
+  bullet_choice: '(?i)\b(?:choose|select|pick)\b'
+  bullet_item: '^[•●▪]\s+'
+  bullet_hours_each: '(?i)\b(?P<n>\d+(?:\.\d+)?)\s+(?:credit\s+)?(?:hours|credits)\s+each\b'
+  named_total: '^Total(?:\s+[A-Z][\w-]*){1,4}\s+(?:Credit\s+)?(?:Hours|Credits)\b:?\s*(?P<n>\d+(?:\.\d+)?(?:-\d+)?)'   # 'Total Nurse Educator Credits 35; ...' (p.1595, V3G2a-05)
+  program_total: '^Total (?:Credit )?(?:Hours|Credits)(?: Required)?:\s*(?P<n>\d+(?:\.\d+)?(?:-\d+)?)'   # 'Total Hours Required: 120' (p.209)
+  alternative: '^or\s+'
+  inline_alternative: '\b(?i:or)\s+(?P<number>{number})\s+(?=[A-Za-z])'   # 'ANTH 2000 Ethnographic Methods or 3700 Methods of Social Research': a bare number after 'or' inside a row, resolved by its printed title
+  inline_alternative_list: '(?:,\s*(?:(?i:or)\s+)?|\b(?i:or)\s+)(?P<number>{number})\s+(?=[A-Za-z])'   # on a line with such an 'or', every bare number in its list is an alternative ('PLPA 3000 ..., 3040 General Entomology, or 3120 ...')
+  rule_start: '^(Select|Choose|Complete|Take|One of|Two of|Any|At least|A minimum|Minimum)\b'
+  credit_expression: '(?i)\b\d+(?:\.\d+)?\s*(?:semester\s+|credit\s+)?(?:hours|credits|hrs|units)\b'   # '30 credit hours', '9 hours': gates the requirement-text unit (PLAN 3a)
+  credit_quantity: '(?i)\b(?P<a>\d+(?:\.\d+)?)(?:\s*[-–]\s*(?P<b>\d+(?:\.\d+)?))?\s*(?:semester\s+|credit\s+)?(?:hours?|credits?|hrs|units)\b'   # a group's credits in a heading or selection row ('Teaching Field: 12 hours', 'Select 7 Credits'; M3)
+  course_count: '(?i)\b(?P<n>one|two|three|four|five|six|seven|eight|nine|ten|\d+)\s+(?:courses?|classes|of the following)\b'   # 'Select two courses', 'one of the following' (M3)
+  required_rule: '^Required\b'   # 'Required: 12 hours:' opens a group of required rows (M3)
+  grid_choice_list: '(?i)(?:select|choose|take)\s+(?:one|1)\s+of the following\s*:'
+  shorthand_credit_list: '^(?i:select|choose) \d+(?:\.\d+)? (?i:credits?|credit hours?) (?i:in|from) (?P<code>{code})(?P<rest>(?:, *(?:(?i:or) )?{number}| +(?i:or) +{number})+)[.]?$'
+  fixed_course_credit_slot: '^(?i:select|complete) \d+(?:\.\d+)? (?i:credits?|credit hours?) (?i:in|of) {code}[.]?$'
+  approved_credit_range: '(?i)^(?P<n>\d+(?:\.\d+)?) credit hours in @ (?P<min>\d{4})\s*[-–]\s*(?P<max>\d{4}) \(approved electives\)$'
+  conditional_plan_year: '(?i)^in the event .{1,155}? alternative is not followed, the indicated (?P<year>[A-Za-z]+) year courses must be\b'
+  wrapped_course_cap: '(?i)^maximum (?P<credit>\d+(?:\.\d+)?) (?:credit )?hours? of (?P<course>{code}) (?:can|may) be (?:used|counted)\.?$'
+  wrapped_course_cap_scope: '(?i)\bhours? of (?P<subject>[A-Z]{2,5}) credits? at (?:the )?\d{4}[- ]level\b'
+  marked_support_slot: '(?i)^other advisor-approved supporting courses (?P<level>\d{4})[- ]level and above$'
+  sequence_substitution: '^(?:The )?(?P<substitute>[^.]{7,95}?) sequence (?:can|may) substitute for (?P<listed>[^.]{7,95})[.]$'
+  sequence_course_numbers: '^(?:(?:[A-Z]{2,5} *|[A-Z][a-z]{2,24} )?\d{4})(?: *(?:/|-|and) *(?:[A-Z]{2,5} *)?\d{4}){3}$'
+  marked_award_required: '^(?P<code>{code}) (?i:is required for those seeking the) (?P<award>[A-Za-z]{2,8}) (?i:degree)[.]$'
+  required_course_prose: ['(?i)\b(?:must|shall) register for (?-i:{code})\b', '(?i)\b(?:must|shall) write [^.;]{1,95}\bcourse \((?-i:{code})\) and present an exit seminar \((?-i:{code})\)']
+  credit_level_quota: '(?i)\b(?P<bound>at least|minimum(?: of)?|no more than|maximum(?: of)?) (?P<n>\d+(?:\.\d+)?) (?:credit )?hours? (?:(?:may|must) be )?at (?:the )?(?P<level>\d{4})[- ]level(?P<higher> or above)?(?=$|[.;,])'
+  thesis_table_heading: '(?i)^(?P<name>[^()]+?) \((?P<award>[A-Z][A-Z.]{1,7})\s*[-–—]\s*(?P<option>(?P<non>non[- ]?)?thesis option)\)$'
+  marked_course_condition: '(?i)\b(?:required|must (?:be used|be taken|be completed|take))\b[^.;]{0,110}\b(?:if|for those seeking [^.;]{1,45} certification only)\b'
+  marked_condition_pronoun: '(?i)^it may not be used[^.;]{0,100}\bif\b'
+  degree_credit_cap: '(?i)^a maximum of\b[^.]{0,175}\b(?:can|may) be applied toward (?:the|this) (?:degree|program)\b'
+  scoped_thesis_choice: '(?i)\bunder the thesis option\b[^.]{0,60}?\b(?:should|must) include\s+(?P<credits>\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s+(?:credit )?hours? of\s+(?P<course>(?-i:{code}))\s*\(or\s+(?P<alternate>{number})\s+for\s+[^()]+\)'
+  both_option_credit_rule: '(?i)\bFor both options, a total of \d+ (?:semester )?(?:graduate )?credits?\b'
+  course_if_missing: '(?i)\b(?:(?:(?P<equivalents>or (?:an? )?equivalents?)\s+(?:is|are)\s+)?(?:required|must be (?:taken|completed))\s+if\s+not\s+(?:previously\s+)?(?:completed|taken)|(?P<waiver>if equivalents? of (?:these|the following) courses were completed\b[^.]{0,150}\b(?:credit hours|credits) will be waived))\b'
+  marked_credit_waiver: '(?i)^if [^.!?]{1,200}?, [^.!?]{0,260}\b(?P<credit>\d+(?:\.\d+)?)[- ]hour course requirement for (?P<course>{code}) will be waived resulting in (?P<component>\d+(?:\.\d+)?) hours? in (?P<heading>[^.,;]{2,45}?) and (?P<total>\d+(?:\.\d+)?) total program hours?\.$'
+  marked_residency_clearance: '(?i)^clearance\s+for\s+(?P<title>clinical\s+residency)\s+includes\s+completion\s+of\s+all\s+other\s+coursework\.(?:\s+Exceptions require approval (?:using|through|via) [^.!?]{1,85}\.)?'
+  marked_experience_applicability: '(?i)^successful completion of (?:an? )?(?P<title>practicum|internship|field experience) shall be required for certification in a new area of [^.!?]+\.$'
+  marked_outside_elective: '(?i)(?P<rule>electives? must be selected from courses outside (?:the )?(?:school|college|department) of [^.!?]{2,100}\.)(?:\s+students must see their advis[eo]rs for appropriate electives\.)?'
+  marked_conditional_pool_course: '(?i:If students do not pass (?:the )?)(?P<trigger>{code})\s+[^,.!?]{1,100},\s+(?i:they must take )(?P<course>(?P<target>{code})\s+[^.!?]{1,100}?)\s+(?i:as a Group )(?P<group>\d+)(?i: course)\.'
+  marked_pool_slot: '(?i)Course from [^.!?]{1,90}?\bGroup\s+(?P<groups>\d+(?:\s*(?:(?:,\s*)?(?:or|and)|,)\s*\d+)*)'
+  marked_core_sequence: '(?i)Students are required (?:to )?complete a two-course history sequence or (?:a two-course )?literature sequence\.\s+They are also required to complete one Core History or (?:one )?Core Literature(?: course)? in the (?:discipline|area) not (?:selected|chosen) as the sequence\.'
+  operator_cues:   # an operator change by prose must cite rule text with one of its cues, else the code-read operator stays (G2bR-03)
+    all: ['\ball\b', '\brequired\b', '\bmust\b', '\bcomplete\b', '\beach\b']
+    one_of: ['\bone of\b', '\bor\b', '\beither\b']
+    choose_credits: ['(?i)\b(?:\d+(?:\.\d+)?(?:\s*[-–]\s*\d+(?:\.\d+)?)?|(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty)(?:[\s-](?:one|two|three|four|five|six|seven|eight|nine))?)\s*(?:semester\s+|credit\s+)?(?:hours?|credits?|hrs|units)\b']   # digits or number words ('nine semester hours', G2bR2-02)
+    choose_courses: ['\b(?:one|two|three|four|five|six|seven|eight|nine|ten|\d+)\s+(?:additional\s+|more\s+|other\s+)?(?:courses?|classes|of the following)\b']
+    rule_only: ['.']   # a rule with no members (the validator refuses members on it)
+  or_in_row: '\s(?:OR\s|or\s+(?=[A-Z]{2,5}\s?\d))'   # 'RSED 6000 ... OR state-approved course', 'ENGL 1100 or ENGL 1103': one row, one_of (M3)
+  paren_alternative: '^(?:or|and|&|plus)\b'   # '(OR BIOL 3000 & BIOL 3001)': an alternative or bundle, so its codes are members
+  bundle_joiner: '^(?:&|and)\s+[A-Z]{2,5}\s?\d'   # '& BIOL 1001' continues a lecture/lab bundle
+  bundle_split: '\s(?:&|and)\s+(?=[A-Z]{2,5}\s?\d)'   # inside one item: 'BIOL 1020 ... & BIOL 1021 ...' is an AND bundle (04.group_bundle_id, G2b-09)
+  alternative_split: '\s(?:or|OR)\s+(?=(?:[A-Z]{2,5}\s?\d))'   # 'BIOL 3000 or BIOL 3100 & BIOL 3101': alternatives first, bundles inside each
+  core_slot: '(?i)\bcore\b'   # a program line naming a core area ('Core History 1', 'Humanities Core'): expanded to the core section's menus (rule_derived_core_menu)
+  core_area: '^(?P<area>[A-Z][^:]{2,60}):\s*\d'   # 'Humanities: 12 total hours required' opens an area; its menus follow until the next area line
+  core_exclusion: '(?i)\b(?:except|exclud\w*|other than|not including)\b'   # 'Core Fine Arts (excluding THEA)', '(Other than MDIA 2350)': the codes or subjects after it leave the slot's menus
+  core_exclusion_after: '(?i)\b(?:will not count|does not count|may not be used)\b'   # a course named before the qualifier cannot fill this slot
+  footnote_option_cue: '(?i)\b(?:choose|select(?:ed)?|options?|include[sd]?|consists?|following|approved|listed)\b|:'   # where a slot footnote offers its options; codes elsewhere in it (advice, conditions) are no options
+  named_footnote_options: '(?i)^(?P<slot>[^.:;]{2,80}?)\s+options\s*:'
+  footnote_counts_as: '(?i)\bmay (?:also )?be (?:counted|used) (?:as|towards?|for)\b'   # codes printed before it are options too ('CSES 2040 may also be counted as a professional elective')
+  example_clause: '(?i)\((?:for example|e\.g\.|such as)[^)]*\)|\b(?:for example|e\.g\.|such as)\b[^.;)]*'   # an example inside a slot footnote names no menu restriction ('a sequence in either HIST or LIT (for example, World History 1 and 2 ...)')
+  example_curriculum: '(?i)\b(?:an?|the)\s+(?:example|sample)\s+(?:curriculum|plan of study)\b'   # 'Below is an example curriculum for a student in ...': the grid after it is recommended_only
+  item_recommendation: '(?i)\((?:(?:strongly|highly)\s+)?recommended\)\s*$'
+  inline_choice_bundle: '(?:&|\b(?i:and)\b)\s+(?:{code}|{number})\b'
+  item_alternative: '\b(?i:or)\s+(?:{code}|{number})\b'   # 'or' right before a course code or number ({code}, {number}: the course_code grammar) joins choices on one line ('ANTH 2000 ... or 3700 ...', 'CS 101 or CS-102'); not '(C or better)'
+  footnote_segment: '\bGroup\s+(?P<id>[IVX]+|\d+)\s*(?:[-–()][^:;]{0,60})?:'   # a labelled list inside a slot footnote ('(Group II-Plant Sciences): ...'): a slot naming one label ('Ag Group II') takes that segment only
+  paired_elective_intro: '(?i)^(?:select|choose) one [a-z ]+elective from Group (?P<first>[IVX]+|\d+) and one from Group (?P<second>[IVX]+|\d+) below:\s*'
+  paired_elective_heading: '\(Group\s+(?P<id>[IVX]+|\d+)\s*[-–]\s*[^()]+\)'
+  core_outcome_code: '\((?P<code>[A-Z]{1,4}-[A-Z0-9]{1,3})\)\.?\s*$'   # an outcome table heading ends with its code: 'Interact in intercultural situations (SL-G).'
+  core_menu_end: '(?i)learning outcomes'   # the core menus end where the core section's outcome tables start
+  core_filler: ['core', 'other', 'elective', 'electives', 'course', 'courses', 'choices', 'requirement', 'requirements', 'sequence', 'option']   # words that do not name a core area ('Other Humanities Choices' names Humanities)
+  prerequisite_marker: '(?:\bPr\.|\b[Pp]re-?requisites?(?:\s+for)?:?|\bPrereq\.?)(?=[\s.,;)]|$)'
+  excluded_words: '\b(will not count|does not count|may not be used|excluding|except|not including)\b'
+  not_members_word: '\b(?:Replaces|Formerly|replaces|formerly)\b'
+  not_members: '\((?:Replaces|Formerly|formerly|replaces)[^)]*(?:\)|$)'   # also when the line ends before ')'   # codes named here are history, not memberships
+  level_range: '^\s*(?:[-–:]\s*\d|-?\s*level\b|\+|\s+and (?:above|higher)\b|\s+or (?:above|higher)\b|\s+or higher[- ]level\b)'
+  max_row_gap: 28   # points: a larger vertical gap between rows ends a table or grid (layout transition, G2a-05)
+  prose_words: 16   # a row with no hours (and no code in tables) and more words than this, ending in a sentence, is paragraph text
+  continuation_gap: 22   # points: a wrapped line sits this close under its item; farther text is not a continuation
+core_section_titles: ['^(University )?Core Curriculum', '^General Education\b', '^Gen\.? Ed\b', '(?i)\bCore Curriculum\b']   # the university core menus; the first title form found anywhere wins, so a later form is a fallback (V3G2a-11)
+
+policies:   # policy passages (residency, graduation and degree rules) with the award levels they govern (G1R2-06)
+  words: ['in residence', 'residency', 'residence requirement', 'minimum of \d+ (semester )?(credit )?hours', 'thesis', 'graduation requirement']
+  award_levels:
+    bachelor: ["bachelor'?s", 'baccalaureate', 'undergraduate degree']
+    master: ["master'?s", 'master of']
+    doctoral: ['doctoral', 'doctor of', 'Ph\.?D']
+l4_value_evidence:   # an L4 number must come from a segment that names its category (V3 lesson: printed is not enough)
+  program_duration_years_min: '(?i)\byears?\b'
+  program_duration_years_max: '(?i)\byears?\b'
+  general_education_credits_required: '(?i)general education|core curriculum|university core|\bgen\.? ?ed'
+  college_core_credits_required: '(?i)(college|school)\b.*\bcore\b|\bcore\b.*\b(college|school)'
+  major_core_credits_required: '(?i)\bcore\b|major requirements|required (major )?courses'
+  major_elective_credits_required: '(?i)elective'
+  concentration_credits_required: '(?i)concentration|option|track|emphasis|specialization'
+  supporting_course_credits_required: '(?i)supporting|related|cognate|support courses'
+  free_elective_credits_required: '(?i)free elective|unrestricted elective|general elective'
+  internship_credits_required: '(?i)internship|practicum|field (experience|placement)|co-?op'
+  internship_hours_required: '(?i)internship|practicum|field (experience|placement)|clinical'
+  minimum_upper_division_credits: '(?i)upper[- ]division|upper[- ]level|\b[34]000\b|\b[34]00[- ]level'
+
+# Course offerings documents (D14, L0 typing): an offerings list (entries per course and term) and a supplementary list
+# of courses not offered this year. Learned forms: 'Linguistics  215' then 'Phonological Theory II (107809)';
+# 'LING  215 Phonological Theory II' then 'CourseID: 107809'.
+offerings:
+  page_header: ['^Page \d+ of \d+$', '^\d{1,2}/\d{1,2}/\d{4} \d{1,2}:\d{2} [AP]M$', '^[A-Z][A-Z .&-]+ UNIVERSITY$']   # running header lines when the layout band test misses them
+  toc_line: '^(?P<name>.+?)\s*\.{4,}\s*(?P<page>\d+)$'
+  subject_heading: '^Subject:\s*(?P<subject>.+?)$'
+  listed_head: '^(?P<subject>[A-Z][\w&,.''/()\- ]*?[\w.)])\s+(?P<number>(?=[A-Z0-9./+-]*\d)[A-Z0-9][A-Z0-9./+-]*|[A-Z]{1,6})(?:\s+Section:\s*(?P<section>\S+))?$'   # one or more spaces; numbers like 90R.A, 399-TIME, 18B/19B, CACF, A. A head counts only with the title and id within 3 lines
+  listed_title_id: '\((?P<id>\d{6})\)$'
+  term_credits: '^(?P<term>\d{4} (?:Fall|Spring|Summer|Winter|January)(?: Term)?) \((?P<credits>\d+(?:\.\d+)?(?:\s*-\s*\d+(?:\.\d+)?)?) Credits?\)'
+  labels: ['Schedule:', 'Instructor Permissions:', 'Enrollment Cap:', 'Course Notes:', 'Recommended Prep:', 'Class Notes:', 'Requirements:', 'Topic:']
+  value_lines: {'Instructor Permissions:': 1, 'Enrollment Cap:': 1}   # the description starts after these values
+  attributes_label: 'Additional Course Attributes:'
+  attributes_header: ['Attribute', 'Value(s)']
+  level_attribute: 'FAS: Course Level'
+  prerequisite_label: 'Requirements:'
+  restriction_label: 'Instructor Permissions:'
+  empty_values: ['None', 'n/a', 'TBD']
+  level_standardized:
+    - ['(?i)^graduate course$|^primarily for graduate', 'graduate']
+    - ['(?i)^primarily for undergraduate', 'undergraduate']
+  supplementary_head: '^(?P<subject>[A-Z][A-Z&-]*(?: [A-Z&-]+)*)\s+(?P<number>(?=[A-Za-z0-9./+-]*\d)[A-Z0-9][A-Za-z0-9./+-]*|[A-Z]{1,6})\s+(?P<title>\S.*)$'   # numbers like BA, 204+; counts only with CourseID within 3 lines
+  supplementary_id: '^CourseID:\s*(?P<id>\d+)\s*$'
+  supplementary_labels: ['Faculty:', 'Next Term Offered:']
+  supplementary_heading_not: '^[^A-Z]|[.;,)?!]$|:|\d'   # a department heading of the supplementary list opens a page, is a block of its own, precedes an entry and is not a sentence
+  supplementary_statement: '(?i)\bnot offered\b'   # page 1 says the listed courses are not offered this year
+  typing_sample_pages: 40
+  typing_min_per_page: 0.5   # entry heads per sampled page above which a document is an offerings or supplementary list
+
+catalog_facts:
+  accelerated_credit_policy:
+    section: Graduate School
+    heading: Accelerated Bachelor’s/Master’s Degree Plan
+    performance_heading: Performance Expectations
+    progression: '(?i)^students must earn the bachelor[''’]s degree and meet departmental admission criteria to be fully admitted into the graduate program\.$'
+    performance: '(?i)^students earning a (?P<grade>[A-Z]) or higher in a graduate course can apply the course credit toward the undergraduate and graduate degree \(if admitted to the graduate program\)\. A passing grade less than a (?P=grade) cannot count towards the graduate degree but may count toward the undergraduate degree if allowed by the degree program\.$'
+    admission:
+      criteria_heading: Admission Criteria
+      initial_criterion: '(?i)^To be considered for admission,'
+      procedures_heading: Admission Procedures
+      application_opening: '(?i)^Students must\b.+\bapplication\b.+\bincluding:$'
+      advisory: '(?i)^Students in the Honors College remain eligible to graduate with Honors\b'
+  title_sections: [Catalog Home, Title Page, Catalog Cover]
+  publication: '(?i).+?\b(?:Catalog|Bulletin)\b.{0,40}?(?P<published>(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4})'
+  scope_openings:
+    Catalog Home: '(?i)^[^.!?]{0,75}\b(?:bulletin|catalog)\s+(?:provides\s+a\s+listing\s+of|lists)\s+academic\s+programs,\s+degree\s+requirements[^.!?]*\.'
+    Courses of Instruction: '(?i)^this\s+section\s+lists\s+and\s+describes\s+all\s+undergraduate\s+and\s+graduate\s+courses[^.!?]*\.'
+  institution_overview:
+    section: General Information
+    directory_item: '^•\s+[^\n]+\(p\.\s*\d+\)'
+  identity_patterns:
+    location: '(?i:\bis located in) (?P<city>[A-Z][A-Za-z .-]+), (?P<state>[A-Z][A-Za-z ]+)(?=[,.;])'
+    institution_zip: '(?i:\b{school})\s*,?\s+[A-Z]{2}\s+(?P<value>\d{5}(?:-\d{4})?)\b'
+    institution_campus_name: '(?i)^(?P<value>{school}\s+Main\s+Campus)$'
+    institution_website_url: '(?i)\b{school}\s+(?:homepage|official\s+(?:website|site))\s*[:,]?\s*(?P<value>https?://[A-Za-z0-9.-]+?\.[A-Za-z]{2,}/?)(?=\s|$|[.,;)](?:\s|$))'
+    edition: '(?i)^.{0,80}\b(?:calendar|catalog|academic year)\s+(?P<start>\d{4})\s*[-–—]\s*(?P<end>\d{4})\s*$'
+  sections:
+    university_mission_raw: [Vision and Mission, Mission Statement]
+    university_core_requirements_raw: [Core Curriculum and General Education Outcomes, Core Curriculum Requirements]
+    course_numbering_policy_raw: [Course Numbering, Course Numbering Policy, Course Numbering System]
+    university_graduation_requirements_raw: ["Bachelor's Degree Requirements", Undergraduate Degree Requirements]
+  curriculum_change_headings: [Curriculum Model Change, Graduate Curriculum Model Change, Catalog of Entry]
+  curriculum_change_provision: '(?i)\b(?:curriculum model (?:is changed|changes)|changes a curriculum model|catalog in effect|catalog of entry)\b'
+  course_policies:
+    course_credit_unit: '(?i)\b(?:hours of|units of)\s+(?P<value>(?:semester|quarter) credit)\s+for the course\b'
+    contact_hours_period: '(?i)\bcontact hours\b[^.]{0,140}\bhours (?P<value>per (?:week|semester|quarter))\b'
+  entry_contact_hours_period: '(?i)\bcontact hours?\b[^.]{0,80}\b(?P<value>per (?:week|semester|quarter))\b'
+  entry_credit_unit: '(?i)\b\d+(?:\.\d+)?\s+(?P<value>(?:semester|quarter) credits?)\b'
+  document_alias: '(?i)\b(?:Bulletin|Catalog)\b'
+  campus_sentence: '(?i)\b(?:offers|awards) (?:a|an|the|undergraduate|graduate)\b'

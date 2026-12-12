@@ -1,0 +1,18 @@
+split held_out; results runs/20261204T093937_held_out_university_fields_v2_qwen3.7-plus_final/results.json; conflicts 7
+| field | gold | ours | score |
+|---|---|---|---|
+| catalog_credit_unit | 'semester credit' | 'College of Nursing - per clinical credit' | words: recall 1/2, precision 1/9 |
+| catalog_effective_end_date | '' | '' | match |
+| catalog_effective_start_date | '' | '2022' | differs |
+| credit_hour_policy_raw | 'The figures in parentheses denote the nu' | 'At Auburn University, the minimum number' | words: recall 9/38, precision 9/53 |
+| general_education_objectives_raw | 'The purpose of the Auburn University Cor' | 'The liberal arts and sciences—introduced' | words: recall 54/54, precision 54/157 |
+| university_educational_objectives_raw | 'Our first responsibility is to educate o' | 'Service engagement is one of Auburn’s st' | words: recall 8/225, precision 8/19 |
+| university_graduation_requirements_raw | 'At Auburn University, the minimum number' | 'At Auburn University, the minimum number' | words: recall 328/1294, precision 328/392 |
+| university_mission_raw | 'As a land-grant institution, Auburn Univ' | 'Vision and Mission Mission\n\nAs a land-gr' | words: recall 26/26, precision 26/273 |
+conflict institution_alternate_names: kept "['East Alabama Male College', 'Agricultural and Mechanical C", other "['AUM']" (01:3)
+conflict catalog_credit_unit: kept 'College of Nursing - per clinical credit hour\n$200.00\n$200.0', other 'At Auburn University, the minimum number of semester hours i' (01:5)
+conflict catalog_credit_unit: kept 'College of Nursing - per clinical credit hour\n$200.00\n$200.0', other 'The figures in parentheses denote the\nnumber of hours of sem' (01:6)
+conflict institution_alternate_names: kept "['East Alabama Male College', 'Agricultural and Mechanical C", other "['AUM', 'AU']" (01:7)
+conflict catalog_effective_start_date: kept '2022', other '2006-08' (01:7)
+conflict institution_campus_name: kept 'Transferring from Auburn University Montgomery (AUM)\n\nUnderg', other 'Classification as a student in one component unit of the uni' (01:9)
+conflict catalog_credit_unit: kept 'College of Nursing - per clinical credit hour\n$200.00\n$200.0', other 'Withdrawal refers to the situation where a student drops a c' (01:9)

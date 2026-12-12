@@ -1,0 +1,634 @@
+{
+  "courses": [],
+  "programs": [
+    {
+      "title": "Pharmaceutics (Non-Thesis) — MS",
+      "split": "held_out",
+      "pdf_pages": [1606, 1607],
+      "fields": {
+        "major_name_raw": {"value": "Pharmaceutical Sciences", "pages": [1606], "note": ""},
+        "concentration_name_raw": {"value": "Pharmaceutics Option (Non-Thesis)", "pages": [1606], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": "No identifier generated."},
+        "program_record_type": {"value": "degree", "pages": [1607], "note": ""},
+        "program_learning_outcomes_raw": {
+          "value": "The required courses of this curriculum are aligned with the three core competencies of the graduate program: Scientific\nCommunications, Data Analyses and Interpretation, and Experimental Design.",
+          "pages": [1607],
+          "note": "Competencies are named; no separate student learning outcomes statement appears under this program heading."
+        },
+        "program_requirements_raw": {
+          "value": "B. Program Curriculum\n\n1. Curricular Overview\n\nThe required courses of this curriculum are aligned with the three core competencies of the graduate program: Scientific\nCommunications, Data Analyses and Interpretation, and Experimental Design. The Scientific Communications requirement (3 credits)\nis to be fulfilled by DRDD 7950 (1 credit per semester). The Data Analyses and Interpretation requirement (3 credits) is to be fulfilled by\nDRDD 7030 (3 credits). The Experimental Design requirement (3 credits) is to be fulfilled by DRDD 7980 (1–3 credits per semester).\n\nAdditional required courses for this option are listed below. DRDD 7950 (1 credit per semester) is required for each Fall and Spring\nsemester enrolled in the program. Four credits of DRDD 7980 (1–3 credits per semester) are required for graduation; furthermore,\nDRDD 7980 is required for each semester enrolled in the program.\n\nCode Title Hours\nDRDD 7090 Pharmaceutical Science I: Targets 4\nDRDD 7100 Pharmaceutical Science II: ADME 4\nDRDD 7010 Pharmacokinetics 4\nDRDD 7030 Drug Products and Biopharm 4\nDRDD 7930 Directed Studies in Pharmacal Sciences 2\nDRDD 7950 Seminar (May be repeated multiple times for credit.) 1\nDRDD 7980 Non-Thesis Research (Total of 4 CR required) 1–6\n\nIn addition to the specific core and option course requirements listed above, students must complete committee approved graduate\nelectives (6000–8999) to reach the 30 hour degree requirement.\n\n1 Students must take DRDD 7950 each fall and spring semester. A total of at least 3 credit hours are required.\n2 Students must take 1–3 hours of DRDD 7980 each semester. A total of at least 3 credit hours are required.\n3 At least 7 credit hours of restricted electives are required from the following list: DRDD 6800, DRDD 7020, DRDD 7021, DRDD\n7050, DRDD 7060, DRDD 7110, DRDD 7260, DRDD 7270, DRDD 7360, DRDD 7930, DRDD 7960.",
+          "pages": [1607],
+          "note": "Table column padding omitted. Preserve the conflicting DRDD 7030 and DRDD 7980 credit statements. Footnotes 1–3 are printed below the table without visible matching superscript anchors in its rows."
+        },
+        "program_requirements_footnotes_raw": {
+          "value": "1 Students must take DRDD 7950 each fall and spring semester. A total of at least 3 credit hours are required.\n2 Students must take 1–3 hours of DRDD 7980 each semester. A total of at least 3 credit hours are required.\n3 At least 7 credit hours of restricted electives are required from the following list: DRDD 6800, DRDD 7020, DRDD 7021, DRDD\n7050, DRDD 7060, DRDD 7110, DRDD 7260, DRDD 7270, DRDD 7360, DRDD 7930, DRDD 7960.",
+          "pages": [1607],
+          "note": "Footnote 2 states at least 3 credit hours; the preceding paragraph and table specify 4."
+        },
+        "program_admission_requirements_raw": {
+          "value": "Admission to the program will be accompanied by assignment to a specific Pharmaceutics faculty member, who will serve as the\nresearch mentor for the student. Thus, admission to the program will be offered only upon approval of that faculty member.",
+          "pages": [1606],
+          "note": ""}
+        ,
+        "program_graduation_requirements_raw": {
+          "value": "Additional required courses for this option are listed below. DRDD 7950 (1 credit per semester) is required for each Fall and Spring\nsemester enrolled in the program. Four credits of DRDD 7980 (1–3 credits per semester) are required for graduation; furthermore,\nDRDD 7980 is required for each semester enrolled in the program.\n\nIn addition to the specific core and option course requirements listed above, students must complete committee approved graduate\nelectives (6000–8999) to reach the 30 hour degree requirement.",
+          "pages": [1607],
+          "note": "Two narrative passages separated by the course table in the PDF."
+        },
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": ""},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_max": {"value": "", "pages": [], "note": ""},
+        "general_education_credits_required": {"value": "", "pages": [], "note": ""},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": "No aggregate core-credit total printed; course hours not summed."},
+        "major_elective_credits_required": {"value": "7", "pages": [1607], "note": "Footnote 3 states at least 7 credit hours of restricted electives."},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": ""},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_hours_required": {"value": "", "pages": [], "note": ""},
+        "capstone_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "noncredit_requirements_raw": {
+          "value": "Upon\nacceptance of admission, the student will work with the faculty member to formulate an advisory committee. This advisory committee\nwill consist of no fewer than three members and a majority of members must come from the Department of Drug Discovery and\nDevelopment.\n\nBecause of the demands of this program, students will not be permitted to engage in outside employment while\nenrolled in the program.",
+          "pages": [1606, 1607],
+          "note": "Committee and employment conditions; no separate noncredit course or examination is stated. Passages are separated in the source."
+        },
+        "program_accreditation_raw": {"value": "", "pages": [], "note": ""},
+        "college_description_raw": {
+          "value": "The Auburn University Harrison College of Pharmacy o#ers interdisciplinary MS and PhD degree programs in Pharmaceutical\nSciences. Those pursuing one of these degrees must select one of four curricular options: 1) Medicinal Chemistry, 2) Pharmaceutics, 3)\nPharmacology, or 4) Health Outcomes Research and Policy.",
+          "pages": [1606],
+          "note": "Shared graduate-offerings overview printed under the preceding thesis-MS heading. The PDF visibly prints o#ers."
+        },
+        "department_description_raw": {"value": "", "pages": [], "note": "No separate department overview identified in the relevant program section."},
+        "major_description_raw": {
+          "value": "The Auburn University Harrison College of Pharmacy o#ers interdisciplinary MS and PhD degree programs in Pharmaceutical\nSciences. Those pursuing one of these degrees must select one of four curricular options: 1) Medicinal Chemistry, 2) Pharmaceutics, 3)\nPharmacology, or 4) Health Outcomes Research and Policy.",
+          "pages": [1606],
+          "note": "Shared Pharmaceutical Sciences overview under the preceding thesis-MS heading; not a non-thesis-specific description."
+        },
+        "concentration_description_raw": {
+          "value": "The Medicinal Chemistry, Pharmaceutics and Pharmacology options are designed for students interested in the drug discovery\nor development processes, and are a#liated with the Department of Drug Discovery and Development.  Areas of interest include\nneurodegenerative diseases, cardiovascular diseases, infectious diseases, cancer, diabetes and other metabolic diseases, synthetic\norganic chemistry, forensic analytical chemistry and drug delivery, disposition and formulation.",
+          "pages": [1606],
+          "note": "Explicitly shared by three options and printed under the preceding thesis-MS heading. The PDF visibly prints a#liated."
+        },
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {"value": "", "pages": [], "note": ""},
+        "program_career_outcomes_raw": {"value": "", "pages": [], "note": "No non-thesis-specific occupational pathway statement located."},
+        "program_pedagogy_raw": {
+          "value": "This committee will assist the faculty mentor in the selection of coursework and in oversight of the student’s research\nactivity. In particular, the committee will assist the faculty member in evaluating the student’s performance in the non-thesis research\ncourse (DRDD 7980).",
+          "pages": [1606, 1607],
+          "note": "Sentence crosses the page boundary."
+        },
+        "program_experiential_learning_raw": {
+          "value": "DRDD 7980 Non-Thesis Research (Total of 4 CR required) 1–6",
+          "pages": [1607],
+          "note": "Required research course; table column padding omitted."
+        },
+        "description_scope": {"value": "program", "pages": [1606, 1607], "note": "Structural scope of the administration paragraph under the non-thesis program heading."},
+        "description_source_heading_raw": {
+          "value": "Pharmaceutical Sciences: Pharmaceutics Option (Non-Thesis) — MS",
+          "pages": [1606],
+          "note": "The full printed heading differs from the abbreviated sample title."
+        },
+        "program_curriculum_structure_raw": {
+          "value": "The required courses of this curriculum are aligned with the three core competencies of the graduate program: Scientific\nCommunications, Data Analyses and Interpretation, and Experimental Design. The Scientific Communications requirement (3 credits)\nis to be fulfilled by DRDD 7950 (1 credit per semester). The Data Analyses and Interpretation requirement (3 credits) is to be fulfilled by\nDRDD 7030 (3 credits). The Experimental Design requirement (3 credits) is to be fulfilled by DRDD 7980 (1–3 credits per semester).\n\nAdditional required courses for this option are listed below. DRDD 7950 (1 credit per semester) is required for each Fall and Spring\nsemester enrolled in the program. Four credits of DRDD 7980 (1–3 credits per semester) are required for graduation; furthermore,\nDRDD 7980 is required for each semester enrolled in the program.",
+          "pages": [1607],
+          "note": "DRDD 7030 is 3 credits here but 4 in the table. Research credit statements also conflict."
+        },
+        "thesis_requirement_raw": {"value": "(Non-Thesis)", "pages": [1606], "note": "Explicit designation in the program heading. The preceding thesis-MS requirements are a separate program."},
+        "research_project_requirement_raw": {
+          "value": "Four credits of DRDD 7980 (1–3 credits per semester) are required for graduation; furthermore,\nDRDD 7980 is required for each semester enrolled in the program.",
+          "pages": [1607],
+          "note": "Footnote 2 instead states a total of at least 3 credit hours."
+        },
+        "clinical_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {"value": "", "pages": [], "note": ""},
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "program_delivery_format_raw": {"value": "", "pages": [], "note": ""},
+        "total_required_credits_min": {"value": "30", "pages": [1607], "note": "Printed 30 hour degree requirement."},
+        "total_required_credits_max": {"value": "30", "pages": [1607], "note": "Printed degree requirement; not a stated enrollment-credit ceiling."},
+        "degree_description_raw": {
+          "value": "Admission to the program will be accompanied by assignment to a specific Pharmaceutics faculty member, who will serve as the\nresearch mentor for the student. Thus, admission to the program will be offered only upon approval of that faculty member. Upon\nacceptance of admission, the student will work with the faculty member to formulate an advisory committee. This advisory committee\nwill consist of no fewer than three members and a majority of members must come from the Department of Drug Discovery and\nDevelopment. This committee will assist the faculty mentor in the selection of coursework and in oversight of the student’s research\nactivity. In particular, the committee will assist the faculty member in evaluating the student’s performance in the non-thesis research\ncourse (DRDD 7980). Because of the demands of this program, students will not be permitted to engage in outside employment while\nenrolled in the program.",
+          "pages": [1606, 1607],
+          "note": "Opening narrative under A. Program Administration. No separate general overview appears under the non-thesis heading; owner should confirm description-field placement."
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "A. Program Administration",
+          "path_raw": ["Pharmaceutical Sciences: Pharmaceutics Option (Non-Thesis) — MS", "A. Program Administration"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Admission to the program will be accompanied by assignment to a specific Pharmaceutics faculty member, who will serve as the\nresearch mentor for the student. Thus, admission to the program will be offered only upon approval of that faculty member. Upon\nacceptance of admission, the student will work with the faculty member to formulate an advisory committee. This advisory committee\nwill consist of no fewer than three members and a majority of members must come from the Department of Drug Discovery and\nDevelopment. This committee will assist the faculty mentor in the selection of coursework and in oversight of the student’s research\nactivity. In particular, the committee will assist the faculty member in evaluating the student’s performance in the non-thesis research\ncourse (DRDD 7980). Because of the demands of this program, students will not be permitted to engage in outside employment while\nenrolled in the program.",
+          "footnote_raw": "",
+          "pages": [1606, 1607],
+          "items": []
+        },
+        {
+          "name_raw": "1. Curricular Overview",
+          "path_raw": ["Pharmaceutical Sciences: Pharmaceutics Option (Non-Thesis) — MS", "B. Program Curriculum", "1. Curricular Overview"],
+          "operator": "all",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "The required courses of this curriculum are aligned with the three core competencies of the graduate program: Scientific\nCommunications, Data Analyses and Interpretation, and Experimental Design. The Scientific Communications requirement (3 credits)\nis to be fulfilled by DRDD 7950 (1 credit per semester). The Data Analyses and Interpretation requirement (3 credits) is to be fulfilled by\nDRDD 7030 (3 credits). The Experimental Design requirement (3 credits) is to be fulfilled by DRDD 7980 (1–3 credits per semester).\n\nAdditional required courses for this option are listed below. DRDD 7950 (1 credit per semester) is required for each Fall and Spring\nsemester enrolled in the program. Four credits of DRDD 7980 (1–3 credits per semester) are required for graduation; furthermore,\nDRDD 7980 is required for each semester enrolled in the program.",
+          "footnote_raw": "1 Students must take DRDD 7950 each fall and spring semester. A total of at least 3 credit hours are required.\n2 Students must take 1–3 hours of DRDD 7980 each semester. A total of at least 3 credit hours are required.",
+          "pages": [1607],
+          "items": [
+            {"order": 1, "item_raw": "DRDD 7090 Pharmaceutical Science I: Targets 4", "course_codes": ["DRDD 7090"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 2, "item_raw": "DRDD 7100 Pharmaceutical Science II: ADME 4", "course_codes": ["DRDD 7100"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 3, "item_raw": "DRDD 7010 Pharmacokinetics 4", "course_codes": ["DRDD 7010"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 4, "item_raw": "DRDD 7030 Drug Products and Biopharm 4", "course_codes": ["DRDD 7030"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 5, "item_raw": "DRDD 7930 Directed Studies in Pharmacal Sciences 2", "course_codes": ["DRDD 7930"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 6, "item_raw": "DRDD 7950 Seminar (May be repeated multiple times for credit.) 1", "course_codes": ["DRDD 7950"], "hours": "1", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 7, "item_raw": "DRDD 7980 Non-Thesis Research (Total of 4 CR required) 1–6", "course_codes": ["DRDD 7980"], "hours": "1–6", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Pharmaceutical Sciences: Pharmaceutics Option (Non-Thesis) — MS", "B. Program Curriculum", "1. Curricular Overview"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "In addition to the specific core and option course requirements listed above, students must complete committee approved graduate\nelectives (6000–8999) to reach the 30 hour degree requirement.",
+          "footnote_raw": "",
+          "pages": [1607],
+          "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Pharmaceutical Sciences: Pharmaceutics Option (Non-Thesis) — MS", "B. Program Curriculum", "1. Curricular Overview"],
+          "operator": "choose_credits",
+          "credits_min": "7",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "At least 7 credit hours of restricted electives are required from the following list: DRDD 6800, DRDD 7020, DRDD 7021, DRDD\n7050, DRDD 7060, DRDD 7110, DRDD 7260, DRDD 7270, DRDD 7360, DRDD 7930, DRDD 7960.",
+          "footnote_raw": "3 At least 7 credit hours of restricted electives are required from the following list: DRDD 6800, DRDD 7020, DRDD 7021, DRDD\n7050, DRDD 7060, DRDD 7110, DRDD 7260, DRDD 7270, DRDD 7360, DRDD 7930, DRDD 7960.",
+          "pages": [1607],
+          "items": [
+            {"order": 1, "item_raw": "DRDD 6800", "course_codes": ["DRDD 6800"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 2, "item_raw": "DRDD 7020", "course_codes": ["DRDD 7020"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 3, "item_raw": "DRDD 7021", "course_codes": ["DRDD 7021"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 4, "item_raw": "DRDD 7050", "course_codes": ["DRDD 7050"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 5, "item_raw": "DRDD 7060", "course_codes": ["DRDD 7060"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 6, "item_raw": "DRDD 7110", "course_codes": ["DRDD 7110"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 7, "item_raw": "DRDD 7260", "course_codes": ["DRDD 7260"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 8, "item_raw": "DRDD 7270", "course_codes": ["DRDD 7270"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 9, "item_raw": "DRDD 7360", "course_codes": ["DRDD 7360"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 10, "item_raw": "DRDD 7930", "course_codes": ["DRDD 7930"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]},
+            {"order": 11, "item_raw": "DRDD 7960", "course_codes": ["DRDD 7960"], "hours": "", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1607]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wildlife Enterprise Management",
+      "split": "held_out",
+      "pdf_pages": [680, 705, 706, 707],
+      "fields": {
+        "major_name_raw": {"value": "Wildlife Enterprise Management", "pages": [705], "note": ""},
+        "concentration_name_raw": {"value": "", "pages": [], "note": "Biology, Forestry, Fisheries, and Wildlife are described as elective interests, not separately named concentrations."},
+        "concentration_id": {"value": "", "pages": [], "note": ""},
+        "program_record_type": {"value": "degree", "pages": [705], "note": ""},
+        "program_learning_outcomes_raw": {
+          "value": "Students successfully completing the WLEM Curriculum will have an understanding of the principles of wildlife managements as they\napply to consumptive enterprises and will appreciate the ecological principles that lie at the foundation of conservation biology and\necotourism.",
+          "pages": [705],
+          "note": "The printed text says managements."
+        },
+        "program_requirements_raw": {
+          "value": "Freshman\nFall Hours\nHOSP 1010 Introduction to Hospitality\nManagement 3\nBIOL 1020 Principles of Biology 3\nBIOL 1021 Principles of Biology Laboratory 1\nENGL 1100 English Composition I 3\nNTRI 2000 Nutrition And Health 3\nWILD 2050 Wildlife Conservation History and\nLaw* 3\n16\nSpring Hours\nBIOL 1030 Organismal Biology 3\nBIOL 1031 Organismal Biology Laboratory 1\nENGL 1120 English Composition II 3\nWILD 1200 Hunting and Fishing the World\n(Hunting and Fishing the World)* 3\nMATH 1130 Pre-Calculus Trigonometry 3\n13\nSophomore\nFall Hours\nECON 2020 Principles of Microeconomics (m) 3\nHOSP 2500 Lodging Operations 3\nWILD 3280 Wildlife Ecology, Conservation, and\nManagement* 3\nCore History Sequence1 3\nBIOL 3030 Evolution and Systematics 3\n15\nSpring Hours\nBIOL 3060 Ecology 4\nHOSP 2300 Hospitality Law 3\nHOSP 2350 Culinary Fundamentals 3\nPHIL 1040 Business Ethics 3\nWILD 2400 Sporting Firearms and Archery 2\nWILD 3500 Outdoor Safety and Liability 1\n16\nJunior\nFall Hours\nACCT 2810 Fundamentals Of Accounting (m) 3\nWLEM Restricted Elective 3\nCore Fine Arts 3\nCore History or Social Science 3\nCore Literature 3\n15\nSpring Hours\nMNGT 3100 Principles of Management (m) 3\nMKTG 3310 Principles of Marketing (m) 3\nFINC 3810 Foundations of Business Finance (m) 3\nWILD 3600 Wildlife Enterprise Field Techniques\n(Wildlife Enterprise Field Techniques)* 3\nWLEM Restricted Elective 3\n15\nSenior\nFall Hours\nCOMM 1000 Public Speaking 3\nHRMN 3420 Human Resource Management 3\nHOSP 4300 Food and Beverage Management 3\nWILD 5280 Avian Ecology and Management* 2\nCore Social Science 3\n14\nSpring Hours\nWILD 5290 Mammalian Ecology and\nManagement* 2\nWILD 4500 Advanced Wildlife Enterprise\nManagement (Advanced Wildlife Enterprise\nManagement)* 3\nWLEM Restricted Elective 3\nWLEM Restricted Elective 3\nCore Social Science 3\nWLEM Restricted Elective 2\n16\n\nTotal Hours: 120\n\nWildlife Enterprise Management Restrictive Electives\nThe WLEM BS Degree program has considerable flexibility for students to focus their areas of interest.  For this reason, students can\nselect any four courses from the following Restrictive Electives.  Students can therefore tailor their elective choices towards Biology,\nForestry, Fisheries, or Wildlife.\n\nCode Title Hours\nWILD 3810 Study Abroad - Wildlife Management in Southern Africa 3\nWILD 3920 Internship in Wildlife Enterprise Management 3\nWILD 4400 Problem Solving in Wildlife Sciences 2\nWILD 5410 Human-Wildlife Conflicts 3\nBIOL 5090 Conservation Biology 3\nBIOL 5120 Systematic Botany 4\nBIOL 5140 Plant Ecology 4\nBIOL 5150 Community Ecology 3\nBIOL 5350 Behavioral Ecology 3\nBIOL 5740 Herpetology 4\nBIOL 5760 Mammalogy 4\nCMJN 2100 Concepts in Communications and Journalism 3\nCMJN 3410 Introduction to Sports Video Production 3\nENFB 3140 Essentials of Entrepreneurship 3\nENFB 4170 Managing Entrepreneurial Start-Ups 3\nENFB 4190 New Venture Creation 3\nENFB 4200 Business Plan for the New Venture 3\nFISH 2020 Global and Regional Perspectives in Fisheries, Aquaculture, and Aquatic Sciences 2\nFISH 5240 Hatchery Management 4\nFISH 5510 Fisheries Biology and Management 4\nFISH 5520 Small Impoundment Management 3\nFISH 5735 6\nFISH 5745 4\nFLNG 1010 Elementary Foreign Language 4\nFLNG 1020 Elementary Foreign Language 4\nFORY 3500 Forestry for Small Woodland Owners 3\nFORY 4230 Forest Ecology 3\nFORY 4440 Forest Fire Management 3\nFORY 5150 Forest Health 3\nFORY 5230 Silviculture 4\nFOWS 4310 Ecotourism 3\nMKTG 4350 Services Marketing 3\nMKTG 4500 Digital Marketing 3\nNATR 2010 Environmental Interpretation 3\nNATR 3310 Nature Based Recreation 3\nNATR 5250 Wetland Ecology and Management 3",
+          "pages": [705, 706, 707],
+          "note": "Two-column grid transcribed by year and term; column padding omitted. Internal title wraps retained. Asterisks follow visual PDF placement. Five elective slots appear in the grid, while the narrative says select any four courses. FISH 5735 and FISH 5745 have blank printed title cells."
+        },
+        "program_requirements_footnotes_raw": {
+          "value": "",
+          "pages": [705, 706, 707],
+          "note": "The grid contains superscript 1, asterisks, and (m), but no corresponding legend or footnote text appears before the next program starts on page 707. Footnotes on page 704 belong to the preceding curriculum."
+        },
+        "program_admission_requirements_raw": {
+          "value": "Admission requirements for the Wildlife Ecology and Management (WLDE), Wildlife Sciences, Pre-Veterinary Medicine(WLPV) and\nWildlife Enterprise Management (WLEM) curricula are the same as for other CFWE majors and are set to match the requirements of\nAuburn University for any given year.",
+          "pages": [680],
+          "note": "Shared admission statement explicitly includes WLEM."
+        },
+        "program_graduation_requirements_raw": {
+          "value": "To remain enrolled in the Wildlife Enterprise Management (WLEM) curriculum, students must maintain minimum GPA standards\nestablished by Auburn University. In addition, students must also complete courses in the major with at least a 2.0 cumulative GPA.\n\nTotal Hours: 120",
+          "pages": [680, 706],
+          "note": "GPA statement and printed curriculum total are separate source passages."
+        },
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": ""},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "", "pages": [], "note": "No numeric duration inferred from the four class-year headings."},
+        "program_duration_years_max": {"value": "", "pages": [], "note": ""},
+        "general_education_credits_required": {"value": "", "pages": [], "note": "No aggregate total printed; grid entries not summed."},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_elective_credits_required": {"value": "", "pages": [705, 706], "note": "No aggregate elective-credit requirement printed; individual slots not summed."},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": ""},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_credits_required": {"value": "", "pages": [706], "note": "WILD 3920 is an elective-pool member, not a universally required internship."},
+        "internship_hours_required": {"value": "", "pages": [], "note": ""},
+        "capstone_requirement_raw": {"value": "", "pages": [], "note": "No capstone designation inferred from WILD 4500."},
+        "noncredit_requirements_raw": {"value": "", "pages": [], "note": ""},
+        "program_accreditation_raw": {"value": "", "pages": [], "note": "The college accreditation passage on page 678 names other programs; no WLEM accreditation inferred."},
+        "college_description_raw": {
+          "value": "THE COLLEGE OF FORESTRY, WILDLIFE AND ENVIRONMENT has a long tradition of offering educational programs that prepare\ngraduates for employment in a wide variety of natural resource professions. Natural areas, forests and their associated resources\nplay a unique and increasingly important role in contemporary society. They enhance both economic development and environmental\nquality. The College’s programs emphasize a comprehensive understanding of interrelationships between the functions and values of\ndiverse renewable natural resources. This awareness is essential to effective management and, ultimately, to meeting society’s needs.\n\nIn keeping with the University’s land-grant mission, the College’s goals are to pursue excellence in education, research, and extension\n(including outreach and public service activities) focused on the forests, wildlife, and associated resources of Alabama and the\nsoutheastern United States. With respect to undergraduate education, this focus is on preparing graduates who have the necessary\nskills for initial employment, with the breadth and depth of educational background to support professional growth and continued career\nadvancement. The result of this directed effort from an energized faculty and administration are motivated graduates who have the\nfoundation to master the art and science of managing wild lands for the betterment of both the local and global communities.",
+          "pages": [677],
+          "note": "College overview, not WLEM-specific prose."
+        },
+        "department_description_raw": {"value": "", "pages": [], "note": "No separately identified administering-department overview."},
+        "major_description_raw": {
+          "value": "Students successfully completing the WLEM Curriculum will have an understanding of the principles of wildlife managements as they\napply to consumptive enterprises and will appreciate the ecological principles that lie at the foundation of conservation biology and\necotourism.  The objective of this degree program is to prepare students to manage a wildlife or outdoor enterprise, providing a set of\nbaseline skills related to customer service, food and lodging, and legal issues to enable graduates to effectively operate, market, and\nadvertise a wildlife or outdoor enterprise.  In addition, students who follow the curriculum will qualify for a Business Minor offered by the\nHarbert College of Business.",
+          "pages": [705],
+          "note": ""
+        },
+        "concentration_description_raw": {"value": "", "pages": [], "note": ""},
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {
+          "value": "The objective of this degree program is to prepare students to manage a wildlife or outdoor enterprise, providing a set of\nbaseline skills related to customer service, food and lodging, and legal issues to enable graduates to effectively operate, market, and\nadvertise a wildlife or outdoor enterprise.",
+          "pages": [705],
+          "note": ""
+        },
+        "program_career_outcomes_raw": {
+          "value": "The objective of this degree program is to prepare students to manage a wildlife or outdoor enterprise, providing a set of\nbaseline skills related to customer service, food and lodging, and legal issues to enable graduates to effectively operate, market, and\nadvertise a wildlife or outdoor enterprise.",
+          "pages": [705],
+          "note": "Stated preparation, not observed employment outcomes."
+        },
+        "program_pedagogy_raw": {"value": "", "pages": [], "note": ""},
+        "program_experiential_learning_raw": {
+          "value": "WILD 3810 Study Abroad - Wildlife Management in Southern Africa 3\nWILD 3920 Internship in Wildlife Enterprise Management 3",
+          "pages": [706],
+          "note": "Optional members of the restrictive-elective pool. Table column padding omitted."
+        },
+        "description_scope": {"value": "program", "pages": [705], "note": "Structural scope of the paragraph under the WLEM heading."},
+        "description_source_heading_raw": {"value": "Wildlife Enterprise Management", "pages": [705], "note": "The heading is printed twice."},
+        "program_curriculum_structure_raw": {
+          "value": "The WLEM BS Degree program has considerable flexibility for students to focus their areas of interest.  For this reason, students can\nselect any four courses from the following Restrictive Electives.  Students can therefore tailor their elective choices towards Biology,\nForestry, Fisheries, or Wildlife.",
+          "pages": [706],
+          "note": "Areas of interest are not labeled as formal options or concentrations."
+        },
+        "thesis_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "research_project_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "clinical_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {"value": "", "pages": [], "note": "The stated Business Minor is not treated as professional certification."},
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "program_delivery_format_raw": {"value": "", "pages": [], "note": ""},
+        "total_required_credits_min": {"value": "120", "pages": [706], "note": "Printed Total Hours."},
+        "total_required_credits_max": {"value": "120", "pages": [706], "note": "Printed curriculum total; not a stated enrollment-credit ceiling."},
+        "degree_description_raw": {
+          "value": "Students successfully completing the WLEM Curriculum will have an understanding of the principles of wildlife managements as they\napply to consumptive enterprises and will appreciate the ecological principles that lie at the foundation of conservation biology and\necotourism.  The objective of this degree program is to prepare students to manage a wildlife or outdoor enterprise, providing a set of\nbaseline skills related to customer service, food and lodging, and legal issues to enable graduates to effectively operate, market, and\nadvertise a wildlife or outdoor enterprise.  In addition, students who follow the curriculum will qualify for a Business Minor offered by the\nHarbert College of Business.",
+          "pages": [705],
+          "note": ""
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Wildlife Enterprise Management", "Freshman", "Fall"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [705],
+          "items": [
+            {"order": 1, "item_raw": "HOSP 1010 Introduction to Hospitality\nManagement 3", "course_codes": ["HOSP 1010"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 2, "item_raw": "BIOL 1020 Principles of Biology 3", "course_codes": ["BIOL 1020"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 3, "item_raw": "BIOL 1021 Principles of Biology Laboratory 1", "course_codes": ["BIOL 1021"], "hours": "1", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 4, "item_raw": "ENGL 1100 English Composition I 3", "course_codes": ["ENGL 1100"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 5, "item_raw": "NTRI 2000 Nutrition And Health 3", "course_codes": ["NTRI 2000"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 6, "item_raw": "WILD 2050 Wildlife Conservation History and\nLaw* 3", "course_codes": ["WILD 2050"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": ["*"], "pages": [705]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Wildlife Enterprise Management", "Freshman", "Spring"],
+          "operator": "all",
+          "credits_min": "13",
+          "credits_max": "13",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [705],
+          "items": [
+            {"order": 1, "item_raw": "BIOL 1030 Organismal Biology 3", "course_codes": ["BIOL 1030"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]},
+            {"order": 2, "item_raw": "BIOL 1031 Organismal Biology Laboratory 1", "course_codes": ["BIOL 1031"], "hours": "1", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]},
+            {"order": 3, "item_raw": "ENGL 1120 English Composition II 3", "course_codes": ["ENGL 1120"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]},
+            {"order": 4, "item_raw": "WILD 1200 Hunting and Fishing the World\n(Hunting and Fishing the World)* 3", "course_codes": ["WILD 1200"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": ["*"], "pages": [705]},
+            {"order": 5, "item_raw": "MATH 1130 Pre-Calculus Trigonometry 3", "course_codes": ["MATH 1130"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Wildlife Enterprise Management", "Sophomore", "Fall"],
+          "operator": "all",
+          "credits_min": "15",
+          "credits_max": "15",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [705],
+          "items": [
+            {"order": 1, "item_raw": "ECON 2020 Principles of Microeconomics (m) 3", "course_codes": ["ECON 2020"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": ["(m)"], "pages": [705]},
+            {"order": 2, "item_raw": "HOSP 2500 Lodging Operations 3", "course_codes": ["HOSP 2500"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 3, "item_raw": "WILD 3280 Wildlife Ecology, Conservation, and\nManagement* 3", "course_codes": ["WILD 3280"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": ["*"], "pages": [705]},
+            {"order": 4, "item_raw": "Core History Sequence1 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": ["1"], "pages": [705]},
+            {"order": 5, "item_raw": "BIOL 3030 Evolution and Systematics 3", "course_codes": ["BIOL 3030"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Wildlife Enterprise Management", "Sophomore", "Spring"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [705],
+          "items": [
+            {"order": 1, "item_raw": "BIOL 3060 Ecology 4", "course_codes": ["BIOL 3060"], "hours": "4", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]},
+            {"order": 2, "item_raw": "HOSP 2300 Hospitality Law 3", "course_codes": ["HOSP 2300"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]},
+            {"order": 3, "item_raw": "HOSP 2350 Culinary Fundamentals 3", "course_codes": ["HOSP 2350"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]},
+            {"order": 4, "item_raw": "PHIL 1040 Business Ethics 3", "course_codes": ["PHIL 1040"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]},
+            {"order": 5, "item_raw": "WILD 2400 Sporting Firearms and Archery 2", "course_codes": ["WILD 2400"], "hours": "2", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]},
+            {"order": 6, "item_raw": "WILD 3500 Outdoor Safety and Liability 1", "course_codes": ["WILD 3500"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Wildlife Enterprise Management", "Junior", "Fall"],
+          "operator": "all",
+          "credits_min": "15",
+          "credits_max": "15",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [705],
+          "items": [
+            {"order": 1, "item_raw": "ACCT 2810 Fundamentals Of Accounting (m) 3", "course_codes": ["ACCT 2810"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": ["(m)"], "pages": [705]},
+            {"order": 2, "item_raw": "WLEM Restricted Elective 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 3, "item_raw": "Core Fine Arts 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 4, "item_raw": "Core History or Social Science 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 5, "item_raw": "Core Literature 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Wildlife Enterprise Management", "Junior", "Spring"],
+          "operator": "all",
+          "credits_min": "15",
+          "credits_max": "15",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [705],
+          "items": [
+            {"order": 1, "item_raw": "MNGT 3100 Principles of Management (m) 3", "course_codes": ["MNGT 3100"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": ["(m)"], "pages": [705]},
+            {"order": 2, "item_raw": "MKTG 3310 Principles of Marketing (m) 3", "course_codes": ["MKTG 3310"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": ["(m)"], "pages": [705]},
+            {"order": 3, "item_raw": "FINC 3810 Foundations of Business Finance (m) 3", "course_codes": ["FINC 3810"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": ["(m)"], "pages": [705]},
+            {"order": 4, "item_raw": "WILD 3600 Wildlife Enterprise Field Techniques\n(Wildlife Enterprise Field Techniques)* 3", "course_codes": ["WILD 3600"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": ["*"], "pages": [705]},
+            {"order": 5, "item_raw": "WLEM Restricted Elective 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [705]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Wildlife Enterprise Management", "Senior", "Fall"],
+          "operator": "all",
+          "credits_min": "14",
+          "credits_max": "14",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [705, 706],
+          "items": [
+            {"order": 1, "item_raw": "COMM 1000 Public Speaking 3", "course_codes": ["COMM 1000"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [705]},
+            {"order": 2, "item_raw": "HRMN 3420 Human Resource Management 3", "course_codes": ["HRMN 3420"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [706]},
+            {"order": 3, "item_raw": "HOSP 4300 Food and Beverage Management 3", "course_codes": ["HOSP 4300"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [706]},
+            {"order": 4, "item_raw": "WILD 5280 Avian Ecology and Management* 2", "course_codes": ["WILD 5280"], "hours": "2", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": ["*"], "pages": [706]},
+            {"order": 5, "item_raw": "Core Social Science 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [706]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Wildlife Enterprise Management", "Senior", "Spring"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [705, 706],
+          "items": [
+            {"order": 1, "item_raw": "WILD 5290 Mammalian Ecology and\nManagement* 2", "course_codes": ["WILD 5290"], "hours": "2", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": ["*"], "pages": [705]},
+            {"order": 2, "item_raw": "WILD 4500 Advanced Wildlife Enterprise\nManagement (Advanced Wildlife Enterprise\nManagement)* 3", "course_codes": ["WILD 4500"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": ["*"], "pages": [706]},
+            {"order": 3, "item_raw": "WLEM Restricted Elective 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [706]},
+            {"order": 4, "item_raw": "WLEM Restricted Elective 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [706]},
+            {"order": 5, "item_raw": "Core Social Science 3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [706]},
+            {"order": 6, "item_raw": "WLEM Restricted Elective 2", "course_codes": [], "hours": "2", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [706]}
+          ]
+        },
+        {
+          "name_raw": "Wildlife Enterprise Management Restrictive Electives",
+          "path_raw": ["Wildlife Enterprise Management", "Wildlife Enterprise Management Restrictive Electives"],
+          "operator": "choose_courses",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "The WLEM BS Degree program has considerable flexibility for students to focus their areas of interest.  For this reason, students can\nselect any four courses from the following Restrictive Electives.  Students can therefore tailor their elective choices towards Biology,\nForestry, Fisheries, or Wildlife.",
+          "footnote_raw": "",
+          "pages": [706, 707],
+          "items": [
+            {"order": 1, "item_raw": "WILD 3810 Study Abroad - Wildlife Management in Southern Africa 3", "course_codes": ["WILD 3810"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 2, "item_raw": "WILD 3920 Internship in Wildlife Enterprise Management 3", "course_codes": ["WILD 3920"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 3, "item_raw": "WILD 4400 Problem Solving in Wildlife Sciences 2", "course_codes": ["WILD 4400"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 4, "item_raw": "WILD 5410 Human-Wildlife Conflicts 3", "course_codes": ["WILD 5410"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 5, "item_raw": "BIOL 5090 Conservation Biology 3", "course_codes": ["BIOL 5090"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 6, "item_raw": "BIOL 5120 Systematic Botany 4", "course_codes": ["BIOL 5120"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 7, "item_raw": "BIOL 5140 Plant Ecology 4", "course_codes": ["BIOL 5140"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 8, "item_raw": "BIOL 5150 Community Ecology 3", "course_codes": ["BIOL 5150"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 9, "item_raw": "BIOL 5350 Behavioral Ecology 3", "course_codes": ["BIOL 5350"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 10, "item_raw": "BIOL 5740 Herpetology 4", "course_codes": ["BIOL 5740"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 11, "item_raw": "BIOL 5760 Mammalogy 4", "course_codes": ["BIOL 5760"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 12, "item_raw": "CMJN 2100 Concepts in Communications and Journalism 3", "course_codes": ["CMJN 2100"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 13, "item_raw": "CMJN 3410 Introduction to Sports Video Production 3", "course_codes": ["CMJN 3410"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 14, "item_raw": "ENFB 3140 Essentials of Entrepreneurship 3", "course_codes": ["ENFB 3140"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 15, "item_raw": "ENFB 4170 Managing Entrepreneurial Start-Ups 3", "course_codes": ["ENFB 4170"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 16, "item_raw": "ENFB 4190 New Venture Creation 3", "course_codes": ["ENFB 4190"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 17, "item_raw": "ENFB 4200 Business Plan for the New Venture 3", "course_codes": ["ENFB 4200"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 18, "item_raw": "FISH 2020 Global and Regional Perspectives in Fisheries, Aquaculture, and Aquatic Sciences 2", "course_codes": ["FISH 2020"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 19, "item_raw": "FISH 5240 Hatchery Management 4", "course_codes": ["FISH 5240"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 20, "item_raw": "FISH 5510 Fisheries Biology and Management 4", "course_codes": ["FISH 5510"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 21, "item_raw": "FISH 5520 Small Impoundment Management 3", "course_codes": ["FISH 5520"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 22, "item_raw": "FISH 5735 6", "course_codes": ["FISH 5735"], "hours": "6", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 23, "item_raw": "FISH 5745 4", "course_codes": ["FISH 5745"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 24, "item_raw": "FLNG 1010 Elementary Foreign Language 4", "course_codes": ["FLNG 1010"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 25, "item_raw": "FLNG 1020 Elementary Foreign Language 4", "course_codes": ["FLNG 1020"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 26, "item_raw": "FORY 3500 Forestry for Small Woodland Owners 3", "course_codes": ["FORY 3500"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 27, "item_raw": "FORY 4230 Forest Ecology 3", "course_codes": ["FORY 4230"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 28, "item_raw": "FORY 4440 Forest Fire Management 3", "course_codes": ["FORY 4440"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 29, "item_raw": "FORY 5150 Forest Health 3", "course_codes": ["FORY 5150"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 30, "item_raw": "FORY 5230 Silviculture 4", "course_codes": ["FORY 5230"], "hours": "4", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 31, "item_raw": "FOWS 4310 Ecotourism 3", "course_codes": ["FOWS 4310"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 32, "item_raw": "MKTG 4350 Services Marketing 3", "course_codes": ["MKTG 4350"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 33, "item_raw": "MKTG 4500 Digital Marketing 3", "course_codes": ["MKTG 4500"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [706]},
+            {"order": 34, "item_raw": "NATR 2010 Environmental Interpretation 3", "course_codes": ["NATR 2010"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [707]},
+            {"order": 35, "item_raw": "NATR 3310 Nature Based Recreation 3", "course_codes": ["NATR 3310"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [707]},
+            {"order": 36, "item_raw": "NATR 5250 Wetland Ecology and Management 3", "course_codes": ["NATR 5250"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [707]}
+          ]
+        },
+        {
+          "name_raw": "Wildlife Specific Requirements",
+          "path_raw": ["College of Forestry, Wildlife and Environment", "Wildlife Specific Requirements"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "To remain enrolled in the Wildlife Enterprise Management (WLEM) curriculum, students must maintain minimum GPA standards\nestablished by Auburn University. In addition, students must also complete courses in the major with at least a 2.0 cumulative GPA.",
+          "footnote_raw": "",
+          "pages": [680],
+          "items": []
+        }
+      ]
+    },
+    {
+      "title": "Automotive Manufacturing Systems — Graduate Certificate",
+      "split": "held_out",
+      "pdf_pages": [1568],
+      "fields": {
+        "major_name_raw": {"value": "Automotive Manufacturing Systems", "pages": [1568], "note": "Printed certificate subject name; not an inferred degree major."},
+        "concentration_name_raw": {"value": "", "pages": [], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": ""},
+        "program_record_type": {"value": "certificate", "pages": [1568], "note": ""},
+        "program_learning_outcomes_raw": {
+          "value": "Students completing this certificate will\nexplore the design, analysis, and operation of manufacturing systems as a combination of humans, machinery, equipment, tooling,\ncontrols, building, and transportation that are bound by a common material and information flow through application-based courses in\nstate-of-the-art labs and classroom environments.",
+          "pages": [1568],
+          "note": "Stated learning activity; no separately headed learning-outcomes list."
+        },
+        "program_requirements_raw": {
+          "value": "Code Title Hours\nAutomotive Manufacturing Systems (Graduate Certificate)\nSelect 12 hours from the following:\nINSY 6330 Six Sigma 3\nINSY 6800 Lean Systems 3\nINSY 6830 Vehicle Technology and Trends 3\nINSY 6840 Control of the Manufacturing Floor and Processes 3\nINSY 6860 Innovations in Manufacturing Systems 3",
+          "pages": [1568],
+          "note": "Table column padding omitted. No separate Total Hours row printed."
+        },
+        "program_requirements_footnotes_raw": {"value": "", "pages": [], "note": ""},
+        "program_admission_requirements_raw": {"value": "", "pages": [], "note": "The nearby masters and PhD admission statements are not assigned to this certificate."},
+        "program_graduation_requirements_raw": {"value": "Select 12 hours from the following:", "pages": [1568], "note": "No additional certificate-specific graduation statement."},
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": ""},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_max": {"value": "", "pages": [], "note": ""},
+        "general_education_credits_required": {"value": "", "pages": [], "note": ""},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": "The 12-hour selection requirement is not labeled a core."},
+        "major_elective_credits_required": {"value": "", "pages": [], "note": "The selection pool is not labeled major electives."},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": ""},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_hours_required": {"value": "", "pages": [], "note": ""},
+        "capstone_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "noncredit_requirements_raw": {"value": "", "pages": [], "note": ""},
+        "program_accreditation_raw": {"value": "", "pages": [], "note": ""},
+        "college_description_raw": {
+          "value": "ENGINEERS ARE FACED with worldwide problems and expectations awesome in responsibility, yet exciting as professional\nchallenges. These range from the extremes of interplanetary exploration through earth orbiting systems to the problems arising from\nour population explosion: energy, better productivity, housing, transportation and environmental issues.\n\nAs a renewed appreciation develops for the contributions of science and technology, engineering leaders are calling for engineers\nwho are better equipped to tackle the specific, technical problems of the future. They also are calling for engineers who by breadth of\neducation and understanding of other disciplines can convince others of the role of engineers not only in technical matters but in policy\ndecisions to ensure the use of technology to benefit mankind.\n\nEngineering education at Auburn provides in a four-year curriculum both the technical knowledge and the broad general education\nnecessary to equip engineers for their problem-solving challenges. Centered on mathematics and the physical sciences, the curricula\nalso stress the importance of social sciences, humanities and communication skills. Auburn’s engineering programs enable individuals\nto develop their natural talents and provide knowledge, skills and understanding that will help them to find their places in society as well\nas in their vocations.",
+          "pages": [537],
+          "note": "Samuel Ginn College of Engineering overview. Its four-year statement describes undergraduate engineering education, not certificate duration."
+        },
+        "department_description_raw": {
+          "value": "The department offers the master of industrial and systems engineering, a master of science, a master of engineering management\nwith four options, a joint program leading to both MISE and MBA degrees, and the doctor of philosophy. These programs are for\nstudents with undergraduate degrees in industrial engineering, other engineering disciplines, mathematics and sciences.",
+          "pages": [1565],
+          "note": "Department-level graduate overview. The eligibility sentence refers to the listed degree programs, not explicitly to certificates."
+        },
+        "major_description_raw": {
+          "value": "This graduate certificate is for students looking to acquire more knowledge in manufacturing. Students completing this certificate will\nexplore the design, analysis, and operation of manufacturing systems as a combination of humans, machinery, equipment, tooling,\ncontrols, building, and transportation that are bound by a common material and information flow through application-based courses in\nstate-of-the-art labs and classroom environments.",
+          "pages": [1568],
+          "note": "Certificate-program description."
+        },
+        "concentration_description_raw": {"value": "", "pages": [], "note": ""},
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {
+          "value": "This graduate certificate is for students looking to acquire more knowledge in manufacturing.",
+          "pages": [1568],
+          "note": "Stated purpose; no separately headed educational objectives."
+        },
+        "program_career_outcomes_raw": {"value": "", "pages": [], "note": ""},
+        "program_pedagogy_raw": {
+          "value": "Students completing this certificate will\nexplore the design, analysis, and operation of manufacturing systems as a combination of humans, machinery, equipment, tooling,\ncontrols, building, and transportation that are bound by a common material and information flow through application-based courses in\nstate-of-the-art labs and classroom environments.",
+          "pages": [1568],
+          "note": ""
+        },
+        "program_experiential_learning_raw": {
+          "value": "application-based courses in\nstate-of-the-art labs and classroom environments.",
+          "pages": [1568],
+          "note": "Printed instructional setting; no internship inferred."
+        },
+        "description_scope": {"value": "program", "pages": [1568], "note": "Structural scope of the certificate-specific paragraph."},
+        "description_source_heading_raw": {"value": "Automotive Manufacturing Systems — Graduate Certificate", "pages": [1568], "note": ""},
+        "program_curriculum_structure_raw": {"value": "Select 12 hours from the following:", "pages": [1568], "note": ""},
+        "thesis_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "research_project_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "clinical_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {"value": "", "pages": [], "note": "The academic certificate is not treated as professional certification."},
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "program_delivery_format_raw": {"value": "", "pages": [], "note": "Labs and classrooms are stated, but no traditional, hybrid, or online designation is printed for the certificate."},
+        "total_required_credits_min": {"value": "12", "pages": [1568], "note": "From the explicit Select 12 hours rule, not a sum."},
+        "total_required_credits_max": {"value": "12", "pages": [1568], "note": "Selection requirement; no separate Total Hours row or enrollment-credit ceiling."},
+        "degree_description_raw": {
+          "value": "This graduate certificate is for students looking to acquire more knowledge in manufacturing. Students completing this certificate will\nexplore the design, analysis, and operation of manufacturing systems as a combination of humans, machinery, equipment, tooling,\ncontrols, building, and transportation that are bound by a common material and information flow through application-based courses in\nstate-of-the-art labs and classroom environments.",
+          "pages": [1568],
+          "note": ""
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "Automotive Manufacturing Systems (Graduate Certificate)",
+          "path_raw": ["Automotive Manufacturing Systems — Graduate Certificate", "Automotive Manufacturing Systems (Graduate Certificate)"],
+          "operator": "choose_credits",
+          "credits_min": "12",
+          "credits_max": "12",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Select 12 hours from the following:",
+          "footnote_raw": "",
+          "pages": [1568],
+          "items": [
+            {"order": 1, "item_raw": "INSY 6330 Six Sigma 3", "course_codes": ["INSY 6330"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1568]},
+            {"order": 2, "item_raw": "INSY 6800 Lean Systems 3", "course_codes": ["INSY 6800"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1568]},
+            {"order": 3, "item_raw": "INSY 6830 Vehicle Technology and Trends 3", "course_codes": ["INSY 6830"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1568]},
+            {"order": 4, "item_raw": "INSY 6840 Control of the Manufacturing Floor and Processes 3", "course_codes": ["INSY 6840"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1568]},
+            {"order": 5, "item_raw": "INSY 6860 Innovations in Manufacturing Systems 3", "course_codes": ["INSY 6860"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [1568]}
+          ]
+        }
+      ]
+    }
+  ],
+  "university_01": {"fields": {}},
+  "notes": "Check Pharmaceutics page 1607 first: DRDD 7030 is 3 credits in the competency narrative but 4 in the table; DRDD 7980 has a 3-credit competency, a four-credit graduation statement, a table entry of 1–6 with Total of 4 CR required, and footnote 2 requiring at least 3 credits with 1–3 each semester. DRDD 7930 appears both as a required table course and in the restricted-elective list; no double-counting rule is stated. Footnotes 1–3 have no visible matching table-row anchors. The full non-thesis heading begins on page 1606; preceding thesis-MS requirements were kept separate. Check Wildlife pages 705–707: five elective slots conflict with select any four courses. Course-count bounds remain blank because four is printed as a word and this batch permits numbers only when printed. No numeric total elective credits was inferred. Superscript 1, asterisks, and (m) are retained without importing a legend from the preceding program. FISH 5735 and FISH 5745 have blank title cells in the PDF. The elective list continues with three NATR rows on page 707. Generic unnamed curriculum slots use noncourse=true to mean no specific course code is printed, not that the requirement carries no credit. Table column padding is omitted; the Wildlife grid is read by year and term. Program type, description scope, operators, booleans, paths, and item ordering are structural annotations. College and department passages retain their actual scope; they do not establish certificate admission rules or duration. No pipeline outputs were read and no files were modified."
+}

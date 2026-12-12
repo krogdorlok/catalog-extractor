@@ -1,0 +1,7 @@
+{
+ "note": "Verified errors in the source catalog. Each entry cites who checked it and how. Never add an entry to make a fix pass.",
+ "source_errors": [
+  {"program": "BS — Applied Biotechnology", "page": 246, "year_number": 2, "term_number": 4, "printed": "16",
+   "evidence": "Sophomore Spring prints 16; its six rows (3, 4, 1, 4, 3, 2) sum to 17. Page image checked in V3G2a (Claude app); row hours re-read 11-30."}
+ ]
+}

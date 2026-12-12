@@ -1,0 +1,20 @@
+split dev; results runs/20261203T110108_dev_university_fields_v1_qwen3.7-flash/results.json; conflicts 8
+| field | gold | ours | score |
+|---|---|---|---|
+| academic_calendar_system | 'semester' | 'semester' | match |
+| catalog_rights_policy_raw | 'Curriculum Model Change\nWhen the univers' | 'Students’ deans will determine the revis' | words: recall 94/213, precision 94/94 |
+| catalog_rights_policy_source | '[{"pdf_page":111,"source_block_id":"p011' | "[{'source_block_id': 'p0112:b001', 'pdf_" | set: 1/8 gold found, 1/1 ours in gold |
+| catalog_scope_raw | "Auburn's bulletin provides a listing of " | "Auburn's bulletin provides a listing of " | words: recall 27/27, precision 27/83 |
+| institution_alternate_names | '["East Alabama Male College","Agricultur' | "['Auburn University Libraries']" | set: 0/5 gold found, 0/1 ours in gold |
+| institution_campus_name | 'Auburn University Main Campus' | 'Auburn University Bulletin — Volume 118 ' | words: recall 2/4, precision 2/8 |
+| university_description_raw | 'AUBURN UNIVERSITY, chartered in 1856, is' | 'AUBURN UNIVERSITY, chartered in 1856, is' | words: recall 125/125, precision 125/154 |
+| university_experiential_education_raw | 'Cooperative Education (Co-op) Program\nTh' | '• Cooperative Education (Co-op) Program ' | words: recall 587/675, precision 587/1800 |
+| university_learning_outcomes_raw | 'General Education Student Learning Outco' | 'General Education Student Learning Outco' | words: recall 79/87, precision 79/250 |
+conflict institution_campus_name: kept 'Auburn University Bulletin — Volume 118 May 2023', other 'In the case of new transfer students, classification as a re' (01:3)
+conflict institution_campus_name: kept 'Auburn University Bulletin — Volume 118 May 2023', other 'The Glomerata, distributed annually, is Auburn University’s ' (01:4)
+conflict institution_campus_name: kept 'Auburn University Bulletin — Volume 118 May 2023', other 'Auburn University is an equal-opportunity educational instit' (01:6)
+conflict catalog_credit_unit: kept 'Credit Hour Tuition - Undergraduate to 12\nhours* (1) Credit ', other 'An undergraduate must enroll for 12 or more hours during a s' (01:6)
+conflict institution_campus_name: kept 'Auburn University Bulletin — Volume 118 May 2023', other 'If the decision is that the information is not inaccurate, m' (01:8)
+conflict catalog_credit_unit: kept 'Credit Hour Tuition - Undergraduate to 12\nhours* (1) Credit ', other 'At Auburn University, the minimum number of hours in a docto' (01:8)
+conflict institution_campus_name: kept 'Auburn University Bulletin — Volume 118 May 2023', other 'Auburn University offers a comprehensive array of programs t' (01:9)
+conflict institution_alternate_names: kept "['Auburn University Libraries']", other "['AU']" (01:13)

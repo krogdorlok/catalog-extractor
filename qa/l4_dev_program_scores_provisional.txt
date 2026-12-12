@@ -1,0 +1,170 @@
+== runs/20261130T131003_dev_program_fields_flash_v1 (v1)
+reference: PROVISIONAL (Codex pre-extraction, not owner-adjudicated); units 4 (sent 4, skipped 0, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| degree_description_raw | 4 | 2/4 | 3 | 2/3 |
+| program_admission_requirements_raw | 4 | 1/4 | 2 | 1/2 |
+| program_graduation_requirements_raw | 3 | 0/3 | 1 | 0/1 |
+| program_duration_years_min | 1 | 0/1 | 0 | 0/0 |
+| program_duration_years_max | 1 | 0/1 | 0 | 0/0 |
+| major_core_credits_required | 0 | 0/0 | 1 | 0/1 |
+| internship_credits_required | 1 | 0/1 | 0 | 0/0 |
+| noncredit_requirements_raw | 4 | 0/4 | 0 | 0/0 |
+| program_accreditation_raw | 1 | 0/1 | 0 | 0/0 |
+| concentration_description_raw | 1 | 0/1 | 0 | 0/0 |
+| program_career_outcomes_raw | 3 | 0/3 | 0 | 0/0 |
+| program_pedagogy_raw | 1 | 0/1 | 0 | 0/0 |
+| program_experiential_learning_raw | 3 | 0/3 | 0 | 0/0 |
+| description_scope | 0 | 0/0 | 2 | 0/2 |
+| program_curriculum_structure_raw | 3 | 1/3 | 1 | 1/1 |
+| thesis_requirement_raw | 3 | 0/3 | 0 | 0/0 |
+| research_project_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| clinical_requirement_raw | 1 | 1/1 | 1 | 1/1 |
+| professional_certification_raw | 1 | 0/1 | 0 | 0/0 |
+| residency_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| program_delivery_format_raw | 2 | 1/2 | 1 | 1/1 |
+overall recall 6/39, precision 6/12
+
+== runs/20261130T131155_dev_program_fields_flash_v2 (v2)
+reference: PROVISIONAL (Codex pre-extraction, not owner-adjudicated); units 4 (sent 4, skipped 0, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| degree_description_raw | 4 | 2/4 | 2 | 2/2 |
+| program_admission_requirements_raw | 4 | 2/4 | 2 | 2/2 |
+| program_graduation_requirements_raw | 3 | 1/3 | 1 | 1/1 |
+| program_duration_years_min | 1 | 0/1 | 0 | 0/0 |
+| program_duration_years_max | 1 | 0/1 | 0 | 0/0 |
+| major_core_credits_required | 0 | 0/0 | 1 | 0/1 |
+| internship_credits_required | 1 | 0/1 | 0 | 0/0 |
+| noncredit_requirements_raw | 4 | 0/4 | 0 | 0/0 |
+| program_accreditation_raw | 1 | 0/1 | 0 | 0/0 |
+| concentration_description_raw | 1 | 0/1 | 0 | 0/0 |
+| program_career_outcomes_raw | 3 | 0/3 | 0 | 0/0 |
+| program_pedagogy_raw | 1 | 0/1 | 0 | 0/0 |
+| program_experiential_learning_raw | 3 | 0/3 | 0 | 0/0 |
+| description_scope | 0 | 0/0 | 2 | 0/2 |
+| program_curriculum_structure_raw | 3 | 1/3 | 1 | 1/1 |
+| thesis_requirement_raw | 3 | 1/3 | 1 | 1/1 |
+| research_project_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| clinical_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| professional_certification_raw | 1 | 0/1 | 0 | 0/0 |
+| residency_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| program_delivery_format_raw | 2 | 0/2 | 0 | 0/0 |
+overall recall 7/39, precision 7/10
+
+== runs/20261130T131317_dev_program_fields_flash_v3 (v3)
+reference: PROVISIONAL (Codex pre-extraction, not owner-adjudicated); units 4 (sent 4, skipped 0, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| stated_duration_raw | 0 | 0/0 | 1 | 0/1 |
+| degree_description_raw | 4 | 2/4 | 3 | 2/3 |
+| program_admission_requirements_raw | 4 | 3/4 | 3 | 3/3 |
+| program_graduation_requirements_raw | 3 | 2/3 | 2 | 2/2 |
+| program_catalog_rights_policy_raw | 0 | 0/0 | 1 | 0/1 |
+| program_duration_years_min | 1 | 0/1 | 0 | 0/0 |
+| program_duration_years_max | 1 | 0/1 | 0 | 0/0 |
+| major_core_credits_required | 0 | 0/0 | 3 | 0/3 |
+| supporting_course_credits_required | 0 | 0/0 | 1 | 0/1 |
+| internship_credits_required | 1 | 0/1 | 0 | 0/0 |
+| noncredit_requirements_raw | 4 | 2/4 | 3 | 2/3 |
+| program_accreditation_raw | 1 | 0/1 | 0 | 0/0 |
+| concentration_description_raw | 1 | 0/1 | 0 | 0/0 |
+| program_mission_raw | 0 | 0/0 | 1 | 0/1 |
+| program_career_outcomes_raw | 3 | 1/3 | 1 | 1/1 |
+| program_pedagogy_raw | 1 | 0/1 | 0 | 0/0 |
+| program_experiential_learning_raw | 3 | 0/3 | 0 | 0/0 |
+| description_scope | 0 | 0/0 | 2 | 0/2 |
+| program_curriculum_structure_raw | 3 | 0/3 | 0 | 0/0 |
+| thesis_requirement_raw | 3 | 2/3 | 2 | 2/2 |
+| research_project_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| clinical_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| professional_certification_raw | 1 | 1/1 | 1 | 1/1 |
+| residency_requirement_raw | 1 | 0/1 | 1 | 0/1 |
+| program_delivery_format_raw | 2 | 0/2 | 1 | 0/1 |
+overall recall 13/39, precision 13/26
+
+== runs/20261130T131348_dev_program_fields_flash_v4 (v4)
+reference: PROVISIONAL (Codex pre-extraction, not owner-adjudicated); units 4 (sent 4, skipped 0, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| degree_description_raw | 4 | 3/4 | 3 | 3/3 |
+| program_admission_requirements_raw | 4 | 3/4 | 3 | 3/3 |
+| program_graduation_requirements_raw | 3 | 2/3 | 2 | 2/2 |
+| program_catalog_rights_policy_raw | 0 | 0/0 | 1 | 0/1 |
+| program_duration_years_min | 1 | 0/1 | 0 | 0/0 |
+| program_duration_years_max | 1 | 0/1 | 0 | 0/0 |
+| major_core_credits_required | 0 | 0/0 | 3 | 0/3 |
+| internship_credits_required | 1 | 0/1 | 0 | 0/0 |
+| noncredit_requirements_raw | 4 | 2/4 | 2 | 2/2 |
+| program_accreditation_raw | 1 | 1/1 | 1 | 1/1 |
+| concentration_description_raw | 1 | 0/1 | 0 | 0/0 |
+| program_career_outcomes_raw | 3 | 0/3 | 0 | 0/0 |
+| program_pedagogy_raw | 1 | 0/1 | 0 | 0/0 |
+| program_experiential_learning_raw | 3 | 0/3 | 0 | 0/0 |
+| description_scope | 0 | 0/0 | 3 | 0/3 |
+| program_curriculum_structure_raw | 3 | 0/3 | 0 | 0/0 |
+| thesis_requirement_raw | 3 | 0/3 | 1 | 0/1 |
+| research_project_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| clinical_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| professional_certification_raw | 1 | 1/1 | 1 | 1/1 |
+| residency_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| program_delivery_format_raw | 2 | 0/2 | 1 | 0/1 |
+overall recall 12/39, precision 12/21
+
+== runs/20261130T131429_dev_program_fields_flash_v4e (v4e)
+reference: PROVISIONAL (Codex pre-extraction, not owner-adjudicated); units 4 (sent 4, skipped 0, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| stated_experiential_requirement_raw | 0 | 0/0 | 1 | 0/1 |
+| degree_description_raw | 4 | 2/4 | 2 | 2/2 |
+| program_admission_requirements_raw | 4 | 2/4 | 2 | 2/2 |
+| program_graduation_requirements_raw | 3 | 1/3 | 1 | 1/1 |
+| program_duration_years_min | 1 | 0/1 | 0 | 0/0 |
+| program_duration_years_max | 1 | 0/1 | 0 | 0/0 |
+| internship_credits_required | 1 | 0/1 | 0 | 0/0 |
+| capstone_requirement_raw | 0 | 0/0 | 1 | 0/1 |
+| noncredit_requirements_raw | 4 | 1/4 | 1 | 1/1 |
+| program_accreditation_raw | 1 | 1/1 | 1 | 1/1 |
+| concentration_description_raw | 1 | 0/1 | 1 | 0/1 |
+| program_mission_raw | 0 | 0/0 | 1 | 0/1 |
+| program_career_outcomes_raw | 3 | 0/3 | 1 | 0/1 |
+| program_pedagogy_raw | 1 | 0/1 | 0 | 0/0 |
+| program_experiential_learning_raw | 3 | 0/3 | 0 | 0/0 |
+| description_scope | 0 | 0/0 | 1 | 0/1 |
+| program_curriculum_structure_raw | 3 | 2/3 | 2 | 2/2 |
+| thesis_requirement_raw | 3 | 1/3 | 1 | 1/1 |
+| research_project_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| clinical_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| professional_certification_raw | 1 | 1/1 | 1 | 1/1 |
+| residency_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| program_delivery_format_raw | 2 | 0/2 | 1 | 0/1 |
+overall recall 11/39, precision 11/18
+
+== runs/20261130T134508_dev_program_fields_flash_v4d (v4d)
+reference: PROVISIONAL (Codex pre-extraction, not owner-adjudicated); units 4 (sent 4, skipped 0, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| stated_duration_raw | 0 | 0/0 | 1 | 0/1 |
+| degree_description_raw | 4 | 2/4 | 3 | 2/3 |
+| program_admission_requirements_raw | 4 | 3/4 | 3 | 3/3 |
+| program_graduation_requirements_raw | 3 | 1/3 | 2 | 1/2 |
+| program_catalog_rights_policy_raw | 0 | 0/0 | 1 | 0/1 |
+| program_duration_years_min | 1 | 0/1 | 0 | 0/0 |
+| program_duration_years_max | 1 | 0/1 | 0 | 0/0 |
+| supporting_course_credits_required | 0 | 0/0 | 1 | 0/1 |
+| internship_credits_required | 1 | 0/1 | 0 | 0/0 |
+| noncredit_requirements_raw | 4 | 2/4 | 3 | 2/3 |
+| program_accreditation_raw | 1 | 1/1 | 1 | 1/1 |
+| concentration_description_raw | 1 | 0/1 | 0 | 0/0 |
+| program_career_outcomes_raw | 3 | 0/3 | 0 | 0/0 |
+| program_pedagogy_raw | 1 | 0/1 | 0 | 0/0 |
+| program_experiential_learning_raw | 3 | 0/3 | 0 | 0/0 |
+| description_scope | 0 | 0/0 | 3 | 0/3 |
+| program_curriculum_structure_raw | 3 | 0/3 | 0 | 0/0 |
+| thesis_requirement_raw | 3 | 1/3 | 2 | 1/2 |
+| research_project_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| clinical_requirement_raw | 1 | 1/1 | 1 | 1/1 |
+| professional_certification_raw | 1 | 1/1 | 1 | 1/1 |
+| residency_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| program_delivery_format_raw | 2 | 0/2 | 1 | 0/1 |
+overall recall 12/39, precision 12/23

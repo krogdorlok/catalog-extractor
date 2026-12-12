@@ -1,0 +1,21 @@
+# Owner-signed dispositions for outline entries the rules do not settle (D21 individual adjudication).
+# An input, never an output. Keyed by exact outline title and start page. Only 'excluded' is accepted.
+entries:
+  # D7 (owner 11-30): non-credential programs
+  - {title: "Cooperative Education (Co-op) Program", page: 140, disposition: excluded, reason: "non-credential program: out of 02 scope", signed: "owner 2026-11-30 (D7)"}
+  - {title: "Professional and Continuing Education Non-credit Programs and Certificates", page: 146, disposition: excluded, reason: "non-credential program: out of 02 scope", signed: "owner 2026-11-30 (D7)"}
+  - {title: "EAGLES Program", page: 535, disposition: excluded, reason: "non-credential program: out of 02 scope", signed: "owner 2026-11-30 (D7)"}
+  # Checked against the PDF: no entry below holds a program that is not extracted where it is printed
+  - {title: "Options", page: 1087, disposition: excluded, reason: "dual enrollment pairing two degrees extracted elsewhere, plus pre-law and pre-health advising; no curriculum of its own", signed: "owner 2026-12-03"}
+  - {title: "Exploratory Advising Center", page: 1277, disposition: excluded, reason: "advising unit, not a program (its Public Health Minor is extracted, p.1277)", signed: "owner 2026-12-03"}
+  - {title: "Interdepartmental Undergraduate Programs", page: 1278, disposition: excluded, reason: "pointer section: each curriculum it names is extracted where printed (p.221, 603, 604, 606, 607, 673)", signed: "owner 2026-12-03"}
+  - {title: "Faculty", page: 1286, disposition: excluded, reason: "faculty roster (the Naval Science Minor on p.1286 is extracted)", signed: "owner 2026-12-03"}
+  - {title: "Admissions", page: 1387, disposition: excluded, reason: "graduate school policy section, not a program", signed: "owner 2026-12-03"}
+  - {title: "Registration", page: 1391, disposition: excluded, reason: "graduate school policy section, not a program", signed: "owner 2026-12-03"}
+  - {title: "Academic Progress", page: 1393, disposition: excluded, reason: "graduate school policy section, not a program", signed: "owner 2026-12-03"}
+  - {title: "International Opportunities", page: 1396, disposition: excluded, reason: "graduate school policy section, not a program", signed: "owner 2026-12-03"}
+  - {title: "Graduate Assistantships & Fellowships", page: 1398, disposition: excluded, reason: "graduate school policy section, not a program", signed: "owner 2026-12-03"}
+  - {title: "Doctoral Degrees", page: 1402, disposition: excluded, reason: "graduate school policy section (general degree rules), not a program", signed: "owner 2026-12-03"}
+  - {title: "Master's Degree Program", page: 1405, disposition: excluded, reason: "graduate school policy section (general degree rules), not a program", signed: "owner 2026-12-03"}
+  - {title: "Specialist in Education Degree", page: 1408, disposition: excluded, reason: "graduate school policy section (general degree rules), not a program", signed: "owner 2026-12-03"}
+  - {title: "Faculty", page: 1667, disposition: excluded, reason: "faculty roster", signed: "owner 2026-12-03"}

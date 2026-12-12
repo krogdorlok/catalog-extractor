@@ -1,0 +1,8 @@
+split dev; results runs/20261203T193711_dev_program_requirements_v9_qwen3.7-flash_cmp/results.json; L3 run runs/20261203T193056_auburn-university
+memberships: recall 55/56, precision 55/55
+groups: recall 67/73, precision 67/75 (our groups matched to a gold group)
+  operator: 62/67 on matched groups
+  credits_min: 48/52 on matched groups
+  credits_max: 51/52 on matched groups
+  count_min: 0/0 on matched groups
+  count_max: 0/0 on matched groups

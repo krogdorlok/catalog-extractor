@@ -1,0 +1,24 @@
+reference: owner gold; units 4 (sent 4, skipped 0, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| stated_experiential_requirement_raw | 0 | 0/0 | 1 | 0/1 |
+| degree_description_raw | 4 | 3/4 | 3 | 3/3 |
+| program_admission_requirements_raw | 4 | 3/4 | 3 | 3/3 |
+| program_graduation_requirements_raw | 4 | 2/4 | 2 | 2/2 |
+| program_catalog_rights_policy_raw | 0 | 0/0 | 1 | 0/1 |
+| program_effective_start_date | 0 | 0/0 | 1 | 0/1 |
+| program_duration_years_max | 0 | 0/0 | 1 | 0/1 |
+| internship_credits_required | 1 | 0/1 | 0 | 0/0 |
+| noncredit_requirements_raw | 4 | 1/4 | 1 | 1/1 |
+| program_accreditation_raw | 1 | 0/1 | 0 | 0/0 |
+| program_career_outcomes_raw | 1 | 1/1 | 1 | 1/1 |
+| program_experiential_learning_raw | 3 | 0/3 | 0 | 0/0 |
+| description_scope | 4 | 1/4 | 3 | 1/3 |
+| program_curriculum_structure_raw | 3 | 3/3 | 4 | 3/4 |
+| thesis_requirement_raw | 3 | 2/3 | 2 | 2/2 |
+| research_project_requirement_raw | 1 | 1/1 | 1 | 1/1 |
+| clinical_requirement_raw | 1 | 1/1 | 1 | 1/1 |
+| professional_certification_raw | 1 | 1/1 | 1 | 1/1 |
+| residency_requirement_raw | 1 | 1/1 | 1 | 1/1 |
+| program_delivery_format_raw | 2 | 0/2 | 1 | 0/1 |
+overall recall 20/38, precision 20/28

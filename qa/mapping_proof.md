@@ -1,0 +1,33 @@
+# Group-mapping proof (G1R2-04)
+
+Run `20261130T121625_auburn-university`; seed 20261129; AGEC 5010 (combined Agricultural Economics) plus 10 seeded multi-group template pairs.
+
+| Template program | Course | Old group hash | Listed credits | Our candidate groups | Map | Why |
+|---|---|---|---|---|---|---|
+| combined:agricultural-economics-and-rural-soc | AGEC 5010 | be1bb80251664274 | - | Agricultural Economics and Rur / table 1 / Accelerated Bachelor’s/Ma (3 h); Agricultural Economics and Rur / table 2 / Senior Year for Students  (3 h) | uncertain | 2 candidates; old hash has no heading or page; course appears only inside item text (e.g. 'Replaces ...') |
+| combined:agricultural-economics-and-rural-soc | AGEC 5010 | e2db7e82959cff65 | 3.0 | Agricultural Economics and Rur / table 1 / Accelerated Bachelor’s/Ma (3 h); Agricultural Economics and Rur / table 2 / Senior Year for Students  (3 h) | uncertain | 2 candidates; old hash has no heading or page; course appears only inside item text (e.g. 'Replaces ...') |
+| graduate:agriscience-education:eds | CTCT 7900 | 1f4c68d8a08c75d7 | - | Agriscience Education — MEd/MS / table 1 / Agriscience Education — M (- h); Agriscience Education — MEd/MS / table 2 / Agriscience Education — M (- h); Agriscience Education — MEd/MS / table 4 / Agriscience Education — E (- h) | uncertain | 3 candidates; old hash has no heading or page |
+| graduate:agriscience-education:eds | CTCT 7900 | 8ea63ae6636d2548 | - | Agriscience Education — MEd/MS / table 1 / Agriscience Education — M (- h); Agriscience Education — MEd/MS / table 2 / Agriscience Education — M (- h); Agriscience Education — MEd/MS / table 4 / Agriscience Education — E (- h) | uncertain | 3 candidates; old hash has no heading or page |
+| graduate:agriscience-education:eds | CTCT 7900 | 5175e3198e5daf35 | - | Agriscience Education — MEd/MS / table 1 / Agriscience Education — M (- h); Agriscience Education — MEd/MS / table 2 / Agriscience Education — M (- h); Agriscience Education — MEd/MS / table 4 / Agriscience Education — E (- h) | uncertain | 3 candidates; old hash has no heading or page |
+| undergraduate:geology:award-unstated | ENGL 2280 | 47dcd4a2e90d8180 | - | University Core: Core Curricul / table 2 / Literature (at least 3 ho (- h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:geology:award-unstated | ENGL 2280 | d507ed97598d97fd | - | University Core: Core Curricul / table 2 / Literature (at least 3 ho (- h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:english-language-arts-education | AFRI 2000 | 996983bda58d1352 | - | University Core: Core Curricul / table 8 / Other Social Sciences (at (3 h) | uncertain | 3 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:english-language-arts-education | AFRI 2000 | 17eec8fe8f4c69df | - | University Core: Core Curricul / table 8 / Other Social Sciences (at (3 h) | uncertain | 3 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:english-language-arts-education | AFRI 2000 | 0b095cf5253ad747 | - | University Core: Core Curricul / table 8 / Other Social Sciences (at (3 h) | uncertain | 3 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:architecture-foundation-unit:ba | PSYC 2010 | 1760fe2f9c3aafce | - | University Core: Core Curricul / table 8 / Other Social Sciences (at (3 h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:architecture-foundation-unit:ba | PSYC 2010 | e81b54ae9d4a9ac8 | - | University Core: Core Curricul / table 8 / Other Social Sciences (at (3 h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| graduate:computer-science-and-software-engine | COMP 7800 | ed99820afc938b01 | - | - | unmatched | no item naming the course in the cited blocks |
+| graduate:computer-science-and-software-engine | COMP 7800 | 0bd7f1331bcc62a8 | - | - | unmatched | no item naming the course in the cited blocks |
+| undergraduate:general-science-education:award | PHIL 1040 | 62a47edba1e1dc78 | - | University Core: Core Curricul / table 4 / Other Humanities Choices (3 h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:general-science-education:award | PHIL 1040 | 93427a60b0002ace | - | University Core: Core Curricul / table 4 / Other Humanities Choices (3 h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:english-literature:award-unstat | POLI 1057 | 238eba713e37d348 | - | University Core: Core Curricul / table 8 / Other Social Sciences (at (3 h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:english-literature:award-unstat | POLI 1057 | 274a2cc3099406b4 | - | University Core: Core Curricul / table 8 / Other Social Sciences (at (3 h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:architecture-interior-architect | PHYS 1500 | c96f8dce0c680b3a | 4.0 | - | unmatched | no item naming the course in the cited blocks |
+| undergraduate:architecture-interior-architect | PHYS 1500 | ed1cf5b5beeb078e | - | - | unmatched | no item naming the course in the cited blocks |
+| undergraduate:biomedical-sciences:bs | HIST 1227 | 62fc93d56e716187 | - | University Core: Core Curricul / table 7 / History (at least 3 hours (- h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:biomedical-sciences:bs | HIST 1227 | e4a12e7292e10069 | - | University Core: Core Curricul / table 7 / History (at least 3 hours (- h) | uncertain | 2 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:speech-language-and-hearing-sci | HIST 1020 | 7810395762ebdb60 | - | University Core: Core Curricul / table 7 / History (at least 3 hours (- h) | uncertain | 3 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:speech-language-and-hearing-sci | HIST 1020 | 0d51257319b39639 | - | University Core: Core Curricul / table 7 / History (at least 3 hours (- h) | uncertain | 3 old hashes but 1 candidate group(s): hashes cannot be told apart |
+| undergraduate:speech-language-and-hearing-sci | HIST 1020 | 082eb9bf33b7bb09 | - | University Core: Core Curricul / table 7 / History (at least 3 hours (- h) | uncertain | 3 old hashes but 1 candidate group(s): hashes cannot be told apart |
+
+Result: {'uncertain': 21, 'unmatched': 4} over 25 template group rows. Uncertain and unmatched rows are reported separately and never counted as parity.

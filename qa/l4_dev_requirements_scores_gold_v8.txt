@@ -1,0 +1,39 @@
+split dev; results runs/20261203T184116_dev_program_requirements_v8_qwen3.7-flash_v8hybrid/results.json; L3 run runs/20261203T145450_auburn-university
+memberships: recall 55/56, precision 55/55
+groups: recall 60/73, precision 60/66 (our groups matched to a gold group)
+  operator: 56/60 on matched groups
+  credits_min: 47/52 on matched groups
+  credits_max: 49/52 on matched groups
+  count_min: 0/0 on matched groups
+  count_max: 0/0 on matched groups
+  miss  History — PhD g4: 'Of the 65 hours, 43 must be at the 7000- or 8000-level,\nincluding at least 3 hours and not more than'
+  miss  History — PhD g5: 'Major fields in history include the following:'
+  miss  History — PhD g6: 'In addition to the major field, students must construct two minor fields with a minimum of 9 hours o'
+  miss  History — PhD g7: 'To advance to candidacy, students must demonstrate excellence in their major field of history and co'
+  miss  History — PhD g8: 'Within four months of successful completion of the oral examination, students present to the assembl'
+  miss  History — PhD g9: 'The PhD requires a reading knowledge of at least one foreign language as determined by the student’s'
+  value Horticulture — ABM g1 operator: gold 'choose_credits', ours 'all'
+  value Horticulture — ABM g1 credits_max: gold '9', ours None
+  value Horticulture — ABM g2 operator: gold 'rule_only', ours 'all'
+  miss  Horticulture — ABM g6: 'Core Literature II or Core\nHumanities'
+  miss  Horticulture — ABM g15: 'To be considered for admission, students must have at least 45 hours of credit, with at least 24 hou'
+  miss  Horticulture — ABM g16: 'Students earning a B or higher in a graduate course can apply the course credit toward the undergrad'
+  miss  Journalism — Sports Production Option g7: '[]'
+  miss  Journalism — Sports Production Option gnew1: 'Students are required to complete a two-course history sequence or a two-course literature sequence.'
+  miss  Journalism — Sports Production Option gnew2: 'If students do not pass the JRNL 1AA0 Journalism Fundamentals Entrance Exam, they must take JRNL 110'
+  extra Journalism — Sports Production Option L3 '[]'
+  extra Journalism — Sports Production Option '[]'
+  value Social Science Education: General Social g1 operator: gold 'all', ours 'rule_only'
+  value Social Science Education: General Social g1 credits_min: gold '33', ours None
+  value Social Science Education: General Social g1 credits_max: gold '36', ours None
+  value Social Science Education: General Social g3 credits_min: gold '21', ours 24
+  value Social Science Education: General Social g11 operator: gold 'choose_credits', ours 'rule_only'
+  value Social Science Education: General Social g11 credits_min: gold '12', ours None
+  value Social Science Education: General Social g11 credits_max: gold '12', ours None
+  value Social Science Education: General Social g18 credits_min: gold '33', ours 36
+  value Social Science Education: General Social g20 credits_min: gold '21', ours 24
+  miss  Social Science Education: General Social g35: 'All doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research '
+  extra Social Science Education: General Social L3 'At least 1/3 of the program shall be teaching field courses.\nSelect 12 hours of advisor-approved 600'
+  extra Social Science Education: General Social L3 'Total Hours 36'
+  extra Social Science Education: General Social 'Clearance for Clinical Residency includes completion of all other coursework. Exceptions require app'
+  extra Social Science Education: General Social 'To ensure a field experience, CTSE 7910 is required for those seeking Class AA certification only; t'

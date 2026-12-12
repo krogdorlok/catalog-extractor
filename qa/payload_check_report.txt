@@ -1,0 +1,27 @@
+Payload check 20261203T194537_payload_check_20261203T193056_auburn-university (commit 72dc58c, model qwen/qwen3.7-flash), spent $0.00445337
+
+| type | units | errors | retried | escalated | billed | sample bound | ratio | catalog bound | expected |
+|---|---|---|---|---|---|---|---|---|---|
+| course | 6 | 0 | 0 | 0 | $0.000150 | $0.000292 | 0.52 | $0.3107 | $0.1601 |
+| program | 5 | 0 | 4 | 0 | $0.000909 | $0.001484 | 0.61 | $0.1901 | $0.1165 |
+| requirements | 7 | 0 | 4 | 2 | $0.003325 | $0.001857 | 1.79 | $0.1978 | $0.3542 |
+| overview | 2 | 0 | 0 | 0 | $0.000069 | $0.000180 | 0.38 | $0.0128 | $0.0049 |
+| university | not sampled (all units are dev units) | | | | | | 1 (conservative) | $0.0097 | $0.0097 |
+
+expected production (extrapolated from this run): $0.6453; allocation by the rule on this run alone: $0.81
+
+Payload check 20261204T092644_payload_check_20261203T193056_auburn-university (commit 8998096, model qwen/qwen3.7-flash), spent $0.00639365
+
+| type | units | errors | retried | escalated | billed | sample bound | ratio | catalog bound | expected |
+|---|---|---|---|---|---|---|---|---|---|
+| course | 6 | 0 | 0 | 0 | $0.000152 | $0.000292 | 0.52 | $0.3107 | $0.1620 |
+| program | 5 | 0 | 3 | 0 | $0.000834 | $0.001484 | 0.56 | $0.1901 | $0.1069 |
+| requirements | 7 | 0 | 3 | 0 | $0.000885 | $0.001657 | 0.53 | $0.1978 | $0.1056 |
+| overview | 2 | 0 | 0 | 0 | $0.000069 | $0.000180 | 0.38 | $0.0128 | $0.0049 |
+| university | not sampled (all units are dev units) | | | | | | 1 (conservative) | $0.0097 | $0.0097 |
+
+expected production (extrapolated from this run): $0.3891; allocation by the rule on this run alone: $0.49
+
+Pooled over 2 run(s) of the same sample: course 0.52, program 0.59, requirements 1.20, overview 0.38 (billed / bound); university at its bound (ratio 1, conservative).
+expected production (extrapolated, pooled): $0.5243; allocation (expected + 25%, at most $1.80, owner 12-03; pooled, owner 12-04): $0.66
+Sample sizes are small (7 requirement units) and answers vary run to run: the pause rule still guards the run.

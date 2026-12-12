@@ -1,0 +1,27 @@
+reference: owner gold; units 6 (sent 6, skipped 0, missing 0)
+| field | ref positives | recall | ours non-blank | precision |
+|---|---|---|---|---|
+| stated_duration_raw | 0 | 0/0 | 1 | 0/1 |
+| degree_description_raw | 5 | 3/5 | 5 | 3/5 |
+| program_learning_outcomes_raw | 2 | 0/2 | 0 | 0/0 |
+| program_admission_requirements_raw | 4 | 2/4 | 2 | 2/2 |
+| program_graduation_requirements_raw | 6 | 2/6 | 3 | 2/3 |
+| program_duration_years_min | 2 | 0/2 | 0 | 0/0 |
+| program_duration_years_max | 2 | 0/2 | 0 | 0/0 |
+| general_education_credits_required | 0 | 0/0 | 1 | 0/1 |
+| major_elective_credits_required | 1 | 1/1 | 1 | 1/1 |
+| capstone_requirement_raw | 1 | 1/1 | 1 | 1/1 |
+| noncredit_requirements_raw | 3 | 0/3 | 0 | 0/0 |
+| program_accreditation_raw | 1 | 0/1 | 0 | 0/0 |
+| major_description_raw | 4 | 0/4 | 0 | 0/0 |
+| concentration_description_raw | 2 | 0/2 | 0 | 0/0 |
+| program_educational_objectives_raw | 1 | 1/1 | 1 | 1/1 |
+| program_career_outcomes_raw | 3 | 0/3 | 0 | 0/0 |
+| program_pedagogy_raw | 2 | 0/2 | 0 | 0/0 |
+| program_experiential_learning_raw | 5 | 0/5 | 0 | 0/0 |
+| description_scope | 5 | 1/5 | 4 | 1/4 |
+| program_curriculum_structure_raw | 4 | 3/4 | 4 | 3/4 |
+| thesis_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+| research_project_requirement_raw | 1 | 1/1 | 1 | 1/1 |
+| portfolio_requirement_raw | 1 | 0/1 | 0 | 0/0 |
+overall recall 15/56, precision 15/24

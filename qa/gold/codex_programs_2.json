@@ -1,0 +1,874 @@
+{
+  "courses": [],
+  "programs": [
+    {
+      "title": "BFA Curriculum in Theatre — Music Theatre",
+      "split": "held_out",
+      "pdf_pages": [782, 1044, 1045, 1054, 1055, 1056],
+      "fields": {
+        "major_name_raw": {"value": "Theatre", "pages": [1044], "note": ""},
+        "concentration_name_raw": {"value": "Music Theatre", "pages": [1054], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": "Local identifiers are not printed."},
+        "program_record_type": {"value": "degree", "pages": [1054], "note": "Schema label; the narrative calls this a degree track."},
+        "program_learning_outcomes_raw": {"value": "", "pages": [], "note": ""},
+        "program_requirements_raw": {
+          "value": "Theatre majors must earn a grade of C or higher in theatre courses, or they must repeat those courses for credit toward their\ndegrees. Students must formally apply for admission to the BFA in Theatre. Students entering the BFA options in Music Theatre\naudition in the fall semester prior to their freshman year. Application is through an audition.\nFreshman\nFall\nHours\nSpring\nHours\nENGL 1100 English Composition I\n3 Core History\n3\nTHEA 2120 Acting I\n3 Core Math\n3\nTHEA 1010 Introduction to Theatre for Majors I\n3 MUAP 1630 Performance II\n1\nMUAP 1530 Performance I\n1 THEA 1110 Introduction to Theatre for Majors II1\n3\nMUSI 2210 Music Fundamentals for Music Theatre\n3 THEA 2111 Voice and Movement Fundamentals Lab\n1\nMUSI 2030 Piano Skills for Music Theatre\n1 THEA 2110 Voice and Movement Fundamentals\n2\n \nENGL 1120 English Composition II\n3\n \n14 \n16\nSophomore\nFall\nHours\nSpring\nHours\nCore Science I\n4 Core Science II\n4\nCore Literature\n3 Core Fine Arts (exclude THEA)\n3\nTHEA 2310 Theatre Technology I\n3 THEA 2570 Dance Lab 2 - Ballet\n1\nMUAP 2530 Performance III\n1 THEA 3140 Music Theatre Acting\n3\nTHEA 1570 Dance Lab 1 - Ballet\n1 THEA 2910 Production Practicum II\n1\nTHEA 2610 Costume Construction\n3 MUAP 2630 Performance IV\n1\nTHEA 1910 Production Practicum I\n1 THEA 2700 Text Analysis\n3\n \n16 \n16\nJunior\nFall\nHours\nSpring\nHours\nCore Social Science\n3 Core Humanities (except COMM 1000) or Core\nLiterature to complete sequence2\n3\nMUAP 3530 Performance V\n1 THEA 2670 Dance Lab 2 - Jazz\n1\nTHEA 3910 Production Practicum III\n1 THEA 3160 BFA Performance Studio II\n4\nTHEA 3150 BFA Performance Studio I\n4 MUAP 3630 Performance VI\n1\nTHEA 1670 Dance Lab 1 - Jazz\n1 THEA 3730 Music Theatre History\n3\nElectives5\n3 THEA 3910 Production Practicum III\n1\nTHEA 3710 Theatre History, Theory and Criticism\nII - Body\n3 \n \n16 \n13\nSenior\nFall\nHours\nSpring\nHours\nCore Social Science\n3 Core Humanities (except COMM 1000)3\n3\nTHEA 1530 Dance Lab 1 - Tap\n1 THEA 4160 BFA Performance Studio IV\n4\nTHEA 4980 Senior Capstone Project1, 4\n3 THEA 4770 Capstone Senior Dance Lab\n1\nTHEA 4150 BFA Performance Studio III\n4 Electives5\n3\nTHEA ELECTIVE\n4 Core Social Science or Core History to complete\nsequence2\n3\nUNIV 4AA0 Creed to Succeed\n0\n \n15 \n14\nTotal Hours: 120\n1\nTHEA 1110 and THEA 4980 fulfill SLO 7.\n2\nStudents are required to complete a two-course history sequence or a two-course literature sequence. They are also required to\ncomplete one Core History or Core Literature in the discipline not chosen as the sequence.\n3\nIf Literature requirement was completed prior to Fall 2013, Core Humanities must cover SLO 3.\n4\nTo enroll in Senior Capstone Project, students must be senior theatre majors planning to graduate before the following fall\nsemester.\n5\nStudents must meet with their advisers to identify approved theatre, music, and other electives.",
+          "pages": [1054, 1055, 1056],
+          "note": "PDF text reading order interleaves the grid columns. Structured items below separate the columns. Running page headers omitted."
+        },
+        "program_requirements_footnotes_raw": {
+          "value": "1\nTHEA 1110 and THEA 4980 fulfill SLO 7.\n2\nStudents are required to complete a two-course history sequence or a two-course literature sequence. They are also required to\ncomplete one Core History or Core Literature in the discipline not chosen as the sequence.\n3\nIf Literature requirement was completed prior to Fall 2013, Core Humanities must cover SLO 3.\n4\nTo enroll in Senior Capstone Project, students must be senior theatre majors planning to graduate before the following fall\nsemester.\n5\nStudents must meet with their advisers to identify approved theatre, music, and other electives.",
+          "pages": [1056],
+          "note": ""
+        },
+        "program_admission_requirements_raw": {
+          "value": "Students must formally apply for admission to the BFA in Theatre. Students entering the BFA options in Music Theatre\naudition in the fall semester prior to their freshman year. Application is through an audition.",
+          "pages": [1054],
+          "note": ""
+        },
+        "program_graduation_requirements_raw": {
+          "value": "Once they are admitted to the BFA, students have to meet these requirements in order to graduate:\n• Students must earn a grade of C or higher in all theatre courses. Any course with a grade below a C must be repeated.\n• Continuance in the BFA degree tracks is subject to review each semester by faculty.\n• Final recommendation for graduation is made after the successful presentation of a performance recital or the successful execution\nof a design or major production project during the student’s final year. The success of a performance recital, design, or production\nmodel is determined by the Department of Theatre faculty.",
+          "pages": [1045],
+          "note": "Shared BFA requirements explicitly govern the Music Theatre option."
+        },
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": ""},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "four", "pages": [1054], "note": "Printed as 'four-year'; literal word retained for owner review against the numeric field definition."},
+        "program_duration_years_max": {"value": "four", "pages": [1054], "note": "Printed as 'four-year'; literal word retained for owner review against the numeric field definition."},
+        "general_education_credits_required": {"value": "", "pages": [], "note": ""},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": ""},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_hours_required": {"value": "", "pages": [], "note": ""},
+        "capstone_requirement_raw": {
+          "value": "THEA 4980 Senior Capstone Project1, 4\n3\nTHEA 4770 Capstone Senior Dance Lab\n1\n4\nTo enroll in Senior Capstone Project, students must be senior theatre majors planning to graduate before the following fall\nsemester.",
+          "pages": [1055, 1056],
+          "note": "Two separate capstone-titled rows; the enrollment footnote applies to Senior Capstone Project."
+        },
+        "noncredit_requirements_raw": {"value": "UNIV 4AA0 Creed to Succeed\n0", "pages": [1056], "note": ""},
+        "program_accreditation_raw": {"value": "", "pages": [], "note": ""},
+        "college_description_raw": {
+          "value": "Majors in Liberal Arts prepare students for immediate employment after receiving undergraduate degrees, for example, as journalists,\npublic relations experts, archivists, interpreter/translators, curators, social scientists, counselors, fine arts and entertainment industry\nprofessionals, education support specialists, management professionals, or technical communicators. Students also receive strong\nacademic backgrounds for graduate study or professional education. The College of Liberal Arts consists of four academic areas, each\nof which is divided further into departments and the program in Interdisciplinary University Studies.\n• Humanities: English, History, Philosophy, and World Languages, Literatures, and Cultures, awarding Bachelor of Arts degrees.\n• Fine Arts: Art, Music, and Theatre and Dance, awarding Bachelor of Arts, Bachelor of Music, and Bachelor of Fine Arts degrees.\n• Communication: Communication and Journalism, and Speech, Language, and Hearing Sciences, awarding Bachelor of Arts and\nBachelor of Science degrees.\n• Behavioral and Social Sciences: Aviation, Economics, Political Science, Psychological Sciences, and Sociology, Anthropology, and\nSocial Work, awarding Bachelor of Arts and Bachelor of Science degrees.",
+          "pages": [782],
+          "note": "College-level overview."
+        },
+        "department_description_raw": {
+          "value": "Theatre has the potential to foster dialogue, alter perceptions, and inspire social change. The Auburn University Department of Theatre\nand Dance is dedicated to the education and professional training of theatre artists, scholars, and audiences within a liberal arts\nenvironment. The Department champions the interaction between theory and practice and produces citizen artists who advocate for\nthe arts through their own work in local, national, and international communities. Auburn University theatre students think critically,\ncreatively, and collaboratively and carry their knowledge from rehearsal spaces and classrooms to stages, campuses, and communities\nworldwide.\nStudents graduating with degrees from the Department of Theatre and Dance find employment in a wide variety of fields including\nas actors, theatre technicians, administrators, community leaders, and/or educators. The Department of Theatre and Dance provides\ninstruction and production experience for students interested in developing their talents in the theatre arts, whether as majors or non-\nmajors. Consequently, a broad range of classroom, laboratory, and performance experiences is provided in acting, directing, devising,\nmusic theatre, dance, scenic and lighting design, costume design, theatre technology, construction and crafts, theatre history, dramatic\nliterature, music theatre, theatre criticism, theatre administration, and management.\nThe Department of Theatre and Dance offers a Bachelor of Arts in Theatre and a Bachelor of Fine Arts in Theatre. The BA in Theatre is\ndesigned for students seeking to study theatre within the liberal arts curriculum. This degree is for students who choose to study theatre\nas a humanistic discipline or who wish to concentrate in theatre history, criticism, education, dramatic literature, dramaturgy, directing,\nand multiple other creative disciplines. It is excellent preparation for more specialized training in graduate school or a conservatory\nprogram or for careers in a wide variety of creative fields. The BFA in Theatre is designed for students who have specific professional\ngoals in mind. It is for students seeking professional training in an intensive program in a single concentration—performance, music\ntheatre, design/technology, or management. The Department of Theatre and Dance also offers two different Minors in Theatre and in\nDance.",
+          "pages": [1044],
+          "note": ""
+        },
+        "major_description_raw": {
+          "value": "The BFA in Theatre is designed for students who have specific professional\ngoals in mind. It is for students seeking professional training in an intensive program in a single concentration—performance, music\ntheatre, design/technology, or management.",
+          "pages": [1044],
+          "note": "Shared BFA description, not specific to Music Theatre."
+        },
+        "concentration_description_raw": {
+          "value": "The BFA in Music Theatre is a four-year degree track that offers practical, pre-professional skills in acting, dancing, and singing for\nthe student whose ambition is to be a professional actor and musical theatre artist.  In the first two years of the program, students study\nvoice in private sessions, music theory and skills, piano, speech, music theatre acting, ballet, jazz and tap. Both the Performance and\nMusic Theatre degree tracks combine a liberal arts education with applied skills in performance that will serve the undergraduate actor\nseeking graduate school placement or professional employment",
+          "pages": [1054],
+          "note": ""
+        },
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {"value": "", "pages": [], "note": ""},
+        "program_career_outcomes_raw": {
+          "value": "The BFA in Music Theatre is a four-year degree track that offers practical, pre-professional skills in acting, dancing, and singing for\nthe student whose ambition is to be a professional actor and musical theatre artist.  In the first two years of the program, students study\nvoice in private sessions, music theory and skills, piano, speech, music theatre acting, ballet, jazz and tap. Both the Performance and\nMusic Theatre degree tracks combine a liberal arts education with applied skills in performance that will serve the undergraduate actor\nseeking graduate school placement or professional employment",
+          "pages": [1054],
+          "note": ""
+        },
+        "program_pedagogy_raw": {
+          "value": "In the first two years of the program, students study\nvoice in private sessions, music theory and skills, piano, speech, music theatre acting, ballet, jazz and tap. Both the Performance and\nMusic Theatre degree tracks combine a liberal arts education with applied skills in performance that will serve the undergraduate actor\nseeking graduate school placement or professional employment",
+          "pages": [1054],
+          "note": ""
+        },
+        "program_experiential_learning_raw": {
+          "value": "The Department of Theatre and Dance provides\ninstruction and production experience for students interested in developing their talents in the theatre arts, whether as majors or non-\nmajors. Consequently, a broad range of classroom, laboratory, and performance experiences is provided in acting, directing, devising,\nmusic theatre, dance, scenic and lighting design, costume design, theatre technology, construction and crafts, theatre history, dramatic\nliterature, music theatre, theatre criticism, theatre administration, and management.",
+          "pages": [1044],
+          "note": "Shared department-level opportunities."
+        },
+        "description_scope": {"value": "program", "pages": [1054], "note": "Schema scope label for the passage under the Music Theatre curriculum heading."},
+        "description_source_heading_raw": {"value": "BFA Curriculum in Theatre — Music Theatre", "pages": [1054], "note": ""},
+        "program_curriculum_structure_raw": {
+          "value": "In the first two years of the program, students study\nvoice in private sessions, music theory and skills, piano, speech, music theatre acting, ballet, jazz and tap. Both the Performance and\nMusic Theatre degree tracks combine a liberal arts education with applied skills in performance that will serve the undergraduate actor\nseeking graduate school placement or professional employment",
+          "pages": [1054],
+          "note": ""
+        },
+        "thesis_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "research_project_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "clinical_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "portfolio_requirement_raw": {
+          "value": "Final recommendation for graduation is made after the successful presentation of a performance recital or the successful execution\nof a design or major production project during the student’s final year. The success of a performance recital, design, or production\nmodel is determined by the Department of Theatre faculty.",
+          "pages": [1045],
+          "note": "Shared BFA professional-output requirement; printed alternatives retained."
+        },
+        "professional_certification_raw": {"value": "", "pages": [], "note": ""},
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "program_delivery_format_raw": {"value": "", "pages": [], "note": ""},
+        "total_required_credits_min": {"value": "120", "pages": [1056], "note": ""},
+        "total_required_credits_max": {"value": "120", "pages": [1056], "note": ""},
+        "degree_description_raw": {
+          "value": "The BFA in Music Theatre is a four-year degree track that offers practical, pre-professional skills in acting, dancing, and singing for\nthe student whose ambition is to be a professional actor and musical theatre artist.  In the first two years of the program, students study\nvoice in private sessions, music theory and skills, piano, speech, music theatre acting, ballet, jazz and tap. Both the Performance and\nMusic Theatre degree tracks combine a liberal arts education with applied skills in performance that will serve the undergraduate actor\nseeking graduate school placement or professional employment\nAll members of our acting faculty are professional actors with years of experience in the industry as well as terminal degrees in their\nfield.",
+          "pages": [1054],
+          "note": ""
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "Fall",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Freshman", "Fall"],
+          "operator": "all",
+          "credits_min": "14",
+          "credits_max": "14",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1055],
+          "items": [
+            {"order": 1, "item_raw": "ENGL 1100 English Composition I\n3", "course_codes": ["ENGL 1100"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 2, "item_raw": "THEA 2120 Acting I\n3", "course_codes": ["THEA 2120"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 3, "item_raw": "THEA 1010 Introduction to Theatre for Majors I\n3", "course_codes": ["THEA 1010"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 4, "item_raw": "MUAP 1530 Performance I\n1", "course_codes": ["MUAP 1530"], "hours": "1", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 5, "item_raw": "MUSI 2210 Music Fundamentals for Music Theatre\n3", "course_codes": ["MUSI 2210"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 6, "item_raw": "MUSI 2030 Piano Skills for Music Theatre\n1", "course_codes": ["MUSI 2030"], "hours": "1", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Freshman", "Spring"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1055],
+          "items": [
+            {"order": 7, "item_raw": "Core History\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 8, "item_raw": "Core Math\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 9, "item_raw": "MUAP 1630 Performance II\n1", "course_codes": ["MUAP 1630"], "hours": "1", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 10, "item_raw": "THEA 1110 Introduction to Theatre for Majors II1\n3", "course_codes": ["THEA 1110"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": ["1"], "pages": [1055]},
+            {"order": 11, "item_raw": "THEA 2111 Voice and Movement Fundamentals Lab\n1", "course_codes": ["THEA 2111"], "hours": "1", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 12, "item_raw": "THEA 2110 Voice and Movement Fundamentals\n2", "course_codes": ["THEA 2110"], "hours": "2", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 13, "item_raw": "ENGL 1120 English Composition II\n3", "course_codes": ["ENGL 1120"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Sophomore", "Fall"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1055],
+          "items": [
+            {"order": 14, "item_raw": "Core Science I\n4", "course_codes": [], "hours": "4", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 15, "item_raw": "Core Literature\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 16, "item_raw": "THEA 2310 Theatre Technology I\n3", "course_codes": ["THEA 2310"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 17, "item_raw": "MUAP 2530 Performance III\n1", "course_codes": ["MUAP 2530"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 18, "item_raw": "THEA 1570 Dance Lab 1 - Ballet\n1", "course_codes": ["THEA 1570"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 19, "item_raw": "THEA 2610 Costume Construction\n3", "course_codes": ["THEA 2610"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 20, "item_raw": "THEA 1910 Production Practicum I\n1", "course_codes": ["THEA 1910"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Sophomore", "Spring"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1055],
+          "items": [
+            {"order": 21, "item_raw": "Core Science II\n4", "course_codes": [], "hours": "4", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 22, "item_raw": "Core Fine Arts (exclude THEA)\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 23, "item_raw": "THEA 2570 Dance Lab 2 - Ballet\n1", "course_codes": ["THEA 2570"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 24, "item_raw": "THEA 3140 Music Theatre Acting\n3", "course_codes": ["THEA 3140"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 25, "item_raw": "THEA 2910 Production Practicum II\n1", "course_codes": ["THEA 2910"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 26, "item_raw": "MUAP 2630 Performance IV\n1", "course_codes": ["MUAP 2630"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 27, "item_raw": "THEA 2700 Text Analysis\n3", "course_codes": ["THEA 2700"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Junior", "Fall"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1055],
+          "items": [
+            {"order": 28, "item_raw": "Core Social Science\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 29, "item_raw": "MUAP 3530 Performance V\n1", "course_codes": ["MUAP 3530"], "hours": "1", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 30, "item_raw": "THEA 3910 Production Practicum III\n1", "course_codes": ["THEA 3910"], "hours": "1", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 31, "item_raw": "THEA 3150 BFA Performance Studio I\n4", "course_codes": ["THEA 3150"], "hours": "4", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 32, "item_raw": "THEA 1670 Dance Lab 1 - Jazz\n1", "course_codes": ["THEA 1670"], "hours": "1", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 33, "item_raw": "Electives5\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": ["5"], "pages": [1055]},
+            {"order": 34, "item_raw": "THEA 3710 Theatre History, Theory and Criticism\nII - Body\n3", "course_codes": ["THEA 3710"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Junior", "Spring"],
+          "operator": "all",
+          "credits_min": "13",
+          "credits_max": "13",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1055],
+          "items": [
+            {"order": 36, "item_raw": "THEA 2670 Dance Lab 2 - Jazz\n1", "course_codes": ["THEA 2670"], "hours": "1", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 37, "item_raw": "THEA 3160 BFA Performance Studio II\n4", "course_codes": ["THEA 3160"], "hours": "4", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 38, "item_raw": "MUAP 3630 Performance VI\n1", "course_codes": ["MUAP 3630"], "hours": "1", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 39, "item_raw": "THEA 3730 Music Theatre History\n3", "course_codes": ["THEA 3730"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 40, "item_raw": "THEA 3910 Production Practicum III\n1", "course_codes": ["THEA 3910"], "hours": "1", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Junior", "Spring"],
+          "operator": "one_of",
+          "credits_min": "3",
+          "credits_max": "3",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Core Humanities (except COMM 1000) or Core\nLiterature to complete sequence2",
+          "footnote_raw": "",
+          "pages": [1055],
+          "items": [
+            {"order": 35, "item_raw": "Core Humanities (except COMM 1000) or Core\nLiterature to complete sequence2\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": ["2"], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Senior", "Fall"],
+          "operator": "all",
+          "credits_min": "15",
+          "credits_max": "15",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1055, 1056],
+          "items": [
+            {"order": 41, "item_raw": "Core Social Science\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 42, "item_raw": "THEA 1530 Dance Lab 1 - Tap\n1", "course_codes": ["THEA 1530"], "hours": "1", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 43, "item_raw": "THEA 4980 Senior Capstone Project1, 4\n3", "course_codes": ["THEA 4980"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": ["1", "4"], "pages": [1055]},
+            {"order": 44, "item_raw": "THEA 4150 BFA Performance Studio III\n4", "course_codes": ["THEA 4150"], "hours": "4", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]},
+            {"order": 45, "item_raw": "THEA ELECTIVE\n4", "course_codes": [], "hours": "4", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Senior", "Spring"],
+          "operator": "all",
+          "credits_min": "14",
+          "credits_max": "14",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [1055, 1056],
+          "items": [
+            {"order": 46, "item_raw": "Core Humanities (except COMM 1000)3\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": ["3"], "pages": [1055]},
+            {"order": 47, "item_raw": "THEA 4160 BFA Performance Studio IV\n4", "course_codes": ["THEA 4160"], "hours": "4", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 48, "item_raw": "THEA 4770 Capstone Senior Dance Lab\n1", "course_codes": ["THEA 4770"], "hours": "1", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [1055]},
+            {"order": 49, "item_raw": "Electives5\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": ["5"], "pages": [1055]},
+            {"order": 51, "item_raw": "UNIV 4AA0 Creed to Succeed\n0", "course_codes": ["UNIV 4AA0"], "hours": "0", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [1056]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre", "Senior", "Spring"],
+          "operator": "one_of",
+          "credits_min": "3",
+          "credits_max": "3",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Core Social Science or Core History to complete\nsequence2",
+          "footnote_raw": "",
+          "pages": [1055],
+          "items": [
+            {"order": 50, "item_raw": "Core Social Science or Core History to complete\nsequence2\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": ["2"], "pages": [1055]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "1\nTHEA 1110 and THEA 4980 fulfill SLO 7.",
+          "pages": [1056],
+          "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "2\nStudents are required to complete a two-course history sequence or a two-course literature sequence. They are also required to\ncomplete one Core History or Core Literature in the discipline not chosen as the sequence.",
+          "pages": [1056],
+          "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "3\nIf Literature requirement was completed prior to Fall 2013, Core Humanities must cover SLO 3.",
+          "pages": [1056],
+          "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "4\nTo enroll in Senior Capstone Project, students must be senior theatre majors planning to graduate before the following fall\nsemester.",
+          "pages": [1056],
+          "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["BFA Curriculum in Theatre — Music Theatre"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "5\nStudents must meet with their advisers to identify approved theatre, music, and other electives.",
+          "pages": [1056],
+          "items": []
+        },
+        {
+          "name_raw": "BFA in Theatre",
+          "path_raw": ["Theatre and Dance", "BFA in Theatre"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Once they are admitted to the BFA, students have to meet these requirements in order to graduate:\n• Students must earn a grade of C or higher in all theatre courses. Any course with a grade below a C must be repeated.\n• Continuance in the BFA degree tracks is subject to review each semester by faculty.\n• Final recommendation for graduation is made after the successful presentation of a performance recital or the successful execution\nof a design or major production project during the student’s final year. The success of a performance recital, design, or production\nmodel is determined by the Department of Theatre faculty.",
+          "footnote_raw": "",
+          "pages": [1045],
+          "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Theatre and Dance"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "In all Fine Arts curricula, electives may include six hours Basic ROTC or Advanced ROTC. In curricula that do not allow for six hours of\nelectives, ROTC may be taken in lieu of required courses with approval of the departmental adviser. University core courses may not\nbe replaced by Basic or Advanced ROTC.",
+          "footnote_raw": "",
+          "pages": [1045],
+          "items": []
+        }
+      ]
+    },
+    {
+      "title": "Curriculum in Biosystems Engineering",
+      "split": "held_out",
+      "pdf_pages": [537, 538, 539, 597, 598, 606, 607],
+      "fields": {
+        "major_name_raw": {"value": "Biosystems Engineering", "pages": [598], "note": ""},
+        "concentration_name_raw": {"value": "", "pages": [], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": "Local identifiers are not printed."},
+        "program_record_type": {"value": "degree", "pages": [597], "note": "Schema label; the department overview identifies the Bachelor of Biosystems Engineering degree program."},
+        "program_learning_outcomes_raw": {"value": "", "pages": [], "note": ""},
+        "program_requirements_raw": {
+          "value": "Curriculum in Biosystems Engineering\nFreshman\nFall\nHours\nSpring\nHours\nCHEM 1030 Fundamentals Chemistry I\n3 PHYS 1600 Engineering Physics I\n4\nCHEM 1031 Fundamental Chemistry I Laboratory\n1 ENGL 1120 English Composition II\n3\nENGR 1100 Engineering Orientation\n0 ENGR 1110 Introduction to Engineering\n2\nMATH 1610 Calculus I\n4 HIST 1220 Technology And Civilization II or 1020\nWorld History II1\n3\nHIST 1210 Technology and Civilization I or 1010\nWorld History I1\n3 MATH 1620 Calculus II\n4\nCOMP 1200 Introduction to Computing for Engineers\nand Scientists\n2 \nENGL 1100 English Composition I\n3 \n \n16 \n16\nSophomore\nFall\nHours\nSpring\nHours\nBIOL 1020 Principles of Biology\n3 BIOL 1030 Organismal Biology\n3\nBIOL 1021 Principles of Biology Laboratory\n1 BIOL 1031 Organismal Biology Laboratory\n1\nENGR 2010 Thermodynamics\n3 ENGR 2070 Mechanics of Materials\n3\nENGR 2050 Statics\n3 ENGR 2350 Dynamics\n3\nMATH 2630 Calculus III\n4 MATH 2650 Linear Differential Equations\n3\nBSEN 2210 Engineering Methods for Biological\nSystems\n2 BSEN 2240 Biological and Bioenvironmental\nHeat and Mass Transfer\n3\n \n16 \n16\nJunior\nFall\nHours\nSpring\nHours\nCSES 2040 Basic Soil Science\n4 Social Science Core2\n3\nCHEM 1040 Fundamental Chemistry II\n3 STAT 3010 Statistics for Engineers and Scientists\n3\nBSEN 3310 Hydraulic Transport in Biological\nSystems\n4 BSEN 3230 Natural Resource Conservation\nEngineering\n3\nBIOL 3200 General Microbiology\n3 BSEN 3240 Process Engineering in Biosystems\n3\nBIOL 3201 General Microbiology Laboratory\n1 BSEN 3610 Instrumentation and Controls for\nBiological Systems\n3\n \n15 \n15\nSenior\nFall\nHours\nSpring\nHours\nBSEN 3210 Mechanical Power for Biosystems\n3 Literature Core1\n3\nBSEN 4210 Irrigation System Design\n3 Fine Arts Core\n3\nBSEN 4300 Professional Practice in Biosystems\nEngineering\n2 BSEN 4310 Engineering Design for Biosystems\n3\nPHIL 1040 Business Ethics or 1020 Introduction to\nEthics\n3 BSEN 5230 Waste Management and Utilization\nfor Biosystems\n3\nBSEN 5220 Geospatial Technologies in\nBiosystems\n3 Biosystems Engr Elective\n3\nBiosystems Engr Elective\n3 UNIV 4AA0 Creed to Succeed\n0\n \n17 \n15\nTotal Hours: 126\n1\nThe AU Bulletin lists the University Core Curriculum requirements for students in the College of Engineering.  Students must\ncomplete a sequence in either Literature or History.  Biosystems Engineering should complete the World History or Technology\nand Civilization Course sequence to ensure that all SLOs are met by students by the time of graduation.\n2\nECON 2020 preferred.\nBiosystems Electives: see adviser for approved course listing.",
+          "pages": [606, 607],
+          "note": "PDF text reading order interleaves the grid columns. Structured items below separate the columns. Running page headers omitted."
+        },
+        "program_requirements_footnotes_raw": {
+          "value": "1\nThe AU Bulletin lists the University Core Curriculum requirements for students in the College of Engineering.  Students must\ncomplete a sequence in either Literature or History.  Biosystems Engineering should complete the World History or Technology\nand Civilization Course sequence to ensure that all SLOs are met by students by the time of graduation.\n2\nECON 2020 preferred.\nBiosystems Electives: see adviser for approved course listing.",
+          "pages": [607],
+          "note": ""
+        },
+        "program_admission_requirements_raw": {
+          "value": "Students should\napply for admission to the Samuel Ginn College of Engineering and complete the pre-biosystems engineering program.",
+          "pages": [598],
+          "note": ""
+        },
+        "program_graduation_requirements_raw": {
+          "value": "To earn the bachelor’s degree in the Samuel Ginn College of Engineering, students must complete the subjects in the curriculum, have\na minimum grade-point average of 2.0 in all work attempted at Auburn University and have a cumulative grade-point average of 2.0 on\ncourses passed in the major at Auburn. The major is defined as all course work shown in bold print on the relevant curriculum model. It\nis the student’s responsibility to keep informed of course requirements and scheduling. Failure to do so may jeopardize graduation.",
+          "pages": [538, 539],
+          "note": "College-level requirement explicitly applies to this bachelor's degree."
+        },
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": ""},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "four", "pages": [537], "note": "Printed as 'four-year' in the college-wide engineering education description; not derived from the grid. Review numeric-field representation."},
+        "program_duration_years_max": {"value": "four", "pages": [537], "note": "Printed as 'four-year' in the college-wide engineering education description; not derived from the grid. Review numeric-field representation."},
+        "general_education_credits_required": {"value": "", "pages": [], "note": ""},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": ""},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_hours_required": {"value": "", "pages": [], "note": ""},
+        "capstone_requirement_raw": {"value": "", "pages": [], "note": "BSEN 4310 Engineering Design for Biosystems is listed, but these program passages do not label it a capstone."},
+        "noncredit_requirements_raw": {
+          "value": "ENGR 1100 Engineering Orientation\n0\nUNIV 4AA0 Creed to Succeed\n0",
+          "pages": [606, 607],
+          "note": "Two distinct zero-hour rows."
+        },
+        "program_accreditation_raw": {
+          "value": "The following undergraduate engineering programs are accredited by the Engineering Accreditation Commission of ABET, http://\nwww.abet.org: Aerospace Engineering, Biosystems Engineering, Chemical Engineering, Civil Engineering, Electrical Engineering,\nIndustrial and Systems Engineering, Materials Engineering, Mechanical Engineering, Polymer and Fiber Engineering, Software\nEngineering, and Wireless Engineering.",
+          "pages": [538],
+          "note": "Explicitly names Biosystems Engineering."
+        },
+        "college_description_raw": {
+          "value": "ENGINEERS ARE FACED with worldwide problems and expectations awesome in responsibility, yet exciting as professional\nchallenges. These range from the extremes of interplanetary exploration through earth orbiting systems to the problems arising from\nour population explosion: energy, better productivity, housing, transportation and environmental issues.\nAs a renewed appreciation develops for the contributions of science and technology, engineering leaders are calling for engineers\nwho are better equipped to tackle the specific, technical problems of the future. They also are calling for engineers who by breadth of\neducation and understanding of other disciplines can convince others of the role of engineers not only in technical matters but in policy\ndecisions to ensure the use of technology to benefit mankind.\nEngineering education at Auburn provides in a four-year curriculum both the technical knowledge and the broad general education\nnecessary to equip engineers for their problem-solving challenges. Centered on mathematics and the physical sciences, the curricula\nalso stress the importance of social sciences, humanities and communication skills. Auburn’s engineering programs enable individuals\nto develop their natural talents and provide knowledge, skills and understanding that will help them to find their places in society as well\nas in their vocations.",
+          "pages": [537],
+          "note": "College-level overview."
+        },
+        "department_description_raw": {
+          "value": "Biosystems engineers ensure that we have the necessities of life: healthy food to eat, clean water to drink, renewable fuel and energy\nsources, and a healthy environment in which to live. The mission of the Department of Biosystems Engineering at Auburn University is\nto develop and disseminate engineering knowledge to solve problems in biological systems, natural resources, and the environment. It\nmeets the resident instruction portion of that mission through the offering of a degree program which leads to a Bachelor of Biosystems\nEngineering (BSEN), and another degree that leads to Bachelor of Science in Biological and Agricultural Technology Management\n(BATM). The four pathways to the BSEN degree program (biosystems engineering pathway, bioprocess engineering option, ecological\nengineering option, and forest engineering option), and the BATM degree program are described below:",
+          "pages": [597],
+          "note": ""
+        },
+        "major_description_raw": {
+          "value": "The Department of Biosystems Engineering offers the only accredited degree in biosystems engineering in Alabama. It is committed\nto preparing students for productive professional careers in the biosystems industries and related natural resource and environmental\nsystems sectors.\nThe biosystems engineering program curriculum pathway is coordinated by the Samuel Ginn College of Engineering. Students should\napply for admission to the Samuel Ginn College of Engineering and complete the pre-biosystems engineering program.",
+          "pages": [598],
+          "note": "The same passage also appears on PDF page 233."
+        },
+        "concentration_description_raw": {"value": "", "pages": [], "note": ""},
+        "program_mission_raw": {"value": "", "pages": [], "note": "The explicit mission on PDF page 597 is the department's mission, retained in department_description_raw."},
+        "program_educational_objectives_raw": {"value": "", "pages": [], "note": ""},
+        "program_career_outcomes_raw": {
+          "value": "It is committed\nto preparing students for productive professional careers in the biosystems industries and related natural resource and environmental\nsystems sectors.",
+          "pages": [598],
+          "note": "Department commitment printed under the Biosystems Engineering heading."
+        },
+        "program_pedagogy_raw": {
+          "value": "These curricula are designed to meet the educational requirements of the engineering professions. The program in the fundamental\nsciences of mathematics, chemistry and physics is followed by a study of basic engineering sciences. Specialized or departmental\ncourses are taken in the third and fourth years. Flexibility is provided in all degree programs through electives so that the individual may\nemphasize areas of personal interest.",
+          "pages": [538],
+          "note": "College-wide account of undergraduate curricula."
+        },
+        "program_experiential_learning_raw": {
+          "value": "The Cooperative Education Program is offered in all curricula of the Samuel Ginn College of Engineering. Refer to the program\ninformation in the Special Academic Opportunities section of the Bulletin. For additional information, contact: Cooperative\nEducation (Co-op) Program, 1333 Brown Kopel Student Achievement Center, Auburn, AL, 36849. Telephone: (334) 844-2250.\nWebsite: eng.auburn.edu/cdcr/co-op/index (https://www.eng.auburn.edu/cdcr/co-op/index/).",
+          "pages": [538],
+          "note": "Optional college-wide opportunity explicitly offered in all curricula."
+        },
+        "description_scope": {"value": "major", "pages": [598], "note": "Schema scope label for text under the Biosystems Engineering heading."},
+        "description_source_heading_raw": {"value": "Biosystems Engineering", "pages": [598], "note": ""},
+        "program_curriculum_structure_raw": {
+          "value": "The biosystems engineering program curriculum pathway is coordinated by the Samuel Ginn College of Engineering. Students should\napply for admission to the Samuel Ginn College of Engineering and complete the pre-biosystems engineering program.",
+          "pages": [598],
+          "note": ""
+        },
+        "thesis_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "research_project_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "clinical_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {"value": "", "pages": [], "note": ""},
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "program_delivery_format_raw": {"value": "", "pages": [], "note": ""},
+        "total_required_credits_min": {"value": "126", "pages": [607], "note": ""},
+        "total_required_credits_max": {"value": "126", "pages": [607], "note": ""},
+        "degree_description_raw": {
+          "value": "The Department of Biosystems Engineering offers the only accredited degree in biosystems engineering in Alabama. It is committed\nto preparing students for productive professional careers in the biosystems industries and related natural resource and environmental\nsystems sectors.\nThe biosystems engineering program curriculum pathway is coordinated by the Samuel Ginn College of Engineering. Students should\napply for admission to the Samuel Ginn College of Engineering and complete the pre-biosystems engineering program.",
+          "pages": [598],
+          "note": "The same passage also appears on PDF page 233."
+        }
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Freshman", "Fall"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [606],
+          "items": [
+            {"order": 1, "item_raw": "CHEM 1030 Fundamentals Chemistry I\n3", "course_codes": ["CHEM 1030"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 2, "item_raw": "CHEM 1031 Fundamental Chemistry I Laboratory\n1", "course_codes": ["CHEM 1031"], "hours": "1", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 3, "item_raw": "ENGR 1100 Engineering Orientation\n0", "course_codes": ["ENGR 1100"], "hours": "0", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 4, "item_raw": "MATH 1610 Calculus I\n4", "course_codes": ["MATH 1610"], "hours": "4", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 6, "item_raw": "COMP 1200 Introduction to Computing for Engineers\nand Scientists\n2", "course_codes": ["COMP 1200"], "hours": "2", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 7, "item_raw": "ENGL 1100 English Composition I\n3", "course_codes": ["ENGL 1100"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Freshman", "Fall"],
+          "operator": "one_of",
+          "credits_min": "3",
+          "credits_max": "3",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "HIST 1210 Technology and Civilization I or 1010\nWorld History I1",
+          "footnote_raw": "",
+          "pages": [606],
+          "items": [
+            {"order": 5, "item_raw": "HIST 1210 Technology and Civilization I or 1010\nWorld History I1\n3", "course_codes": ["HIST 1210", "HIST 1010"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Fall", "footnote_markers": ["1"], "pages": [606]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Freshman", "Spring"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [606],
+          "items": [
+            {"order": 8, "item_raw": "PHYS 1600 Engineering Physics I\n4", "course_codes": ["PHYS 1600"], "hours": "4", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]},
+            {"order": 9, "item_raw": "ENGL 1120 English Composition II\n3", "course_codes": ["ENGL 1120"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]},
+            {"order": 10, "item_raw": "ENGR 1110 Introduction to Engineering\n2", "course_codes": ["ENGR 1110"], "hours": "2", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]},
+            {"order": 12, "item_raw": "MATH 1620 Calculus II\n4", "course_codes": ["MATH 1620"], "hours": "4", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Freshman", "Spring"],
+          "operator": "one_of",
+          "credits_min": "3",
+          "credits_max": "3",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "HIST 1220 Technology And Civilization II or 1020\nWorld History II1",
+          "footnote_raw": "",
+          "pages": [606],
+          "items": [
+            {"order": 11, "item_raw": "HIST 1220 Technology And Civilization II or 1020\nWorld History II1\n3", "course_codes": ["HIST 1220", "HIST 1020"], "hours": "3", "noncourse": false, "recommended_year": "Freshman", "recommended_term": "Spring", "footnote_markers": ["1"], "pages": [606]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Sophomore", "Fall"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [606, 607],
+          "items": [
+            {"order": 13, "item_raw": "BIOL 1020 Principles of Biology\n3", "course_codes": ["BIOL 1020"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 14, "item_raw": "BIOL 1021 Principles of Biology Laboratory\n1", "course_codes": ["BIOL 1021"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 15, "item_raw": "ENGR 2010 Thermodynamics\n3", "course_codes": ["ENGR 2010"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 16, "item_raw": "ENGR 2050 Statics\n3", "course_codes": ["ENGR 2050"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 17, "item_raw": "MATH 2630 Calculus III\n4", "course_codes": ["MATH 2630"], "hours": "4", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [606]},
+            {"order": 18, "item_raw": "BSEN 2210 Engineering Methods for Biological\nSystems\n2", "course_codes": ["BSEN 2210"], "hours": "2", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Sophomore", "Spring"],
+          "operator": "all",
+          "credits_min": "16",
+          "credits_max": "16",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [606, 607],
+          "items": [
+            {"order": 19, "item_raw": "BIOL 1030 Organismal Biology\n3", "course_codes": ["BIOL 1030"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]},
+            {"order": 20, "item_raw": "BIOL 1031 Organismal Biology Laboratory\n1", "course_codes": ["BIOL 1031"], "hours": "1", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]},
+            {"order": 21, "item_raw": "ENGR 2070 Mechanics of Materials\n3", "course_codes": ["ENGR 2070"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]},
+            {"order": 22, "item_raw": "ENGR 2350 Dynamics\n3", "course_codes": ["ENGR 2350"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]},
+            {"order": 23, "item_raw": "MATH 2650 Linear Differential Equations\n3", "course_codes": ["MATH 2650"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [606]},
+            {"order": 24, "item_raw": "BSEN 2240 Biological and Bioenvironmental\nHeat and Mass Transfer\n3", "course_codes": ["BSEN 2240"], "hours": "3", "noncourse": false, "recommended_year": "Sophomore", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Junior", "Fall"],
+          "operator": "all",
+          "credits_min": "15",
+          "credits_max": "15",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [607],
+          "items": [
+            {"order": 25, "item_raw": "CSES 2040 Basic Soil Science\n4", "course_codes": ["CSES 2040"], "hours": "4", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]},
+            {"order": 26, "item_raw": "CHEM 1040 Fundamental Chemistry II\n3", "course_codes": ["CHEM 1040"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]},
+            {"order": 27, "item_raw": "BSEN 3310 Hydraulic Transport in Biological\nSystems\n4", "course_codes": ["BSEN 3310"], "hours": "4", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]},
+            {"order": 28, "item_raw": "BIOL 3200 General Microbiology\n3", "course_codes": ["BIOL 3200"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]},
+            {"order": 29, "item_raw": "BIOL 3201 General Microbiology Laboratory\n1", "course_codes": ["BIOL 3201"], "hours": "1", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Junior", "Spring"],
+          "operator": "all",
+          "credits_min": "15",
+          "credits_max": "15",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [607],
+          "items": [
+            {"order": 30, "item_raw": "Social Science Core2\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": ["2"], "pages": [607]},
+            {"order": 31, "item_raw": "STAT 3010 Statistics for Engineers and Scientists\n3", "course_codes": ["STAT 3010"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]},
+            {"order": 32, "item_raw": "BSEN 3230 Natural Resource Conservation\nEngineering\n3", "course_codes": ["BSEN 3230"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]},
+            {"order": 33, "item_raw": "BSEN 3240 Process Engineering in Biosystems\n3", "course_codes": ["BSEN 3240"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]},
+            {"order": 34, "item_raw": "BSEN 3610 Instrumentation and Controls for\nBiological Systems\n3", "course_codes": ["BSEN 3610"], "hours": "3", "noncourse": false, "recommended_year": "Junior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]}
+          ]
+        },
+        {
+          "name_raw": "Fall",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Senior", "Fall"],
+          "operator": "all",
+          "credits_min": "17",
+          "credits_max": "17",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [607],
+          "items": [
+            {"order": 35, "item_raw": "BSEN 3210 Mechanical Power for Biosystems\n3", "course_codes": ["BSEN 3210"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]},
+            {"order": 36, "item_raw": "BSEN 4210 Irrigation System Design\n3", "course_codes": ["BSEN 4210"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]},
+            {"order": 37, "item_raw": "BSEN 4300 Professional Practice in Biosystems\nEngineering\n2", "course_codes": ["BSEN 4300"], "hours": "2", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]},
+            {"order": 39, "item_raw": "BSEN 5220 Geospatial Technologies in\nBiosystems\n3", "course_codes": ["BSEN 5220"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]},
+            {"order": 40, "item_raw": "Biosystems Engr Elective\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Senior", "Fall"],
+          "operator": "one_of",
+          "credits_min": "3",
+          "credits_max": "3",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "PHIL 1040 Business Ethics or 1020 Introduction to\nEthics",
+          "footnote_raw": "",
+          "pages": [607],
+          "items": [
+            {"order": 38, "item_raw": "PHIL 1040 Business Ethics or 1020 Introduction to\nEthics\n3", "course_codes": ["PHIL 1040", "PHIL 1020"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Fall", "footnote_markers": [], "pages": [607]}
+          ]
+        },
+        {
+          "name_raw": "Spring",
+          "path_raw": ["Curriculum in Biosystems Engineering", "Senior", "Spring"],
+          "operator": "all",
+          "credits_min": "15",
+          "credits_max": "15",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "",
+          "pages": [607],
+          "items": [
+            {"order": 41, "item_raw": "Literature Core1\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": ["1"], "pages": [607]},
+            {"order": 42, "item_raw": "Fine Arts Core\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]},
+            {"order": 43, "item_raw": "BSEN 4310 Engineering Design for Biosystems\n3", "course_codes": ["BSEN 4310"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]},
+            {"order": 44, "item_raw": "BSEN 5230 Waste Management and Utilization\nfor Biosystems\n3", "course_codes": ["BSEN 5230"], "hours": "3", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]},
+            {"order": 45, "item_raw": "Biosystems Engr Elective\n3", "course_codes": [], "hours": "3", "noncourse": true, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]},
+            {"order": 46, "item_raw": "UNIV 4AA0 Creed to Succeed\n0", "course_codes": ["UNIV 4AA0"], "hours": "0", "noncourse": false, "recommended_year": "Senior", "recommended_term": "Spring", "footnote_markers": [], "pages": [607]}
+          ]
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Curriculum in Biosystems Engineering"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "1\nThe AU Bulletin lists the University Core Curriculum requirements for students in the College of Engineering.  Students must\ncomplete a sequence in either Literature or History.  Biosystems Engineering should complete the World History or Technology\nand Civilization Course sequence to ensure that all SLOs are met by students by the time of graduation.",
+          "pages": [607],
+          "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Curriculum in Biosystems Engineering"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "",
+          "footnote_raw": "2\nECON 2020 preferred.",
+          "pages": [607],
+          "items": []
+        },
+        {
+          "name_raw": "",
+          "path_raw": ["Curriculum in Biosystems Engineering"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "Biosystems Electives: see adviser for approved course listing.",
+          "footnote_raw": "",
+          "pages": [607],
+          "items": []
+        },
+        {
+          "name_raw": "Degree Requirements",
+          "path_raw": ["Samuel Ginn College of Engineering", "Degree Requirements"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "To earn the bachelor’s degree in the Samuel Ginn College of Engineering, students must complete the subjects in the curriculum, have\na minimum grade-point average of 2.0 in all work attempted at Auburn University and have a cumulative grade-point average of 2.0 on\ncourses passed in the major at Auburn. The major is defined as all course work shown in bold print on the relevant curriculum model. It\nis the student’s responsibility to keep informed of course requirements and scheduling. Failure to do so may jeopardize graduation.",
+          "footnote_raw": "",
+          "pages": [538, 539],
+          "items": []
+        },
+        {
+          "name_raw": "Military Science",
+          "path_raw": ["Samuel Ginn College of Engineering", "Military Science"],
+          "operator": "rule_only",
+          "credits_min": "",
+          "credits_max": "",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "All curricula in the Samuel Ginn College of Engineering permit the use of six hours of basic or advanced ROTC courses passed\nat Auburn University. For the options, see the specific curriculum. For programs that do not have sufficient electives, credit will be\ndetermined on an individual basis. ROTC courses cannot be substituted for university core courses or courses required by the major\nexcept as specified in the curriculum model.",
+          "footnote_raw": "",
+          "pages": [539],
+          "items": []
+        }
+      ]
+    },
+    {
+      "title": "Professional Flight Management Minor",
+      "split": "held_out",
+      "pdf_pages": [343, 400],
+      "fields": {
+        "major_name_raw": {"value": "", "pages": [], "note": ""},
+        "concentration_name_raw": {"value": "", "pages": [], "note": ""},
+        "concentration_id": {"value": "", "pages": [], "note": "Local identifiers are not printed."},
+        "program_record_type": {"value": "minor", "pages": [400], "note": ""},
+        "program_learning_outcomes_raw": {"value": "", "pages": [], "note": ""},
+        "program_requirements_raw": {
+          "value": "20 semester hours in minor\nCode\nTitle\nHours\nAVMF 2230\nPrinciples of Instrument Flight (Flight)\n3\nAVMF 2241\nInstrument Flight Training I\n2\nAVMF 2251\nInstrument Flight Training II\n2\nAVMF 2260\nPrinciples of Commercial Flight\n3\nAVMF 2261\nCommercial Pilot Flight Training I\n2\nAVMF 2271\nCommercial Pilot Flight Training II\n2\nAVMF 4400\nApplied Aerodynamics and Propulsion Systems\n3\nAVMG 3050\nAviation Weather\n3\nTotal Hours\n20",
+          "pages": [400],
+          "note": ""
+        },
+        "program_requirements_footnotes_raw": {"value": "", "pages": [], "note": ""},
+        "program_admission_requirements_raw": {"value": "", "pages": [], "note": ""},
+        "program_graduation_requirements_raw": {"value": "", "pages": [], "note": ""},
+        "program_catalog_rights_policy_raw": {"value": "", "pages": [], "note": ""},
+        "program_effective_start_date": {"value": "", "pages": [], "note": ""},
+        "program_effective_end_date": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_min": {"value": "", "pages": [], "note": ""},
+        "program_duration_years_max": {"value": "", "pages": [], "note": ""},
+        "general_education_credits_required": {"value": "", "pages": [], "note": ""},
+        "college_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_core_credits_required": {"value": "", "pages": [], "note": ""},
+        "major_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "concentration_credits_required": {"value": "", "pages": [], "note": ""},
+        "supporting_course_credits_required": {"value": "", "pages": [], "note": ""},
+        "free_elective_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_credits_required": {"value": "", "pages": [], "note": ""},
+        "internship_hours_required": {"value": "", "pages": [], "note": ""},
+        "capstone_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "noncredit_requirements_raw": {"value": "", "pages": [], "note": ""},
+        "program_accreditation_raw": {"value": "", "pages": [], "note": ""},
+        "college_description_raw": {
+          "value": "THE RAYMOND J. HARBERT COLLEGE OF BUSINESS prepares students to become effective and socially responsible managers\nof business, industrial organizations, and government agencies and responsible citizens and leaders of society. To achieve this goal,\nthe Harbert College offers undergraduate programs leading to the bachelor of science in business administration. In addition, it offers\ngraduate work for the degrees of master of business administration (MBA), master of science in business administration (MSBA) with a\nconcentration in finance, master of science in management information systems (MSIS), master of accountancy (MAc), and the doctor\nof philosophy (PhD) in business. The Harbert College of Business and the School of Accountancy are accredited at the undergraduate\nand graduate levels by the Association to Advance Collegiate Schools of Business (AACSB International). Detailed information on\ngraduate programs may be found in the Graduate School section in this Bulletin.",
+          "pages": [343],
+          "note": "College-level overview; the minor table occurs within this college's catalog section."
+        },
+        "department_description_raw": {"value": "", "pages": [], "note": ""},
+        "major_description_raw": {"value": "", "pages": [], "note": ""},
+        "concentration_description_raw": {"value": "", "pages": [], "note": ""},
+        "program_mission_raw": {"value": "", "pages": [], "note": ""},
+        "program_educational_objectives_raw": {"value": "", "pages": [], "note": ""},
+        "program_career_outcomes_raw": {"value": "", "pages": [], "note": ""},
+        "program_pedagogy_raw": {"value": "", "pages": [], "note": ""},
+        "program_experiential_learning_raw": {"value": "", "pages": [], "note": ""},
+        "description_scope": {"value": "", "pages": [], "note": ""},
+        "description_source_heading_raw": {"value": "", "pages": [], "note": ""},
+        "program_curriculum_structure_raw": {"value": "", "pages": [], "note": ""},
+        "thesis_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "research_project_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "clinical_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "portfolio_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "professional_certification_raw": {"value": "", "pages": [], "note": ""},
+        "minimum_upper_division_credits": {"value": "", "pages": [], "note": ""},
+        "residency_requirement_raw": {"value": "", "pages": [], "note": ""},
+        "program_delivery_format_raw": {"value": "", "pages": [], "note": ""},
+        "total_required_credits_min": {"value": "20", "pages": [400], "note": ""},
+        "total_required_credits_max": {"value": "20", "pages": [400], "note": ""},
+        "degree_description_raw": {"value": "", "pages": [], "note": "The minor has a credit statement and course table, but no descriptive overview."}
+      },
+      "requirement_groups": [
+        {
+          "name_raw": "Professional Flight Management Minor",
+          "path_raw": ["Professional Flight Management Minor"],
+          "operator": "all",
+          "credits_min": "20",
+          "credits_max": "20",
+          "course_count_min": "",
+          "course_count_max": "",
+          "rule_raw": "20 semester hours in minor",
+          "footnote_raw": "",
+          "pages": [400],
+          "items": [
+            {"order": 1, "item_raw": "AVMF 2230\nPrinciples of Instrument Flight (Flight)\n3", "course_codes": ["AVMF 2230"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [400]},
+            {"order": 2, "item_raw": "AVMF 2241\nInstrument Flight Training I\n2", "course_codes": ["AVMF 2241"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [400]},
+            {"order": 3, "item_raw": "AVMF 2251\nInstrument Flight Training II\n2", "course_codes": ["AVMF 2251"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [400]},
+            {"order": 4, "item_raw": "AVMF 2260\nPrinciples of Commercial Flight\n3", "course_codes": ["AVMF 2260"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [400]},
+            {"order": 5, "item_raw": "AVMF 2261\nCommercial Pilot Flight Training I\n2", "course_codes": ["AVMF 2261"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [400]},
+            {"order": 6, "item_raw": "AVMF 2271\nCommercial Pilot Flight Training II\n2", "course_codes": ["AVMF 2271"], "hours": "2", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [400]},
+            {"order": 7, "item_raw": "AVMF 4400\nApplied Aerodynamics and Propulsion Systems\n3", "course_codes": ["AVMF 4400"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [400]},
+            {"order": 8, "item_raw": "AVMG 3050\nAviation Weather\n3", "course_codes": ["AVMG 3050"], "hours": "3", "noncourse": false, "recommended_year": "", "recommended_term": "", "footnote_markers": [], "pages": [400]}
+          ]
+        }
+      ]
+    }
+  ],
+  "university_01": {"fields": {}},
+  "notes": "Check first: PDF page 400 prints the AVMF codes retained here. The general departmental-minor rule on PDF page 344 says business courses must be 3000-level or above except Aviation Management minor; its applicability to Professional Flight Management Minor is uncertain, so it has not been imposed. Music Theatre begins below Management on PDF page 1054 and ends above Performance on PDF page 1056. Biosystems begins below Forest Engineering on PDF page 606 and ends above the Ecological Engineering option on PDF page 607. There are 51 Music Theatre, 46 Biosystems, and 8 flight-minor requirement rows. Items follow year, then Fall/Spring, then top-to-bottom order. Alternatives remain single printed rows in separate one_of groups sharing the term path; the term's printed total includes those rows. Shared prefixes are expanded only in course_codes. Footnote digits remain inline and in footnote_markers. recommended_year retains printed class-year labels. Zero-hour named courses remain course items; unnamed core and elective blocks have noncourse=true. program_record_type and description_scope are schema classifications. The printed word 'four' is retained for duration fields, requiring owner review against their numeric definitions. College- and department-level passages retain scope notes. Raw grids preserve PDF text extraction order, which interleaves columns; structured items provide column attribution. No pipeline outputs were read."
+}

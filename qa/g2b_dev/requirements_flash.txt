@@ -1,0 +1,10 @@
+split dev; results runs/20261204T091331_dev_program_requirements_v9_qwen3.7-flash_g2b/results.json; L3 run runs/20261203T193056_auburn-university
+memberships: recall 55/56, precision 55/55
+groups: recall 59/73, precision 59/61 (our groups matched to a gold group)
+items (occurrences, G2b-06): group-scoped recall 121/136, anywhere in the program 123/136, precision 123/125; items without course codes 26/38
+rule text: recall 35/51 gold groups with a rule (the matched group's rule overlaps)
+  operator: 56/59 on matched groups
+  credits_min: 48/52 on matched groups
+  credits_max: 50/52 on matched groups
+  count_min: 0/0 on matched groups
+  count_max: 0/0 on matched groups

@@ -1,0 +1,13 @@
+split dev; overview runs/20261203T113730_dev_overview_fields_v1_qwen3.7-flash/results.json,runs/20261203T113850_dev_overview_fields_v1_qwen3.7-flash_gov/results.json; L3 run runs/20261203T024933_auburn-university
+| program | route | field | gold words | recall | precision |
+|---|---|---|---|---|---|
+| History — PhD | name | college_description_raw | 99 | 63/99 | 63/63 |
+| History — PhD | name | department_description_raw | 33 | 27/33 | 27/27 |
+| Horticulture — ABM | name | college_description_raw | 170 | 81/170 | 81/81 |
+| Horticulture — ABM | name | department_description_raw | 64 | 64/64 | 64/64 |
+| Journalism — Sports Production Option | path | college_description_raw | 99 | 63/99 | 63/63 |
+| Journalism — Sports Production Option | path | department_description_raw | 68 | 68/68 | 68/76 |
+| Social Science Education: General Social Scie | name | college_description_raw | 45 | 45/45 | 45/45 |
+| Social Science Education: General Social Scie | name | department_description_raw | 50 | 50/50 | 50/50 |
+total college_description_raw: recall 252/413, precision 252/252
+total department_description_raw: recall 209/215, precision 209/217

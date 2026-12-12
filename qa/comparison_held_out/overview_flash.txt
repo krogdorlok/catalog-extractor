@@ -1,0 +1,14 @@
+split held_out; overview runs/20261204T093743_held_out_overview_fields_v2_qwen3.7-flash_final/results.json; L3 run runs/20261203T193056_auburn-university
+| program | route | field | gold words | recall | precision |
+|---|---|---|---|---|---|
+| Automotive Manufacturing Systems — Graduate C | name | college_description_raw | 124 | 124/124 | 124/124 |
+| Automotive Manufacturing Systems — Graduate C | name | department_description_raw | 38 | 38/38 | 38/38 |
+| BFA Curriculum in Theatre — Music Theatre | path | college_description_raw | 99 | 99/99 | 99/99 |
+| BFA Curriculum in Theatre — Music Theatre | path | department_description_raw | 171 | 171/171 | 171/171 |
+| Curriculum in Biosystems Engineering | path | college_description_raw | 124 | 124/124 | 124/124 |
+| Curriculum in Biosystems Engineering | path | department_description_raw | 76 | 76/76 | 76/76 |
+| Pharmaceutics (Non-Thesis) — MS | unit_unmatched | college_description_raw | 17 | 0/17 | 0/0 |
+| Professional Flight Management Minor | path | college_description_raw | 78 | 69/78 | 69/69 |
+| Wildlife Enterprise Management | path | college_description_raw | 131 | 131/131 | 131/131 |
+total college_description_raw: recall 547/573, precision 547/547
+total department_description_raw: recall 285/285, precision 285/285

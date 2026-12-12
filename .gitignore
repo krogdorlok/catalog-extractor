@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.transfer/
+*.pdf
+*.log
+private/
+CLAUDE.md
+AGENTS.md
+data/
+runs/
+output/

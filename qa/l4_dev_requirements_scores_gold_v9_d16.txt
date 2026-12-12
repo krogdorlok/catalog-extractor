@@ -1,0 +1,33 @@
+# v9 with Journalism re-validated offline ($0) under D16 as amended 12-03 (unknown key dropped on the retry): stored responses, pipeline order, first passing attempt kept.
+split dev; results runs/20261203T185136_dev_program_requirements_v9_qwen3.7-flash_v9hybrid/results_replay_d16.json; L3 run runs/20261203T145450_auburn-university
+memberships: recall 55/56, precision 55/55
+groups: recall 67/73, precision 67/75 (our groups matched to a gold group)
+  operator: 62/67 on matched groups
+  credits_min: 48/52 on matched groups
+  credits_max: 51/52 on matched groups
+  count_min: 0/0 on matched groups
+  count_max: 0/0 on matched groups
+  value History — PhD g5 operator: gold 'one_of', ours 'choose_courses'
+  extra History — PhD 'The program requires a minimum of 65 semester hours beyond the bachelor’s degree, written and oral e'
+  extra History — PhD 'In each minor field at least one course must be a seminar, and no more than\none independent readings'
+  extra History — PhD '[]'
+  extra History — PhD 'With the approval of the GPO and\ncommittee members, a minor field or breadth field may be constructe'
+  extra History — PhD 'Within four months of successful completion of the oral examination, students present to the assembl'
+  value Horticulture — ABM g1 operator: gold 'choose_credits', ours 'all'
+  value Horticulture — ABM g1 credits_max: gold '9', ours None
+  value Horticulture — ABM g2 operator: gold 'rule_only', ours 'all'
+  miss  Horticulture — ABM g6: 'Core Literature II or Core\nHumanities'
+  miss  Horticulture — ABM g15: 'To be considered for admission, students must have at least 45 hours of credit, with at least 24 hou'
+  miss  Horticulture — ABM g16: 'Students earning a B or higher in a graduate course can apply the course credit toward the undergrad'
+  miss  Journalism — Sports Production Option g7: '[]'
+  miss  Journalism — Sports Production Option gnew1: 'Students are required to complete a two-course history sequence or a two-course literature sequence.'
+  value Journalism — Sports Production Option gnew2 operator: gold 'rule_only', ours None
+  value Journalism — Sports Production Option gnew3 operator: gold 'rule_only', ours None
+  extra Journalism — Sports Production Option L3 '[]'
+  extra Journalism — Sports Production Option '[]'
+  extra Journalism — Sports Production Option 'Transfer students are required to take a minimum of 24 hours in the AU\nJRNL program.'
+  value Social Science Education: General Social g1 credits_min: gold '33', ours 36
+  value Social Science Education: General Social g3 credits_min: gold '21', ours 24
+  value Social Science Education: General Social g18 credits_min: gold '33', ours 36
+  value Social Science Education: General Social g20 credits_min: gold '21', ours 24
+  miss  Social Science Education: General Social g35: 'All doctoral programs require a minimum of 80 semester hours beyond the bachelor’s degree. Research '
